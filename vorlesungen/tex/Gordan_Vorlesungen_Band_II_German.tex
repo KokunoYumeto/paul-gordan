@@ -106,6 +106,7 @@
 \providecommand{\frA}{\mathfrak A}
 \providecommand{\frB}{\mathfrak B}
 
+\usepackage{adjustbox}
 \begin{document}
 \pagenumbering{roman}
 % ===== front matter: title page, Vorwort, Inhaltsverzeichniss (GDZ PPN588632678, pdf idx 3-14) =====
@@ -2035,9 +2036,7 @@ Sie lassen sich ferner $\binom{6}{3}$ mal zu je 3 Factoren $r_{ix}$ verbinden. J
 c_1 G_1 = \binom{6}{3} \binom{4}{1} a_y^3 b_y a_x^3 b_x^3 .
 \]
 Auf gleiche Weise findet man die drei anderen Glieder und erhält so
-\[
-\binom{10}{4} P_{y^4} = \binom{6}{4} \binom{4}{0} a_y^4 a_x^2 b_x^4 + \binom{6}{3} \binom{4}{1} a_y^3 b_y a_x^3 b_x^3 + \binom{6}{2} \binom{4}{2} a_y^2 b_y^2 a_x^4 b_x^2 + \binom{6}{1} \binom{4}{3} a_y b_y^3 a_x^5 b_x + \binom{6}{0} \binom{4}{4} b_x^4 a_x^6
-\]
+\[\adjustbox{max width=\displaywidth}{$\displaystyle \binom{10}{4} P_{y^4} = \binom{6}{4} \binom{4}{0} a_y^4 a_x^2 b_x^4 + \binom{6}{3} \binom{4}{1} a_y^3 b_y a_x^3 b_x^3 + \binom{6}{2} \binom{4}{2} a_y^2 b_y^2 a_x^4 b_x^2 + \binom{6}{1} \binom{4}{3} a_y b_y^3 a_x^5 b_x + \binom{6}{0} \binom{4}{4} b_x^4 a_x^6$}\]
 oder:
 \[
 P_{y^4} = \frac{1}{210} \left\{ 15 a_y^4 a_x^2 b_x^4 + 80 a_y^3 b_y a_x^3 b_x^3 + 90 a_y^2 b_y^2 a_x^4 b_x^2 + 24 a_y b_y^3 a_x^5 b_x + b_y^4 a_x^6 \right\} .
@@ -2287,10 +2286,8 @@ da jede Variation ohne Wiederholung von $m$ Elementen zur $k^{\text{ten}}$
 Klasse mit jeder Variation ohne Wiederholung von $n$ Elementen zu einer
 Faltung Veranlassung giebt, wenn wir völlig symmetrisch verfahren wollen.
 Man hat demnach:
-\[
-(f, \varphi)^k = \frac{1}{m(m-1) \cdots (m-k+1)} \cdot \frac{1}{n(n-1) \cdots (n-k+1)}
-\cdot \sum (r_{i_1} s_{l_1}) \cdots (r_{i_k} s_{l_k}) \cdot \frac{f \cdot \varphi}{r_{i_1 x} r_{i_2 x} \cdots s_{l_1 x} \cdots s_{l_k x}},
-\]
+\[\adjustbox{max width=\displaywidth}{$\displaystyle (f, \varphi)^k = \frac{1}{m(m-1) \cdots (m-k+1)} \cdot \frac{1}{n(n-1) \cdots (n-k+1)}
+\cdot \sum (r_{i_1} s_{l_1}) \cdots (r_{i_k} s_{l_k}) \cdot \frac{f \cdot \varphi}{r_{i_1 x} r_{i_2 x} \cdots s_{l_1 x} \cdots s_{l_k x}},$}\]
 und dieser Ausdruck rechts reducirt sich auf
 \[
 (f, \varphi)^k = (ab)^k a_x^{m-k} b_x^{n-k},
@@ -4902,16 +4899,12 @@ r_x^4 s_y^4=(\overline{rs})^0_{y^4}+2(\overline{rs})^1_{y^3}(xy)+\frac{12}{7}(\o
 r_x^\lambda s_y^m r_y^\varrho=F.
 \]
 Um die Reihen für diese Form zu erhalten, brauchen wir nur die Formel (VIII) $\varrho$mal nach $x$ zu differentiiren und die Incremente durch $y$ zu ersetzen; dann erhalten wir:
-\[
-m(m-1)(m-2)\dots(m-\varrho+1)\,r_x^{m-\varrho}s_y^n r_y^\varrho
-=\sum \frac{\binom{m}{k}\binom{n}{k}}{\binom{m+n-k+1}{k}}(m-k)(m-k+1)\dots(m-k-\varrho+1)(xy)^k(\overline{rs})^k_{y^{n-k+\varrho}}.
-\]
+\[\adjustbox{max width=\displaywidth}{$\displaystyle m(m-1)(m-2)\dots(m-\varrho+1)\,r_x^{m-\varrho}s_y^n r_y^\varrho
+=\sum \frac{\binom{m}{k}\binom{n}{k}}{\binom{m+n-k+1}{k}}(m-k)(m-k+1)\dots(m-k-\varrho+1)(xy)^k(\overline{rs})^k_{y^{n-k+\varrho}}.$}\]
 Hierbei muss $\varrho$ kleiner als $(m-k)$ sein. Nach Division der Gleichung mit dem Coefficienten der linken Seite erhält man
 \weq{1}{r_x^{m-\varrho} s_y^n r_y^\varrho=\sum \frac{\binom{m}{k}\binom{n}{k}}{\binom{m+n-k+1}{k}}\cdot\frac{(m-k)\dots(m-k-\varrho+1)}{m(m-1)\dots(m-\varrho+1)}\cdot(xy)^k(\overline{rs})^k_{y^{n-k+\varrho}}.}
 Nun ist aber
-\[
-\binom{m}{k}\cdot\frac{(m-k)\dots(m-k-\varrho+1)}{m(m-1)\dots(m-\varrho+1)}=\frac{m(m-1)\dots(m-\varrho+1)(m-\varrho)\dots(m-\varrho-k+1)}{m(m-1)\dots(m-\varrho+1)\,.\,1\,.\,2\,.\,3\,.\,.\,k}=\binom{m-\varrho}{k}\cdot
-\]
+\[\adjustbox{max width=\displaywidth}{$\displaystyle \binom{m}{k}\cdot\frac{(m-k)\dots(m-k-\varrho+1)}{m(m-1)\dots(m-\varrho+1)}=\frac{m(m-1)\dots(m-\varrho+1)(m-\varrho)\dots(m-\varrho-k+1)}{m(m-1)\dots(m-\varrho+1)\,.\,1\,.\,2\,.\,3\,.\,.\,k}=\binom{m-\varrho}{k}\cdot$}\]
 
 
 % ===== pdf idx 102, printed 88.0 =====
@@ -4985,9 +4978,7 @@ Da links eine Polare steht, so liefert der $\Omega$-Process auf dieser Seite Nul
 \end{aligned}\right\} \cdot (\mathrm{X})
 \]
 Da das erste Glied der Summe rechts verschwindet, so k\"onnen wir auf dieser Seite $k$ durch $k+1$ ersetzen und erhalten:
-\[
--\sum C_k\,(m-k)(n-k)(rs)^{k+1} r_x^{m-k-1} s_y^{n-k-1}(xy)^k = \sum C_{k+1}\,(k+1)(m+n-k)(rs)^{k+1} r_x^{m-k-1} s_y^{n-k-1}(xy)^k \cdot
-\]
+\[\adjustbox{max width=\displaywidth}{$\displaystyle -\sum C_k\,(m-k)(n-k)(rs)^{k+1} r_x^{m-k-1} s_y^{n-k-1}(xy)^k = \sum C_{k+1}\,(k+1)(m+n-k)(rs)^{k+1} r_x^{m-k-1} s_y^{n-k-1}(xy)^k \cdot$}\]
 Hieraus ergiebt sich durch Comparation gleich hoher Potenzen
 \weq{3}{-C_k\,(m-k)(n-k) = C_{k+1}\,(k+1)(m+n-k).}
 Nun folgt aber aus Reihe (2) f\"ur $k=0$, $C_0 = 1$. Demnach erhalten wir aus (2), indem wir der Gr\"osse $k$ alle Werthe von 0 bis $k$ beilegen:
@@ -10850,13 +10841,11 @@ Ferner ist:
 \]
 Multipliciren wir diese Gleichung mit $-3$ und addiren sie zur
 vorhergehenden, dann erhalten wir:
-\[
-\begin{aligned}
+\[\adjustbox{max width=\displaywidth}{$\displaystyle \begin{aligned}
 \binom{m}{\lambda}\binom{m}{\lambda+4} - 4\binom{m}{\lambda+1}\binom{m}{\lambda+3} + 3\binom{m}{\lambda+2}^2 &= 3(m+1)\left\{\frac{\binom{m}{\lambda+1}\binom{m}{\lambda+2}}{(\lambda+3)(\lambda+2)} - \frac{\binom{m}{\lambda}\binom{m}{\lambda+3}}{(\lambda+1)(\lambda+4)}\right\}\\
 &= \frac{3(m+1)\binom{m}{\lambda}\binom{m}{\lambda+2}}{(\lambda+3)(\lambda+1)}\left\{\frac{m-\lambda}{\lambda+2} + 1 - \frac{m-\lambda-2}{\lambda+4} - 1\right\}\\
 &= \frac{6(m+1)(m+2)\binom{m}{\lambda}\binom{m}{\lambda+2}}{(\lambda+1)(\lambda+2)(\lambda+3)(\lambda+4)}.
-\end{aligned}
-\]
+\end{aligned}$}\]
 Ersetzen wir hierin $m$ durch $n-4$ und $\lambda+4$ durch $\nu$, so
 geht diese Gleichung \"uber in
 \weq{III}{\binom{n-4}{\nu-4}\binom{n-4}{\nu} - 4\binom{n-4}{\nu-3}\binom{n-4}{\nu-1} + 3\binom{n-4}{\nu-2}^2 = \frac{6(n-3)(n-2)\binom{n-4}{\nu-4}\binom{n-4}{\nu-2}}{\nu(\nu-1)(\nu-2)(\nu-3)},}

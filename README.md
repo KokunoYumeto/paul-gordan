@@ -9,12 +9,15 @@ typeset in LaTeX from scans of the prints, and English translations.
 | *Ueber die Transformation der Θ-Functionen*, Habilitationsschrift (Gießen, 1863) | [German PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_German.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_German.tex) | [PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_English.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_English.tex) | complete, with [apparatus](thetafunctionen/pdf/Gordan_Thetafunctionen_Apparatus.pdf) ([LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_Apparatus.tex)) |
 | A. Clebsch and P. Gordan, *Theorie der Abelschen Functionen* (Leipzig: Teubner, 1866) | [German PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_German.tex) | [PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_English.tex) | complete |
 | *Ueber das Formensystem binaerer Formen* (Leipzig: Teubner, 1875) | [German PDF](formensystem/pdf/Gordan_Formensystem_German.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_German.tex) | [PDF](formensystem/pdf/Gordan_Formensystem_English.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_English.tex) | complete |
-| *Vorlesungen über Invariantentheorie*, ed. G. Kerschensteiner, vol. I, *Determinanten* (1885) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_German.tex) | [pp. 1–28](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_pp001-028_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_pp001-028_English.tex) | German: first transcription, complete; English: pages 1–28 |
-| *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | — | German: complete; collated in part with a second transcription |
+| *Vorlesungen über Invariantentheorie*, ed. G. Kerschensteiner, vol. I, *Determinanten* (1885) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_English.tex) | German: first transcription, complete; English: complete |
+| *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_English.tex) | German: complete; collated in part with a second transcription; English: complete |
 
 Each PDF has its LaTeX source beside it in the table; all sources are in the `tex/` folder of each work.
 
-To help translate the rest of the *Vorlesungen* with your own Claude, see [vorlesungen/translation](vorlesungen/translation).
+The English of the *Vorlesungen* was completed in November 2026; how it was made, and the records of that run, are in
+[vorlesungen/translation/english_2026-11](vorlesungen/translation/english_2026-11). The earlier files
+`Gordan_Vorlesungen_Band_I_pp001-028_English` and `_German` (the first 28 pages of the scan: the front matter and printed
+pages 1–14) stay in place for existing links; the complete volumes contain them.
 
 ## Quality and completeness
 
@@ -40,7 +43,22 @@ To help translate the rest of the *Vorlesungen* with your own Claude, see [vorle
     "mod." now follow the print throughout. Misprints of the print are kept and marked in the LaTeX source. Pages
     26–72 and 193–360 have been read once, apart from the uncertain places. The edition includes the title page,
     preface and table of contents.
-  - Four figures or ornaments are replaced by short textual stand-ins. The English covers only pages 1–28 of volume I.
+  - Four figures or ornaments are replaced by short textual stand-ins.
+  - Two passages of volume I were transcribed twice across a page break (the last lines of page 168 repeated the first
+    lines of page 169, and one line at pages 103–104). The repeats were removed on 26 November 2026; comments in the
+    LaTeX source say what was there.
+  - **English.** Both volumes are complete in English: volume I with its front matter and the publisher's pages after
+    the text, volume II with its title page, preface, table of contents and the publisher's pages. Every part was
+    checked against the German: the formulas, compared one by one by a script, are those of the German edition
+    (where a translation had changed one, the German formula was put back; where English word order moves a formula
+    within its sentence, the formulas are the same); every page of the German is there; the LaTeX compiles. Sentences
+    that run across the boundary between two parts were joined from the German. A sample was read against the German
+    sentence by sentence (volume II, pages 1–10 and 145, and volume I, page 15). The translation has 618 footnotes
+    beginning "Translator's note": the translating model's readings of formulas it took for misprints, with the
+    formula left as printed. They have been checked only by sample (14 notes: 13 right, one wrong and removed), so read
+    them as suggestions. Its records are in [vorlesungen/translation/english_2026-11](vorlesungen/translation/english_2026-11).
+  - In the German and English PDFs of both volumes, displays wider than the line are scaled to the line width, so
+    that nothing runs into the margin (26 November 2026).
 - The readers do not mark the page breaks of the prints; page references in the text refer to the prints.
 
 ## How it was made
@@ -49,9 +67,16 @@ The complete German transcriptions of both volumes of the *Vorlesungen* were mad
 2026: Claude Sonnet 5 agents at effort max (the user's default then) in Claude Code workflows, one printed page per agent. The second transcription of volume
 II, pages 1–192, used for the collation, and the first draft of its front matter were made with OpenAI models in
 ChatGPT; the disagreements and the front matter were checked against the scan by Claude Opus 5.5 (Anthropic) agents at effort max on
-27 October 2026. All other texts, including the German and English of volume I, pages 1–28, were transcribed from
-scans, and translated, by AI (OpenAI models in ChatGPT and Codex). The spot check and corrections of 27 October 2026
+27 October 2026. All other texts, including the German and English of the first 28 pages of the scan of volume I (the
+front matter and printed pages 1–14), were transcribed from scans, and translated, by AI (OpenAI models in ChatGPT
+and Codex, before 24 October 2026, at reasoning effort ultra). The spot check and corrections of 27 October 2026
 were made by Claude Opus 5.5 (Anthropic) at effort max.
+
+The rest of the English of the *Vorlesungen* (volume I from printed page 15, and all of volume II) was AI-translated by
+GPT-6.2 Sol (OpenAI) at reasoning effort max (OpenAI Batch API) on 26 November 2026, from the German LaTeX, in 58 parts
+of about ten printed pages, with a glossary after Grace and Young, *The Algebra of Invariants* (1903), and the
+earlier English as a style model. The checks, the joins between the parts and the assembly of the two volumes were
+made by Claude Opus 5.5 (Anthropic) at effort max. The run cost $15.14 in API usage.
 
 ## Sources
 

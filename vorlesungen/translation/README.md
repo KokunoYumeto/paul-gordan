@@ -1,5 +1,10 @@
 # Help translate Gordan's *Vorlesungen über Invariantentheorie* with your own Claude
 
+**Done (26 November 2026).** Both volumes are now in English: see [../tex](../tex) and [../pdf](../pdf), and the main
+[README](../../README.md). They were AI-translated by GPT-6.2 Sol (OpenAI) at reasoning effort max through the OpenAI
+Batch API; how, and the records of that run, are in [english_2026-11](english_2026-11). This kit is kept as a record
+and is no longer needed.
+
 Most of Gordan's lectures (vol. I from p. 29, and all of vol. II) exist here only in German. With Claude credits you
 are not using, both volumes can be translated into English in one run: Claude reads the German LaTeX in this kit,
 translates it (through your Anthropic API credit, or your normal Claude usage), checks its work against the scans of
