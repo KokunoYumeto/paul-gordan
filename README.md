@@ -65,8 +65,7 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
 
 The complete German transcriptions of both volumes of the *Vorlesungen* were made by Claude (Anthropic) in August
 2026: Claude Sonnet 5 agents at effort max (the user's default then) in Claude Code workflows, one printed page per agent. The second transcription of volume
-II, pages 1–192, used for the collation, and the first draft of its front matter were made with OpenAI models in
-ChatGPT; the disagreements and the front matter were checked against the scan by Claude Opus 5.5 (Anthropic) agents at effort max on
+II, pages 1–192, used for the collation, and the first draft of its front matter were made with OpenAI models in ChatGPT (August 2026, at reasoning effort ultra); the disagreements and the front matter were checked against the scan by Claude Opus 5.5 (Anthropic) agents at effort max on
 27 October 2026. All other texts, including the German and English of the first 28 pages of the scan of volume I (the
 front matter and printed pages 1–14), were transcribed from scans, and translated, by AI (OpenAI models in ChatGPT
 and Codex, before 24 October 2026, at reasoning effort ultra). The spot check and corrections of 27 October 2026
