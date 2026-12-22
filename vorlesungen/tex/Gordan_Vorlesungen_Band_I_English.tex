@@ -785,9 +785,9 @@ was composed of three simple interchanges $(2\ 5)$, $(2\ 3)$, $(2\ 1)$,
 % !PRINTED 13
 \weberpage{13}%
 %<<CONT
-and therefore belongs to the second class, whereas, for example, the simple cycle
+and therefore belongs to the second class, whereas, for example, the simple cycle\footnote{Translator's note: The first number in the lower line should be 5. In a cycle the lower line is the upper one moved on by one place.}
 \[
-\begin{pmatrix}2 & 5 & 3 & 1 & 4 \\ 5 & 3 & 1 & 4 & 2\end{pmatrix},
+\begin{pmatrix}2 & 5 & 3 & 1 & 4 \\ 2 & 3 & 1 & 4 & 2\end{pmatrix},
 \]
 because it consists of the four simple interchanges $(2\ 5)$, $(2\ 3)$, $(2\ 1)$, $(2\ 4)$, is to be counted in the first principal class.
 
@@ -840,9 +840,9 @@ If we analyze in the same way the second example given in the same section, we f
 %<<CONT
 The sum of these four odd numbers gives an even number, i.e. this substitution belongs to the first principal class.
 
-$\zeta$) Finally consider the arbitrary substitution
+$\zeta$) Finally consider the arbitrary substitution\footnote{Translator's note: The seventh number in the lower line should be 8, as in no.~9.}
 \[
-S=\begin{pmatrix}9 & 0 & 8 & 4 & 3 & 5 & 2 & 1 & 7 & 6 \\ 1 & 6 & 5 & 0 & 9 & 2 & 8 & 3 & 4 & 7\end{pmatrix}
+S=\begin{pmatrix}9 & 0 & 8 & 4 & 3 & 5 & 2 & 1 & 7 & 6 \\ 1 & 6 & 5 & 0 & 9 & 2 & 0 & 3 & 4 & 7\end{pmatrix}
 \]
 in no.~9. We decomposed it into the three general cycles\footnote{Translator's note: The fifth number in the lower line of $S_2$ is 8 in the print; it should be 9, as in the upper line of $S_3$.}
 \[
@@ -2819,7 +2819,7 @@ one obtains from it the matrix of $A_{\substack{12\\12}}$ by suppressing the fir
 \[
 A_{\substack{12\\12}} = \begin{vmatrix} a_{33} & a_{34} & a_{35} & \ldots & a_{3n}\\ a_{43} & a_{44} & a_{45} & \ldots & a_{4n}\\ a_{53} & \hdotsfor{4}\\ \hdotsfor{5}\\ a_{n3} & a_{n4} & a_{n5} & \ldots & a_{nn} \end{vmatrix},
 \]
-a matrix which can evidently also be obtained from $\Delta$ by omitting those rows and columns at whose intersections the elements $a_{11}$ and $a_{22}$ lie.
+a matrix which can evidently also be obtained from $\Delta$ by omitting those rows and columns at whose intersections the elements $a_{11}$ and $a_{12}$ lie.\footnote{Translator's note: Read \ensuremath{a_{22}} for \ensuremath{a_{12}}. The first two rows and the first two columns are omitted.}
 
 47. \textit{Calculation of the minor $A_{\substack{ir\\ks}}$.} If now, in the general case, the second-order minor $A_{\substack{ir\\ks}}$ is to be calculated, we first bring by cyclic interchange the elements $a_{ik}$ and $a_{rs}$ in the determinant $\Delta$ into the places of $a_{11}$ and $a_{22}$, respectively. If we then suppose the new determinant $D$ thus obtained to be written in the elements $b_{ik}$, in the form
 %CONT>>
@@ -5386,9 +5386,9 @@ and thus arrives at the theorem: The ray coordinates $p_{ik}$ are proportional t
 with $n$ unknowns.} It was in the first instance the problem of solving
 a linear system of equations with several unknowns that led Leibnitz
 and Cramer to the calculus of determinants. For if one considers the
-following system of linear homogeneous equations
+following system of linear homogeneous equations\footnote{Translator's note: In the first equation read \ensuremath{a_{12}x_2} for \ensuremath{a_{12}x_3}.}
 \weq{I}{\left\{\begin{array}{l}
-a_{11}x_1+a_{12}x_2+a_{13}x_3\cdots+a_{1n}x_n=0\\
+a_{11}x_1+a_{12}x_3+a_{13}x_3\cdots+a_{1n}x_n=0\\
 a_{21}x_1+a_{22}x_2+a_{23}x_3\cdots+a_{2n}x_n=0\\
 a_{31}x_1+a_{32}x_2+a_{33}x_3\cdots+a_{3n}x_n=0\\
 \hdotsfor{1}\\
@@ -5798,14 +5798,14 @@ whereby the theorem on corresponding matrices is once more verified.
 
 105. \textit{Second case. The number $\mu$ of equations is less than the number $n$ of unknowns by more than 1.} If we now pass to the general case, in which
 \[ n > \mu + 1, \]
-we are at once met by two questions, namely: 1) How does one find solutions at all? 2) What is the most general solution of such a system of homogeneous equations? We begin by answering the first question, assuming that the system of equations has the form
+we are at once met by two questions, namely: 1) How does one find solutions at all? 2) What is the most general solution of such a system of homogeneous equations? We begin by answering the first question, assuming that the system of equations has the form\footnote{Translator's note: In the second equation read \ensuremath{a_{21}x_1} for \ensuremath{a_{21}x_2}. In the last, \ensuremath{a_{\mu3}x_3} is a single term; the sign between its factors is a misprint.}
 \weq{I}{
 \left\{\begin{array}{l}
 a_{11}x_1+a_{12}x_2+a_{13}x_3+\cdots a_{1n}x_n=0 \\
-a_{21}x_1+a_{22}x_2+a_{23}x_3+\cdots a_{2n}x_n=0 \\
+a_{21}x_2+a_{22}x_2+a_{23}x_3+\cdots a_{2n}x_n=0 \\
 a_{31}x_1+a_{32}x_2 \GDots a_{3n}x_n=0 \\
 \hdotsfor{1} \\
-a_{\mu1}x_1+a_{\mu2}x_2+a_{\mu3}x_3+\cdots a_{\mu n}x_n=0,
+a_{\mu1}x_1+a_{\mu2}x_2+a_{\mu3}+x_3+\cdots a_{\mu n}x_n=0,
 \end{array}\right.
 }
 \[ \mu+1<n, \ \text{or} \]
@@ -6041,10 +6041,10 @@ We have thus obtained the theorem: ``If the rows of matrix (2) are any $\nu$ lin
 \[
 n=4,\quad \mu=2,\quad \nu=2,
 \]
-and let the system be, for example,
+and let the system be, for example,\footnote{Translator's note: The last term of the first equation should be \ensuremath{u_4x_4}.}
 \weq{I}{
 \begin{aligned}
-u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 &= 0 \\
+u_1 x_1 + u_2 x_2 + u_3 x_3 + u_3 x_4 &= 0 \\
 v_1 x_1 + v_2 x_2 + v_3 x_3 + v_4 x_4 &= 0.
 \end{aligned}
 }
@@ -6095,8 +6095,8 @@ This establishes, in the first place, the proportionality of corresponding deter
 110. Let us now seek the most general solution of the two equations (I); let it be given by
 \[ z_1\ z_2\ z_3\ z_4. \]
 
-We form the matrix
-\weq{3}{\begin{vmatrix} x_1 & x_2 & x_3 & x_4 \\ z_1 & z_2 & z_3 & z_4 \end{vmatrix},}
+We form the matrix\footnote{Translator's note: The third element of the first row should be \ensuremath{x_3}.}
+\weq{3}{\begin{vmatrix} x_1 & x_2 & x_2 & x_4 \\ z_1 & z_2 & z_3 & z_4 \end{vmatrix},}
 whose determinants may be represented by
 \[ \bar p_{ik} = x_iz_k - z_ix_k. \]
 Then the following equations also hold:\footnote{Translator's note: The last relation should read \ensuremath{\sigma\cdot q_{34}=\bar p_{12}}. As in no.~109, the complementary columns to 3 and 4 are 1 and 2 in that order.}
@@ -9251,9 +9251,9 @@ represented by:
 %<<CONT
 If, as before (cf. no.~112), we denote its $n+1$ determinants, taken with
 alternating signs and obtained by suppressing the $1^{\mathrm{st}}$,
-$2^{\mathrm{nd}} \ldots (n+1)^{\mathrm{th}}$ columns, respectively, by
+$2^{\mathrm{nd}} \ldots (n+1)^{\mathrm{th}}$ columns, respectively, by\footnote{Translator's note: The last of them should be \ensuremath{p_n}, as in the formulas below.}
 \[
-p_0, \quad p_1, \quad p_2 \ldots p_n,
+p_0, \quad p_1, \quad p_2 \ldots p_x,
 \]
 then we obtain:
 \[

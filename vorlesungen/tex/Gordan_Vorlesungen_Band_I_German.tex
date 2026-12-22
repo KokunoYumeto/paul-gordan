@@ -845,7 +845,7 @@ setzte sich zusammen aus drei einfachen Vertauschungen $(2\ 5)$, $(2\ 3)$, $(2\ 
 %<<CONT
 also gehört er der zweiten Klasse an, während z.\,B. der einfache Cyclus
 \[
-\begin{pmatrix}2 & 5 & 3 & 1 & 4 \\ 5 & 3 & 1 & 4 & 2\end{pmatrix},
+\begin{pmatrix}2 & 5 & 3 & 1 & 4 \\ 2 & 3 & 1 & 4 & 2\end{pmatrix},
 \]
 da er aus den vier einfachen Vertauschungen $(2\ 5)$, $(2\ 3)$, $(2\ 1)$, $(2\ 4)$ besteht, unter die erste Hauptklasse zu rechnen ist.
 
@@ -895,7 +895,7 @@ Die Summe dieser vier ungeraden Zahlen giebt eine gerade, d.\,h. diese Substitut
 
 $\zeta$) Betrachten wir endlich die beliebige Substitution
 \[
-S = \begin{pmatrix}9 & 0 & 8 & 4 & 3 & 5 & 2 & 1 & 7 & 6 \\ 1 & 6 & 5 & 0 & 9 & 2 & 8 & 3 & 4 & 7\end{pmatrix}
+S = \begin{pmatrix}9 & 0 & 8 & 4 & 3 & 5 & 2 & 1 & 7 & 6 \\ 1 & 6 & 5 & 0 & 9 & 2 & 0 & 3 & 4 & 7\end{pmatrix}
 \]
 in Nr.~9. Wir zerlegten sie in die drei allgemeinen Cyclen
 \[
@@ -2802,7 +2802,7 @@ so erhält man daraus die Matrix von $A_{\substack{12\\12}}$ durch Unterdrückun
 \[
 A_{\substack{12\\12}} = \begin{vmatrix} a_{33} & a_{34} & a_{35} & \ldots & a_{3n}\\ a_{43} & a_{44} & a_{45} & \ldots & a_{4n}\\ a_{53} & \hdotsfor{4}\\ \hdotsfor{5}\\ a_{n3} & a_{n4} & a_{n5} & \ldots & a_{nn} \end{vmatrix},
 \]
-eine Matrix, die offenbar auch aus $\Delta$ erhalten werden kann durch Weglassung jener Zeilen und Colonnen, in deren Schnittpunkten die Elemente $a_{11}$ $a_{22}$ sich befinden.
+eine Matrix, die offenbar auch aus $\Delta$ erhalten werden kann durch Weglassung jener Zeilen und Colonnen, in deren Schnittpunkten die Elemente $a_{11}$ $a_{12}$ sich befinden.
 
 47. \textit{Berechnung des Minors $A_{\substack{ir\\ks}}$.} Ist nun im allgemeinen Falle der Minor zweiter Ordnung $A_{\substack{ir\\ks}}$ zu berechnen, so bringen wir zunächst durch cyclische Vertauschung die Elemente $a_{ik}$ und $a_{rs}$ in der Determinante $\Delta$ an die Stellen von $a_{11}$, bezw. $a_{22}$. Denken wir uns hierauf die erhaltene neue Determinante $D$ in den Elementen $b_{ik}$ geschrieben, so dass also
 %CONT>>
@@ -5457,7 +5457,7 @@ mit mehreren Unbekannten aufzulösen, war es zunächst, welche Leibnitz
 und Cramer auf die Determinantenrechnung führten. Betrachtet man
 nämlich das folgende System linearer homogener Gleichungen
 \weq{I}{\left\{\begin{array}{l}
-a_{11}x_1+a_{12}x_2+a_{13}x_3\cdots+a_{1n}x_n=0\\
+a_{11}x_1+a_{12}x_3+a_{13}x_3\cdots+a_{1n}x_n=0\\
 a_{21}x_1+a_{22}x_2+a_{23}x_3\cdots+a_{2n}x_n=0\\
 a_{31}x_1+a_{32}x_2+a_{33}x_3\cdots+a_{3n}x_n=0\\
 \hdotsfor{1}\\
@@ -5855,10 +5855,10 @@ so treten uns sofort zwei Fragen entgegen; nämlich: 1) Wie findet man Lösungen
 \weq{I}{
 \left\{\begin{array}{l}
 a_{11}x_1+a_{12}x_2+a_{13}x_3+\cdots a_{1n}x_n=0 \\
-a_{21}x_1+a_{22}x_2+a_{23}x_3+\cdots a_{2n}x_n=0 \\
+a_{21}x_2+a_{22}x_2+a_{23}x_3+\cdots a_{2n}x_n=0 \\
 a_{31}x_1+a_{32}x_2 \GDots a_{3n}x_n=0 \\
 \hdotsfor{1} \\
-a_{\mu1}x_1+a_{\mu2}x_2+a_{\mu3}x_3+\cdots a_{\mu n}x_n=0,
+a_{\mu1}x_1+a_{\mu2}x_2+a_{\mu3}+x_3+\cdots a_{\mu n}x_n=0,
 \end{array}\right.
 }
 \[ \mu+1<n, \ \text{oder} \]
@@ -6097,7 +6097,7 @@ n=4,\quad \mu=2,\quad \nu=2,
 etwa das System
 \weq{I}{
 \begin{aligned}
-u_1 x_1 + u_2 x_2 + u_3 x_3 + u_4 x_4 &= 0 \\
+u_1 x_1 + u_2 x_2 + u_3 x_3 + u_3 x_4 &= 0 \\
 v_1 x_1 + v_2 x_2 + v_3 x_3 + v_4 x_4 &= 0.
 \end{aligned}
 }
@@ -6149,7 +6149,7 @@ Dadurch ist zunächst die Proportionalität correspondirender Determinanten der 
 \[ z_1\ z_2\ z_3\ z_4. \]
 
 Wir bilden die Matrix
-\weq{3}{\begin{vmatrix} x_1 & x_2 & x_3 & x_4 \\ z_1 & z_2 & z_3 & z_4 \end{vmatrix},}
+\weq{3}{\begin{vmatrix} x_1 & x_2 & x_2 & x_4 \\ z_1 & z_2 & z_3 & z_4 \end{vmatrix},}
 deren Determinanten dargestellt sein mögen durch
 \[ \bar p_{ik} = x_iz_k - z_ix_k. \]
 Dann bestehen auch die Gleichungen:
@@ -9104,7 +9104,7 @@ Die Matrix dieses Systems von Gleichungen für $a_0, a_1 \ldots a_n$ ist dargest
 %<<CONT
 Bezeichnen wir wie früher (vergl. Nr.~112) die mit wechselndem Vorzeichen genommenen $n+1$ Determinanten derselben, welche durch Unterdrückung der bezw. $1^{\mathrm{ten}}$, $2^{\mathrm{ten}} \ldots (n+1)^{\mathrm{ten}}$ Colonne entstehen, mit
 \[
-p_0, \quad p_1, \quad p_2 \ldots p_n,
+p_0, \quad p_1, \quad p_2 \ldots p_x,
 \]
 so erhalten wir:
 \[
