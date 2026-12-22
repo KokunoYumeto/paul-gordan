@@ -1,0 +1,38 @@
+# Proofreading record of the *Theorie der Abelschen Functionen*
+
+| | |
+| --- | --- |
+| Read by | Claude Opus 5.6 (Anthropic) at effort max |
+| Date | 22 December 2026 |
+| German | the front matter (pp. I–XIII) and pp. 1–333: read whole against the original, the copy of the University of Toronto, [theoriederabelsc00clebuoft](https://archive.org/details/theoriederabelsc00clebuoft) at the Internet Archive. A reader of this copy corrected some formulas in pencil; doubtful places were therefore also read in the Oxford copy, [theoriederabels00clebgoog](https://archive.org/details/theoriederabels00clebgoog). The text was compared by script with a machine reading (OCR) of every page, and no passage is missing. |
+| English | the same pages: read whole against the original, that is, the corrected German text |
+| Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. What remains are translated words, ordinal numbers, and letters that a sentence repeats in only one of the languages. |
+| Still in doubt | nothing |
+
+The misprints of the print are kept in the text, also those that the authors correct in their own list (p. VIII). The
+[German–English reader](../pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) lists 195 of them with the reading that the context requires, and
+translator's notes in the English explain most of them. Each translator's note was checked in this reading.
+
+Two results of the Twelfth Part were tested numerically from the theta series, for p = 1 and p = 2. In § 91 formulas (22) and (24) lack a term that formula (18)
+supplies, and in § 92 the formula for the second simple substitution holds as printed only for the upper sign. The translator's notes at these places
+give the corrected forms. The formulas of the example in §§ 28 and 31 were computed from its table.
+
+[CHANGES.tsv](CHANGES.tsv) has one row for each change, or for each group of changes of one kind: language, printed page, text before, text after, the case,
+and a remark. Numbers of rows:
+
+| Case | German | English |
+| --- | --- | --- |
+| setting (a formula, table or heading set as in the print) | 619 | 607 |
+| formula (a wrong or missing sign, index, exponent, row or column) | 551 | 545 |
+| wording (an English sentence that now says what the German says) | 8 | 345 |
+| emphasis (letter-spaced, bold) | 131 | 131 |
+| term of the glossary | 0 | 233 |
+| translator's note; misprint of the print put back or explained | 26 | 134 |
+| punctuation | 44 | 43 |
+| words, spelling and letters | 76 | 4 |
+| misreading, omission, addition | 5 | 20 |
+| paragraph | 1 | 1 |
+
+Three things were done throughout by script and then checked, without a row for each place: the paragraphs follow the print again, one way of writing
+the formulas is used in the whole book (determinants with true columns, numbers of formulas at the left, the letter Σ where the print has it), and each
+German term has one English equivalent. In the English, *Abschnitt* is "part" and *Paragraph* (§) is "section".
