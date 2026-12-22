@@ -1,0 +1,49 @@
+% Paul Gordan, three short works: De linea geodetica (1862), Ueber die Transformation der Theta Funktionen (1863), Ueber das Formensystem binaerer Formen (1875). Compile main.tex with pdfLaTeX until the references settle.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=19.5mm,right=19.5mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[ngerman,english]{babel}
+\babelhyphenation{Floris Alderliefste}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{newunicodechar}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{url}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage,lastpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\newunicodechar{§}{\S{}}
+\newunicodechar{“}{``}
+\newunicodechar{”}{''}
+\input{style}
+\begin{document}
+{\LatinWords\input{latin_words}}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\bookmark[dest=\BookName L-la-title,level=0]{1862. On the Geodetic Line (De linea geodetica)}
+\ReadText{L}{la}{en}{Latin}{English}{1862}{AI-transcribed Latin text}{1862_latin}
+\ReadText{L}{en}{la}{English}{Latin}{1862}{English AI translation}{1862_english}
+\bookmark[dest=\BookName T-de-title,level=0]{1863. On the Transformation of the Θ-Functions}
+\ReadText{T}{de}{en}{German}{English}{1863}{AI-transcribed German text}{1863_german}
+\ReadText{T}{en}{de}{English}{German}{1863}{English AI translation}{1863_english}
+\bookmark[dest=\BookName F-de-title,level=0]{1875. On the System of Forms of Binary Forms}
+\ReadText{F}{de}{en}{German}{English}{1875}{AI-transcribed German text}{1875_german}
+\ReadText{F}{en}{de}{English}{German}{1875}{English AI translation}{1875_english}
+\pagestyle{guide}
+\input{appendix}
+\end{document}

@@ -1,0 +1,795 @@
+\TitlePage{1}{{\LARGE\gesperrt{UEBER DIE TRANSFORMATION}}\\[1.1em]
+{\small DER}\\[1.1em]
+{\Large $\Theta$ \gesperrt{FUNKTIONEN.}}\\[2.2em]
+\rule{5em}{0.4pt}\\[2.2em]
+{\large\textbf{INAUGURALABHANDLUNG}}\\[1.1em]
+DER PHILOSOPHISCHEN FACULTÄT\\[0.9em]
+{\scriptsize DER}\\[0.9em]
+LUDWIGS-UNIVERSITÄT GIESSEN\\[1.1em]
+{\large\textbf{ZUR ERLANGUNG DER VENIA LEGENDI}}\\[1.1em]
+{\scriptsize VORGELEGT}\\[0.9em]
+{\scriptsize VON}\\[0.9em]
+{\Large PAUL GORDAN,}\\[0.2em]
+{\scriptsize Dr.\ phil.}
+\vfill
+\rule{0.6\linewidth}{0.4pt}\\[1em]
+GIESSEN, 1863.\\[0.3em]
+{\scriptsize\gesperrt{DRUCK VON WILHELM KELLER.}}}
+\NextFolio{3}\SecMark{§ 1}\GSec{1}{}
+
+Die Reihe:
+\[
+\GSum{-\infty}{\infty}{\alpha}e^{a\alpha^2+2ib\alpha}
+\]
+ist für alle (reellen und imaginären) endlichen Werthe der Variabeln $b$ convergent, vorausgesetzt, daß der \Example{77}reelle Theil der Größe $a$ wesentlich negativ ist; man nennt sie $\Theta$\,Funktion und bezeichnet sie mit: $\Theta(a,b)$; die Größen $a$ und $b$, von denen sie abhängt, sollen die Namen \Example{65}Modulus und \Example{35}Argument führen.
+
+\SecMark{§ 2}\GSec{2}{}
+
+Die wichtigsten Eigenschaften der \Example{32}$\Theta$\,Funktionen bestehen in folgenden Relationen, deren Beweis wir hier übergehen können.
+
+Bedeutet $n$ irgend eine ganze Zahl, dann ist:
+\begin{gather*}
+\Theta(a,b+n\pi)=\Theta(a,b) \tag*{\textbf{1.}}\\
+e^{\tfrac{-b^2}{a}}\,\Theta(a,b)=e^{\tfrac{-(\phantom{b}+nia)^2}{a}}\,\Theta(a,b+nia) \tag*{\textbf{2.}}\\
+\Theta(a,b)=e^{an^2-2bin}\,\Theta(a,b+nia) \tag*{\textbf{3.}}\\
+\Theta(a+2n\pi,b)=\Theta(a,b) \tag*{\textbf{4.}}\\
+\Theta\left(a+n\pi,b\pm\frac{n\pi}{2}\right)=\Theta(a,b) \tag*{\textbf{5.}}\\
+\frac{\partial^2\Theta(a,b)}{\partial b^2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0 \tag*{\textbf{6.}}
+\end{gather*}
+
+\SecMark{§ 3}\GSec{3}{}
+
+Durch die Gleichungen 1) und 3) wird eine $\Theta$\,Funktion vollständig definirt. Das heißt:
+
+Genügt die \Example{84}synektische Funktion $f(b)$ den Relationen:
+\[
+\begin{aligned}
+&f(b+n\pi)=f(b)\\
+&f(b)=e^{an^2-2ibn}\,f(b+nia)
+\end{aligned}
+\]
+dann ist sie bis auf einen constanten Faktor gleich $\Theta(a,b)$.
+
+\NextFolio{4}\GUnter{Beweis.}
+
+Die 1.~Relation lehrt uns, daß die Funktion $f$ in eine Reihe von der Form:
+\[
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+\alpha ib}
+\]
+entwickelt werden kann; mit Hülfe der letzteren Formel kann man Beziehungen zwischen den Constanten $x$ aufstellen.
+
+Da die Reihen:
+\[
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2ib\alpha}
+\]
+und:
+\[
+e^{an^2-2ibn}\,f(b+nia)=\GSum{-\infty}{\infty}{\beta}e^{x_\beta+2ib\beta+an^2-2ibn-2\beta an}
+\]
+identisch sind, müssen die Coëfficienten gleichhoher Potenzen von $e^{ib}$ in beiden Reihen übereinstimmen.
+
+Setzt man daher:
+\[
+\beta=n+\alpha
+\]
+dann muß:
+\[
+x_\alpha=x_\beta-2\beta an+an^2
+\]
+sein.
+
+Diese Relation hat stets Geltung, welche ganzen Zahlen $\alpha$ und $n$ auch sein mögen; est ist daher gestattet für $\alpha$~$0$, für $n$ und für $\beta$~$\alpha$ zu setzen; dann wird:
+\[
+x_\alpha=x_0+a\alpha^2
+\]
+und wenn wir diesen Werth in unsere Gleichung substituiren:
+\[
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{a\alpha^2+2ib\alpha+x_0}
+\]
+
+\SecMark{§ 4}\GSec{4}{}
+
+Der so eben hergeleitete Satz rührt von \gesperrt{Jacobi} her und ist von demselben in fund.\ pag.~176 auf ähnliche Art wie hier bewiesen worden; er ist jedoch einer wichtigen Erweiterung fähig.
+
+Genügt die synektische Funktion $f(b)$ den Relationen:
+\[
+\begin{aligned}
+&f(b+\pi)=f(b)\\
+&f(b)=e^{c-2nib}\,f(b+ia)
+\end{aligned}
+\]
+in denen $c$ eine Constante und $n$ eine gegebene Zahl bedeutet; dann kann man $f(b)$ als eine Summe von $n$ $\Theta$\,Funktionen bestimmen, deren jede eine Potenz von $e^{ib}$ und eine willkürliche Constante zum Factor hat.
+
+\GUnter{Beweis.}
+
+Die Relation:
+\[
+f(b+\pi)=f(b)
+\]
+lehrt uns wieder, daß man die Funktion $f(b)$ in eine Reihe von der Form:
+\weq{1}{\FolioM{5}f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2ib\alpha}}
+entwickeln kann, während wir die Formel:
+\[
+f(b)=e^{c-2nib}\,f(b+ia)
+\]
+dazu benutzen, um Beziehungs-Gleichungen zwischen den Constanten $x$ aufzustellen.
+
+Aus der Identität der beiden Reihen:
+\[
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2iba}
+\]
+und:
+\[
+e^{c-2nib}\,f(b+ia)=\GSum{-\infty}{\infty}{\beta}e^{x_\beta+2ib\beta-2ibn+c-2\beta a}
+\]
+folgt, daß, wenn man:
+\[
+\beta=n+\alpha
+\]
+setzt:
+\[
+x_\alpha=x_\beta+c-2\beta a=x_{\alpha+n}+c-2an-2a\alpha
+\]
+
+Aus dieser Gleichung ersehen wir, daß die $n$ ersten der Constanten $x$ willkürlich sind, die übrigen $x$ indeß aus diesen berechnet werden können.
+
+Wir wollen nun die Reihe, in welche wir $f(b)$ entwickelt haben, in eine \Example{42}Doppel-Reihe verwandeln und setzen zu dem Ende:
+\[
+\alpha=n\gamma+\delta
+\]
+
+Damit nun $\alpha$ alle \Example{50}ganzzahligen Werthe von $-\infty$ bis $+\infty$ annehme, müssen wir bei der Summation für $\gamma$ alle Zahlen von $-\infty$ bis $+\infty$ setzen, während wir gleichzeitig über die Werthe $0$ bis $n-1$ von $\delta$ summiren.
+
+Es ergeben sich somit die beiden Formeln:
+\begin{gather*}
+f(b)=\GSum{0}{n-1}{\delta}e^{2ib\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{x_{\gamma n+\delta}+2ib\gamma n} \tag{2}\\
+x_{\gamma n+\delta}=x_{(\gamma+1)n+\delta}+c-2a\delta-2an(\gamma+1) \tag{3}
+\end{gather*}
+
+Lassen wir in Formel (3) $\gamma$ alle Werthe von $0$ bis $\gamma-1$ annehmen, dann erhalten wir folgendes System Gleichungen:
+\[
+\begin{array}{@{}r@{\;}c@{\;}l@{\;}l@{}}
+x_{n+\delta}&=&x_\delta&-c+2a\delta+2an\\[2pt]
+x_{2n+\delta}&=&x_{n+\delta}&-c+2a\delta+4an\\[2pt]
+x_{3n+\delta}&=&x_{2n+\delta}&-c+2a\delta+6an\\[2pt]
+\multicolumn{4}{c}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}\\[2pt]
+x_{\gamma n+\delta}&=&x_{(\gamma-1)n+\delta}&-c+2a\delta+2\gamma an
+\end{array}
+\]
+und wenn wir alle diese Formeln addiren:
+\[
+x_{\gamma n+\delta}=x_\delta-\gamma c+2\gamma a\delta+an(\gamma+1)\gamma
+\]
+
+Tragen wir diesen Werth in unsere Doppel-Reihe (2) ein, erhalten wir endlich:
+\[
+\begin{aligned}
+f(b)&=\GSum{0}{n-1}{\delta}e^{2ib\delta+x_\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{an\gamma^2+an\gamma-\gamma c+2\gamma a\delta+2ibn\gamma}\\
+&=\GSum{0}{n-1}{\delta}C_\delta\,e^{2ib\delta}\,\Theta\left(an,bn-\frac{ian}{2}+\frac{ic}{2}-ia\delta\right)
+\end{aligned}
+\]
+
+\NextFolio{6}\SecMark{§ 5}\GSec{5}{}
+
+Aus den Formeln 1.\ und 3.\ läßt sich leicht folgern, daß die Funktion:
+\[
+f(b)=e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)
+\]
+den Relationen genügt:
+\[
+\begin{aligned}
+&f(b+\pi)=f(b)\\
+&f(b+ia)=e^{-a+2ib}\,f(b)
+\end{aligned}
+\]
+
+Nach dem im \SR{3}{3} bewiesenen Satz ist also:
+\[
+f(b)=C\,\Theta(a,b)
+\]
+und mithin identisch:
+\weq{1}{\Theta(a,b)=C\,e^{\tfrac{b^2}{a}}\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)}
+in welcher Formel $C$ von $b$ unabhängig, also eine noch zu bestimmende Funktion von dem Modulus $a$ bedeutet.
+
+\SecMark{§ 6}\GSec{6}{}
+
+Die Bestimmung von $C$ läßt sich auf folgende Weise bewerkstelligen.~--- Substituirt man in der Formel 6.
+\[
+\frac{\partial_2\Theta(a,b)}{\partial b^2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
+\]
+für $\Theta(a,b)$ seinen Werth aus Gleichung (1), dann erhält man:
+\[
+\begin{aligned}
+&C\,e^{\tfrac{b^2}{a}}\left\{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)\left(\frac{2}{a}+\frac{4b^2}{a^2}\right)+2\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)}\cdot\frac{i\pi}{a}\cdot\frac{2b}{a}-\frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}\cdot\frac{4\pi^2}{a^2}\right\}\\
+&+4\,C\,e^{\tfrac{b^2}{a}}\left\{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)\cdot\left(\frac{-b^2}{a}\right)-\frac{\partial\Theta\left(\dfrac{\pi}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)}\cdot\frac{ib\pi}{a^2}-\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}\cdot\frac{\pi^2}{a^2}\right\}\\
+&+4\,\frac{\partial C}{\partial a}\,e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)=0
+\end{aligned}
+\]
+
+Da nun nach Formel 6:
+\[
+\frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}+4\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{\pi^2}{a}\right)}=0
+\]
+so wird:
+\[
+\frac{C}{a}+2\,\frac{\partial C}{\partial a}=0\qquad\qquad\text{also}\qquad\qquad C=\sqrt{\frac{c}{a}}
+\]
+sein, wo $c$ nun sowohl von $b$ als auch von $a$ unabhängig ist.
+
+Trägt man für $C$ seinen so eben gefundenen Werth in Gleichung (1) ein, dann ergiebt sich:
+\[
+\FolioM{7}\Theta(a,b)=\sqrt{\frac{c}{a}}\;e^{\tfrac{-b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)
+\]
+
+Die Constante $c$ läßt sich dadurch bestimmen, daß man in dieser Formel für $b$~$0$ und für $a$~$-\pi$ setzt.
+
+Man erhält alsdann:
+\[
+\Theta(-\pi,0)=\sqrt{\frac{c}{-\pi}}\;\Theta(-\pi,0)
+\]
+also:
+\[
+c=-\pi
+\]
+und:
+\GTag{\textbf{7.}}{\Theta(a,b)=\sqrt{\frac{-\pi}{a}}\;e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{bi\pi}{a}\right)}
+
+\SecMark{§ 7}\GSec{7}{}
+
+Die Quadratwurzel muß man in dieser Formel so wählen, daß ihr reeller Theil positiv ist.
+
+\GUnter{Beweis.}
+
+Für $a=-\pi$ erhält die Quadratwurzel den Werth $1$, für diesen Werth von $a$ ist also der reelle Theil der Wurzel positiv.
+
+Wäre nun für $a=a_1$ der reelle Theil der Wurzel negativ, dann müßte ein Werth $a_2$ zwischen $a_1$ und $-\pi$ liegen, für welchen der reelle Theil von $\sqrt{\dfrac{-\pi}{a_2}}$ verschwände.
+
+Dieß ist aber nicht möglich, da der reelle Theil von $a$ stets wesentlich negativ ist. (s.\ \SR{1}{1}.)
+
+\SecMark{§ 8}\GSec{8}{}
+
+Mittelst der Formel 7.\ kann man erkennen, in welcher Weise sich die Funktion $\Theta(a,b)$ der Unendlichkeit nähert, wenn der \Example{64}Modul von $a$ immer mehr und mehr abnimmt.
+
+Für kleiner werdendes $a$ nähert sich nämlich der Werth der Funktion:
+\[
+\Theta\left(\frac{\pi^2}{a},0\right)=\sqrt{\frac{-a}{\pi}}\;\Theta(a,0)
+\]
+immer mehr und mehr die Einheit.
+
+$\Theta(a,0)$ wird daher unendlich wie $\sqrt{\dfrac{-\pi}{a}}$.
+
+\SecMark{§ 9}\GSec{9}{}
+
+Die Formel 7.\ ist in der Theorie der $\Theta$\,Funktionen von großer Wichtigkeit. \gesperrt{Jacobi} hat sie, wie \gesperrt{Rosenhein} in seiner Abhandlung: \textit{sur les fonctions de deux variables et à quatre périodes} angiebt, auf eine etwas andere Weise erwiesen; wir haben hier aber diese Art des Beweises vorgezogen, weil wir die dabei angewandte Methode noch in anderer Weise verwerthen wollen.
+
+\Folio{8}Es ist bei gegenwärtiger Untersuchung nämlich unsere Absicht, indem wir von Formel 7.\ ausgehen, zu der allgemeinsten Formel zu gelangen, durch welche eine $\Theta$\,Funktion in eine andere mit einer Exponential-Funktion multiplicirte $\Theta$\,Funktion transformirt werden kann.
+
+\SecMark{§ 10}\GSec{10}{}
+
+Setzt man in Formel 7.\ statt $a$~$a+2\lambda i\pi$ und bezeichnet man die Ausdrücke:
+\[
+\frac{\pi^2}{a+2\lambda i\pi}\quad\text{und}\quad\frac{ib\pi}{a+2\lambda i\pi}
+\]
+mit $a_1$ und $b_1$, so ergiebt sich die Gleichung:
+\[
+\Theta(a,b)=\sqrt{i\,\frac{b_1}{b}}\;e^{\tfrac{b^2}{a+2\lambda i\pi}}\,\Theta(a_1,b_1)
+\]
+
+In ähnlicher Weise kann man:
+\[
+a_2=\frac{\pi^2}{a_1+2\lambda_1i\pi}\qquad\qquad b_2=\frac{ib\pi}{a_1+2\lambda_1i\pi}
+\]
+setzen, es wird dann:
+\[
+\Theta(a,b)=\sqrt{i\,\frac{b_2}{b_1}}\;e^{\tfrac{b^2}{a_1+2\lambda_1i\pi}}\,\Theta(a_2,b_2)
+\]
+
+Fährt man so fort, so kommt man zu folgendem System von Gleichungen:
+\[
+\begin{alignedat}{3}
+a_1&=\frac{\pi^2}{a_0+2\lambda_0i\pi}&\quad b_1&=\frac{ib_0\pi}{a_0+2\lambda_0i\pi}&\quad\Theta(a_0,b_0)&=\sqrt{i\,\frac{b_1}{b_0}}\;e^{\tfrac{b_0^2}{a_0+2\lambda_0i\pi}}\,\Theta(a_1,b_1)\\
+a_2&=\frac{\pi^2}{a_1+2\lambda_1i\pi}&\quad b_2&=\frac{ib_1\pi}{a_1+2\lambda_1i\pi}&\quad\Theta(a_1,b_1)&=\sqrt{i\,\frac{b_2}{b_1}}\;e^{\tfrac{b_1^2}{a_1+2\lambda_1i\pi}}\,\Theta(a_2,b_2)\\
+a_3&=\frac{\pi^2}{a_2+2\lambda_2i\pi}&\quad b_3&=\frac{ib_2\pi}{a_2+2\lambda_2i\pi}&\quad\Theta(a_2,b_2)&=\sqrt{i\,\frac{b_3}{b_2}}\;e^{\tfrac{b_2^2}{a_2+2\lambda_2i\pi}}\,\Theta(a_3,b_3)\\
+a_n&=\frac{\pi^2}{a_{n-1}+2\lambda_{n-1}i\pi}&\quad b_n&=\frac{ib_{n-1}\pi}{a_{n-1}+2\lambda_{n-1}i\pi}&\quad\Theta(a_{(n-1)},b_{(n-1)})&=\sqrt{i\,\frac{b_n}{b_{n-1}}}\;e^{\tfrac{b_{n-1}^2}{a_{n-1}+2\lambda_{(n-1)}i\pi}}\,\Theta(a_n,b_n)
+\end{alignedat}
+\]
+aus welchen, wie man leicht übersehen kann, folgende Relationen hervorgehen:
+\begin{gather*}
+a_n=\cfrac{\pi}{2\lambda_{(n-1)}i\pi+\cfrac{\pi^2}{2\lambda_{n-2}i\pi+\cfrac{\pi_2}{2\lambda_{n-3}i\pi+\cfrac{\pi_2}{\ddots\;+\cfrac{\pi^2}{2\lambda i\pi+a}}}}}\quad=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}\\
+b_n=b\,\GProd{0}{n-1}{m}\left(\frac{i\pi}{a_m+2\lambda_mi\pi}\right)=b\,\varphi(a)\\
+\Theta(a,b)=\sqrt{i^n\,\frac{b_n}{b}}\;e^{\,\sum\limits_0^{n-1}{}_m\,\tfrac{b_m^2}{a_m+2\lambda_mi\pi}}\,\Theta(a_n,b_n)
+\end{gather*}
+
+\Folio{9}Setzen wir in dieser Formel die Ausdrücke:
+\GTag{\textbf{8}\,a.:}{\sqrt{i^n\,\frac{b_n}{b}}=\chi(a)\qquad\frac{1}{b^2}\,\GSum{0}{n-1}{m}\frac{b_m^2}{a_m+2\lambda_mi\pi}=\psi(a)\qquad i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}=A}
+dann nimmt endlich unsere Gleichung die Form an:
+\GTag{\textbf{8}\,b.}{\Theta(a,b)=\chi(a)\,e^{b^2\psi(a)}\,\Theta\left(A,b\varphi(a)\right)}
+und es besteht zwischen den Größen $\varphi(a)$ und $\psi(a)$ die Relation:
+\GTag{\textbf{9.}}{\chi^8(a)=\varphi^4(a)}
+
+\SecMark{§ 11}\GSec{11}{}
+
+Aus der Entwickelung des \Example{60}Kettenbruches für $A$ kann man leicht erkennen, daß die Zahlen $\alpha\;\beta\;\gamma\;\delta$ folgenden Bedingungen unterliegen:
+\begin{gather*}
+\alpha\delta-\beta\gamma=1 \tag{1}\\
+(\alpha-\beta)(\gamma-\delta)\text{ ist ungrade} \tag{2}
+\end{gather*}
+
+Genügen umgekehrt irgend vier Zahlen $\alpha\;\beta\;\gamma\;\delta$ diesen beiden Bedingungen, dann läßt sich stets der Bruch:
+\[
+A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
+\]
+in einen Kettenbruch von obiger Form entwickeln; es findet dann stets eine Identität wie die Gleichung 8.\ statt.
+
+Es ist uns mithin gestattet, für die Folge anzunehmen, daß die Zahlen $\alpha\;\beta\;\gamma\;\delta$ gegeben seien; es handelt sich jetzt darum, für diesen Fall die Funktionen $\varphi(a)$, $\psi(a)$ und $\chi(a)$ zu bestimmen.
+
+\SecMark{§ 12}\GSec{12}{}
+
+Um diesen Zweck zu erreichen, wollen wir ein ähnliches Verfahren anwenden, wie dasjenige, vermittelst dessen die Constante $C$ im \SR{5}{5}.\ ermittelt worden ist.
+
+Wir gehen wieder von der Formel 6.\ aus:
+\[
+\frac{\partial_2\Theta(a,b)}{\partial b_2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
+\]
+und substituiren in derselben für $\Theta(a,b)$ seinen Werth aus Gleichung 8.; es ergiebt sich dann die Gleichung:
+\[
+\begin{aligned}
+&\chi(a)\,e^{b^2\psi(a)}\left\{\Theta\left(A,b\varphi(a)\right)\left(4b^2\psi^2(a)+2\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left(4b\varphi(a)\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}\cdot\varphi^2(a)\right\}\\
+&+4\,\chi(a)\,e^{b^2\psi(a)}\left\{\Theta\left(A,b\varphi(a)\right)\left(b^2\psi'(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left(b\varphi'(a)\right)+\frac{\partial_2\Theta\left(A,b\varphi(a)\right)}{\partial A}\cdot\frac{dA}{da}\right\}\\
+&+4\,\chi'(a)\,e^{b^2\psi(a)}\,\Theta\left(A,b\varphi(a)\right)=0
+\end{aligned}
+\]
+
+Nun ist aber nach Formel 6.:
+\[
+\frac{\partial^2\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}+4\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}=0
+\]
+\Folio{10}mithin:
+\weq{1}{\begin{aligned}
+&\Theta\left(A,b\varphi(a)\right)\left\{4b^2\psi^2(a)+2\psi(a)+4b^2\psi'(a)+4\,\frac{\chi'(a)}{\chi(a)}\right\}+4b\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left\{\varphi(a)\psi(a)+\varphi'(a)\right\}\\
+&\hspace{7em}\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}\left\{4\,\frac{dA}{da}-4\varphi^2(a)\right\}=0
+\end{aligned}}
+
+Diese Gleichung gilt für alle Werthe von $a$ und $b$; man kann also $b=0$ annehmen. Dann wird aber:
+\begin{gather*}
+\Theta(A,0)\left\{2\psi(a)+4\,\frac{\chi'(a)}{\chi(a)}\right\}+\frac{d\Theta(A,0)}{dA}\left\{4\,\frac{dA}{da}-4\varphi^2(a)\right\}=0\\
+d\log\Theta(A,0)=\frac{2\psi(a)+4\,\dfrac{\chi'(a)}{\chi(a)}}{4\varphi^2(a)-4\,\dfrac{dA}{da}}\,dA
+\end{gather*}
+
+Es ist aber augenscheinlich $\log\Theta(A,0)$ nicht das Integral einer rationalen Funktion von $A$; es kann dieser Gleichung daher nur dadurch Genüge geschehen, daß auf der rechten Seite Zähler und Nenner einzeln verschwinden.
+
+Es ist also:
+\begin{gather*}
+\psi(a)+2\,\frac{\chi'(a)}{\chi(a)}=0 \tag{2}\\
+\frac{dA}{da}=\varphi^2(a) \tag{3}
+\end{gather*}
+und da, wie man sich leicht überzeugen kann, in Gleichung (1) sowohl der Coëfficient von $b$ als auch der von $b^2$ verschwinden muß:
+\begin{gather*}
+\psi^2(a)+\psi'(a)=0 \tag{4}\\
+\varphi(a)\psi(a)+\varphi'(a)=0 \tag{5}
+\end{gather*}
+
+Nimmt man zu diesen Formeln noch die Formel 8\,a.:
+\[
+A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
+\]
+hinzu, so lassen sich leicht die Funktionen $\varphi(a)\;\psi(a)\;\chi(a)$ auswerthen; man findet:
+\[
+\begin{aligned}
+\varphi(a)&=\frac{i\pi}{\gamma a+\delta i\pi}\\
+\psi(a)&=\frac{\gamma}{\gamma a+\delta i\pi}\\
+\chi(a)&=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}
+\end{aligned}
+\]
+in welcher Formel wir den reellen Theil der Quadratwurzel stets positiv annehmen wollen. Die Größe $c$ ist sowohl von $b$ als auch von $a$ unabhängig, hängt also nur von den Zahlen $\alpha\;\beta\;\gamma\;\delta$ ab; aus Gleichung 9.\ finden wir, daß diese Constante $c$ der Gleichung genügt:
+\GTag{\textbf{10.}}{c^8=1}
+
+Durch Substitution der Werthe von $\varphi(a)\;\psi(a)$ und $\chi(a)$ in die Gleichung 8\,b.\ erhält man endlich:
+\GTag{\textbf{11.}}{\FolioM{11}\Theta(a,b)=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{bi\pi}{\gamma a+\delta i\pi}\right)}
+
+\SecMark{§ 13}\GSec{13}{}
+
+Diese Gleichung nimmt eine etwas übersichtlichere Form an, wenn wir die neuen Veränderlichen $\omega\;\omega_1$ und $b_1$ einführen, welche wir durch die Formeln definiren:
+\GRef{(1)}{\left.\begin{aligned}
+\omega&=\gamma a+\delta i\pi\\
+\omega_1&=\gamma A-\alpha i\pi\\
+b_1&=b\,\sqrt{\frac{\pi}{\omega}}
+\end{aligned}\;\right\}}
+
+Durch Substitution dieser Variabeln in die Formel 11., ergiebt sich die Gleichung:
+\GTag{\textbf{12.}}{\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}\right)=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)}
+und aus den Formeln (1) selbst:
+\GTag{\textbf{13.}}{\omega\omega_1=\pi^2}
+
+Es giebt eine einfache Probe, durch welche man sich nachträglich von der Richtigkeit der Formel 12.\ überzeugen kann; es läßt sich nämlich leicht übersehen, daß der Ausdruck auf der rechten Seite unverändert bleibt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $\pi$ vermehrt; und den Faktor: $e^{-\tfrac{\omega-\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}}$ annimmt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $i\,\dfrac{\omega-\delta i\pi}{\gamma}$ vermehrt.
+
+\SecMark{§ 14}\GSec{14}{}
+
+Wir haben oben (\SR{11}{11}) gezeigt, daß die ganzen Zahlen $\alpha\;\beta\;\gamma\;\delta$ den beiden Bedingungen unterworfen sind, daß:
+\begin{gather*}
+\alpha\delta-\beta\gamma=1 \tag*{1.}\\
+(\alpha-\beta)(\gamma-\delta)\qquad\text{ungrade ist.} \tag*{2.}
+\end{gather*}
+
+Diese Bedingungen können dadurch identisch erfüllt werden, daß man die Zahlen $\alpha\;\beta\;\gamma\;\delta$ von $4$ andern Zahlen $\alpha_1\;\beta_1\;\gamma_1\;\delta_1$, welche nur der einen Bedingung:
+\GTag{\textbf{14.}}{\alpha_1\delta_1-\beta_1\gamma_1=1}
+genügen, durch die Relationen abhängen läßt:
+\[
+\begin{aligned}
+\alpha&=\alpha_1-\alpha_1\gamma_1\\
+\beta&=\gamma_1\{\beta_1^2-\alpha_1^2\delta_1-\alpha_1\beta_1\delta_1\}+\alpha_1\delta_1(\alpha_1-1)\\
+\gamma&=\gamma_1\\
+\delta&=\delta_1+\gamma_1\delta_1(\alpha_1-\beta_1)=\alpha_1\delta_1\{\gamma_1+\delta_1\}
+\end{aligned}
+\]
+
+Substituirt man diese Werthe in die Formel 12., dann ergiebt sich die Gleichung:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta_1i\pi-\gamma_1\delta_1(\alpha_1-\beta_1)i\pi}{\gamma_1},b\,\sqrt{\frac{\omega}{\pi}}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma_1\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha_1i\pi-\alpha_1\gamma_1i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)
+\end{aligned}
+\]
+\Folio{12}welche, wenn man die Indices fortläßt, und Formel 5.\ anwendet, in folgende übergeht:
+\GTag{\textbf{15.}}{\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta}{2}\,\pi+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}\right)
+\end{aligned}}
+oder, wenn man zurück substituirt:
+\begin{gather*}
+\frac{\omega-\delta i\pi}{\gamma}=a\qquad\qquad b\,\sqrt{\frac{\omega}{\pi}}=b_1\\
+\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right)
+\end{aligned} \tag*{\textbf{16.}}
+\end{gather*}
+
+\SecMark{§ 15}\GSec{15}{}
+
+Diese Formel ist die Allgemeinste, durch welche eine $\Theta$\,Funktion in eine andere transformirt werden kann; man kann sie (\gesperrt{Jacobi}, Brief an Hermite. Crelle Bd.~30) benutzen, um langsam convergente $\Theta$\,Reihen durch schnell convergente auszuwerthen.
+
+Ist nämlich der reelle Theil des Modulus $a$ numerisch kleiner als $\pi\,\sqrt{\dfrac{3}{4}}$, dann kann stets ein Modulus von der Form:
+\[
+i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}\qquad(\text{wo }\alpha\delta-\beta\gamma=1\text{ ist})
+\]
+so bestimmt werden, daß sein reeller Theil den von $a$ numerisch übertrifft.
+
+Im entgegengesetzten Falle ist dieß unmöglich.
+
+\SecMark{§ 16}\GSec{16}{}
+
+Ehe wir zur Auswerthung der Constanten $c$ übergehen, wollen wir die Formel 15.\ in eine etwas allgemeinere Form bringen.
+
+Setzt man in derselben statt $b$ das Binom $b+\dfrac{\mu\pi}{\gamma}\,\sqrt{\dfrac{\omega_1}{\pi}}$, dann geht sie in folgende über:
+\GRef{(s. F. 3)}{\begin{aligned}[b]
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\tfrac{\gamma}{\pi}\left(b+\tfrac{\mu\pi}{\gamma}\sqrt{\tfrac{\omega_1}{\pi}}\right)^2}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}+\mu i\left(\frac{\omega_1+\alpha i\pi}{\gamma}\right)\right)\\
+&=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2b\mu\sqrt{\tfrac{\omega_1}{\pi}}+\mu^2\tfrac{\omega_1}{\gamma}-\mu^2\left(\tfrac{\omega_1+\alpha i\pi}{\gamma}\right)+2\mu i\left(ib\sqrt{\tfrac{\omega_1}{\pi}}+\tfrac{\alpha\pi}{2}+\tfrac{\mu\alpha\pi}{\gamma}\right)}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right)
+\end{aligned}}
+und es ist mithin:
+\GTag{\textbf{17.}}{\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\pi}}\;e^{\gamma\tfrac{b^2}{\pi}+\mu^2\tfrac{\alpha i\pi}{\gamma}+\mu\alpha i\pi}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right)
+\end{aligned}}
+
+\NextFolio{13}\SecMark{§ 17}\GSec{17}{}
+
+Nachdem nun alle nöthigen Vorbereitungen getroffen worden sind, können wir endlich zur Auswerthung der Constante $c$ übergehen.
+
+Hierbei muß unterschieden werden, ob die Zahl $\gamma$ ungrade oder grade ist, da die Methoden, deren wir uns zur Bestimmung von $c$ bedienen wollen, in mehreren Punkten von einander abweichen.
+
+Wir beginnen unsere Uutersuchung für den Fall, daß:
+\[
+\gamma\text{ ungrade}
+\]
+ist. Um nicht noch Unterfälle unterscheiden zu müssen, setzen wir:
+\weq{1}{\alpha=2p+\lambda\gamma}
+dann sind die Zahlen $\alpha$ und $\lambda$ zugleich grade und ungrade und Formel 17.\ geht in folgende über:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2p\tfrac{\mu^2i\pi}{\gamma}+\lambda\mu^2i\pi+\lambda\mu i\pi}\,\Theta\left(\frac{\omega_1+2pi\pi+\lambda\gamma i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\lambda\pi}{2}+2p\,\frac{\mu\pi}{\gamma}\right)
+\end{aligned}
+\]
+
+Nun ist aber $\mu^2+\mu$ stets grade, mithin $e^{\lambda\mu^2i\pi+\lambda\mu i\pi}=1$; also, wenn man Formel 5.\ anwendet:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2p\mu^2\tfrac{i\pi}{\gamma}}\,\Theta\left(\frac{\omega_1+2pi\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+2p\mu\,\frac{\pi}{\gamma}\right)
+\end{aligned}
+\]
+oder, wenn man statt der $\Theta$\,Funktionen die Reihen substituirt, welche sie darstellen:
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{\tfrac{\omega}{\gamma}u^2+2biu\sqrt{\tfrac{\omega}{\pi}}-\tfrac{\delta i\pi}{\gamma}u^2+iu\delta\pi(\lambda+\beta)+\tfrac{2\mu i\pi u}{\gamma}}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega_1}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}+\tfrac{2pi\pi}{\gamma}t^2+4p\tfrac{\mu i\pi}{\gamma}t+\tfrac{2pi\pi}{\gamma}\mu^2}
+\end{aligned}
+\]
+
+Setzen wir nun in dieser Formel der Reihe nach für $\mu$ die Werthe:
+\[
+0\quad1\quad2\quad.\quad.\quad.\quad.\quad.\quad\gamma-1
+\]
+und summiren wir die auf diese Weise entstehenden Gleichungen, dann ergiebt sich:
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{\tfrac{\omega}{\gamma}u^2+2biu\sqrt{\tfrac{\omega}{\pi}}-\tfrac{\delta i\pi}{\gamma}u^2+iu\delta\pi(\lambda+\beta)}\,\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2\mu i\pi u}{\gamma}}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}}\,\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}(\mu+t)^2}
+\end{aligned}
+\]
+
+Die Summe:
+\[
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}(\mu+t)^2}
+\]
+\Folio{14}ist von $t$ völlig unabhängig; also gleich der Summe:
+\[
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}\mu^2}
+\]
+
+Diese letztere führt den Namen \Example{51}\gesperrt{Gauß}'sche Reihe, da derselbe der Erste war, welcher sie gründlich untersuchte; wir werden uns hier seiner Bezeichnungsweise bedienen und ihren Werth mit $\varphi(p,\gamma)$ bezeichnen.
+
+Auf der linken Seite unserer Gleichung kommt die Summe:
+\[
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2ui\pi}{\gamma}\mu}
+\]
+vor; diese nimmt den Werth $\gamma$ an, wenn $u$ ein \Example{66}Multiplum von $\gamma$ ist, verschwindet jedoch im anderen Falle.
+
+Es ist uns daher gestattet, an Stelle von $u$~$\gamma v$ zu setzen, und müssen wir alsdann bei der Summation für $v$ alle ganzzahligen Wertke von $-\infty$ bis $+\infty$ nehmen.
+
+Auf diese Weise gelangen wir zu der Formel:
+\[
+\begin{aligned}
+&\gamma\,\GSum{-\infty}{\infty}{v}e^{\omega\gamma v^2+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\,v-\delta i\pi\gamma v^2+i\gamma v\delta\pi(\lambda+\beta)}\\
+&\quad=c\,\varphi(p,\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega_1}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}}
+\end{aligned}
+\]
+oder:
+\[
+\gamma\,\Theta\left(\gamma\omega,\gamma b\,\sqrt{\frac{\omega}{\pi}}-\frac{\pi\gamma\delta}{2}(1+\lambda+\beta)\right)=c\,\varphi(p,\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)
+\]
+und, wenn wir:
+\[
+\omega=-\pi,\qquad\omega_1=-\pi,\qquad b=0
+\]
+setzen:
+\[
+\gamma\,\Theta\left(-\gamma\pi,\frac{\delta\pi}{2}(1+\alpha+\beta)\right)=c\,\varphi(p,\gamma)\;\Theta\left(\frac{-\pi}{\gamma},0\right)
+\]
+
+Nun ist aber, da $\gamma$ ungrade ist:
+\GRef{(s. F. 14)}{\delta(\alpha+\beta+1)\;\text{ stets grade}}
+und nach Formel 7.:
+\[
+\Theta\left(\frac{-\pi}{\gamma},0\right)=\sqrt{\gamma}\;\Theta(-\gamma\pi,0)
+\]
+mithin:
+\[
+\frac{1}{c}=\frac{\varphi(p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi(4p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi\left((2\alpha-2\lambda\gamma),\gamma\right)}{\sqrt{\gamma}}=\frac{\varphi(2\alpha,\gamma)}{\sqrt{\gamma}}
+\]
+
+Tragen wir diesen Werth in Gleichung 16.\ ein, dann erhalten wir für den Fall, daß $\gamma$ ungrade ist, die Gleichung:
+\GTag{\textbf{18.}}{\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=\frac{\sqrt{\gamma}}{\varphi(2\alpha,g)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right)
+\end{aligned}}
+
+\SecMark{§ 18}\GSec{18}{}
+
+Gehen wir nun zu dem 2.~Falle über und nehmen wir an, daß
+\[
+\gamma\;\text{ grade}
+\]
+\Folio{15}ist. Die Zahlen $\alpha$ und $\delta$ sind dann ungrade, und die Gleichung 17.\ kann in folgende Form gebracht werden:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+(\beta+1)\,\frac{\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\gamma}}\;e^{\gamma\tfrac{b^2}{\pi}+\mu^2\tfrac{\alpha i\pi}{\gamma}+\mu i\pi}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}+\frac{\alpha\mu\pi}{\gamma}\right)
+\end{aligned}
+\]
+
+Wir verfahren nun in ähnlicher Weise, wie oben.
+
+Für die $\Theta$\,Funktionen führen wir die von ihnen dargestellten Reihen ein; dann setzen wir für $\mu$ alle ganzen Zahlen von $0$ bis $2\gamma-1$ und summiren die auf diese Weise erhaltenen Gleichungen.
+
+Der Grund, warum wir dieses Mal die Summation über $2\gamma$ Glieder statt über $\gamma$ Glieder ausführen, besteht darin, daß wir sonst möglicher Weise auf beiden Seiten der resultirenden Gleichung identisch $0$ erhalten würden, aus welchem Resultate sich keine Schlüsse über den Werth der Constante $c$ ziehen ließen.
+
+Führen wir die angedeuteten Operationen aus, dann erhalten wir die Formel:
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{u^2\tfrac{\omega}{\gamma}-u^2\tfrac{\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}\,u+ui\pi(\beta+1)}\,\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\mu i\pi}{\gamma}\left(u-\tfrac{\gamma}{2}\right)}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{t^2\tfrac{\omega_1}{\gamma}-2b\sqrt{\tfrac{\omega_1}{\pi}}\,t+ti\pi}\,\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\alpha i\pi}{2\gamma}(t+\mu)^2}
+\end{aligned}
+\]
+
+Nun ist:
+\[
+\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\alpha i\pi}{2\gamma}(t+\mu)^2}=\varphi(\alpha,2\gamma)
+\]
+und die Summe:
+\[
+\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\mu i\pi}{\gamma}\left(u-\tfrac{\gamma}{2}\right)}
+\]
+gleich $2\gamma$, wenn $u$ von der Form $v\gamma+\dfrac{\gamma}{2}$ ist; diese letztere verschwindet aber für jeden anderen Werth von $u$.
+
+Es ist also auch hier ähnlich, wie wir es im vorigen Falle gethan haben, gestattet, für $u$~$v\gamma+\dfrac{\gamma}{2}$ zu setzen, und müssen wir alsdann über alle ganzzahligen Werthe von $v$ von $-\infty$ bis $+\infty$ summiren. Es wird dann:
+\[
+\begin{aligned}
+&2\gamma\,\GSum{-\infty}{\infty}{v}e^{\gamma\omega\left(v+\tfrac{1}{2}\right)^2-\gamma\delta i\pi\left(v+\tfrac{1}{2}\right)^2+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\left(v+\tfrac{1}{2}\right)+\gamma i\pi(\beta+1)\left(v+\tfrac{1}{2}\right)}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\varphi(\alpha,2\gamma)\,\GSum{-\infty}{\infty}{t}e^{\omega_1\tfrac{t^2}{\gamma}-2bt\sqrt{\tfrac{\omega_1}{\pi}}+i\pi t}\\
+&2\gamma\,\GSum{-\infty}{\infty}{v}e^{v^2\gamma\omega+v\gamma\omega+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\,v+\gamma\tfrac{\omega}{4}-\gamma\delta\tfrac{i\pi}{4}+\gamma ib\sqrt{\tfrac{\omega}{\pi}}+\gamma i\pi\left(\tfrac{\beta+1}{2}\right)}\\
+&\quad=c\,\varphi(\alpha,2\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}\right)
+\end{aligned}
+\]
+
+\[
+\FolioM{16}\begin{aligned}
+&2\gamma\,e^{\gamma\tfrac{\omega}{4}-\gamma\delta\tfrac{i\pi}{4}+\gamma ib\sqrt{\tfrac{\omega}{\pi}}+\gamma\tfrac{i\pi}{2}(\beta+1)}\,\Theta\left(\gamma\omega,\gamma b\,\sqrt{\frac{\omega}{\pi}}-i\gamma\,\frac{\omega}{2}\right)\\
+&\quad=c\,\varphi(\alpha,2\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}\right)
+\end{aligned}
+\]
+
+Setzen wir hier:
+\[
+\omega=\frac{-\pi}{\gamma};\quad\omega_1=-\gamma\pi;\quad b\,\sqrt{\frac{\omega}{\pi}}=\frac{i\omega}{2}=\frac{-i\pi}{2\gamma};\quad b=\frac{\pm\pi}{2\sqrt{\gamma}};\quad ib\,\sqrt{\frac{\omega_1}{\pi}}=\pm\frac{\pi}{2};\quad\gamma\,\frac{b^2}{\pi}=\frac{\pi}{4}
+\]
+dann wird:
+\[
+\begin{gathered}
+2\gamma\,e^{-\tfrac{\pi}{4}-\gamma\delta\tfrac{i\pi}{4}+\tfrac{\pi}{2}+\gamma\tfrac{i\pi}{2}(\beta+1)}\,\Theta(-\pi,0)=c\,\varphi(\alpha,2\gamma)\,e^{\tfrac{\pi}{4}}\\
+2\sqrt{\gamma}\;{}^{\gamma\tfrac{i\pi}{4}(2\beta+2-\delta)}=c\,\varphi(\alpha,2\gamma)
+\end{gathered}
+\]
+
+Durch Substitution dieses Werthes in Gleichung 16.\ erhalten wir für den Fall, daß $\gamma$ grade ist, die Formel:
+\GTag{\textbf{19.}}{\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=2\,\frac{\sqrt{\gamma}}{\varphi(\alpha,2\gamma)}\;e^{\gamma\tfrac{i\pi}{4}(2\beta+2-\delta)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right)
+\end{aligned}}
+
+\SecMark{§ 19}\GSec{19}{}
+
+Da die \gesperrt{Gauß}'schen Reihen für alle Werthe von $\alpha$ und $\gamma$ sowohl von \gesperrt{Gauß} selbst in seiner Abhandlung: \textit{summatio quarundam serierum singularium}, als auch von \gesperrt{Dirichlet} in mehreren im 17.\ und 18.\ Theile des Crelle'schen Journals veröffentlichten Abhandlungen ausgerechnet sind, so ist eigentlich unser Zweck erreicht, da wir allgemeine Formeln zur Transformation der $\Theta$\,Funktionen aufgestellt haben.
+
+Wir glauben jedoch, daß es von einigem Interesse sein werde, wenn wir die \gesperrt{Gauß}'schen Reihen direkt aus unseren Formeln auswerthen.
+
+Um jedoch nicht zu weitschweifig zu werden, wollen wir hier nur die Summe:
+\[
+\varphi(1,\gamma)
+\]
+für den Fall bestimmen, wo $\gamma$ ungrade ist, da man die anderen \gesperrt{Gauß}'schen Reihen aus dieser leicht ausrechnen kann.
+
+\SecMark{§ 20}\GSec{20}{}
+
+Um unseren Zweck zu erreichen, gehen wir von Formel 18.\ aus und setzen in derselben:
+\[
+\alpha=2\qquad\quad\beta=1\qquad\quad\delta=\frac{\gamma+1}{2}\qquad\quad a=-\pi\qquad\quad b=0
+\]
+es wird dann:
+\GRef{(1)}{\Theta\left(-\pi,\frac{\delta\pi}{2}\right)=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\Theta\left(i\pi\,\frac{2-i\pi}{\gamma-\delta i},0\right)}
+
+Es läßt sich nun in ähnlicher Weise, wie wir es im \SR{10}{10} gethan haben, folgendes System von Gleichungen ableiten:
+\GRef{(s. F. 7.)}{\FolioM{17}\Theta\left(i\pi\,\frac{2-i}{\gamma-\delta i},0\right)=\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)}
+\GRef{(s. F. 5.)}{\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)=\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)}
+\GRef{(s. F. 7.)}{\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)=\sqrt{i(2-i)}\;e^{\delta^2\tfrac{i\pi}{4}(i-2)}\,\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)}
+\GRef{(s. F. 1 und 4.)}{\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)=\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)}
+\GRef{(s. F. 7.)}{\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)=e^{\delta^2\tfrac{\pi}{4}}\,\Theta\left(-\pi,\frac{\delta\pi}{2}\right)}
+
+Multiplicirt man alle diese Formeln (incl.\ F. (1)) mit einander, dann erhält man die Gleichung:
+\[
+1=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}\;e^{-\delta^2\tfrac{i\pi}{2}}
+\]
+oder da:
+\[
+-\delta^2=-\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{1}{4}=\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{3}{4}\qquad\qquad\operatorname{mod}\,(4)
+\]
+\GRef{20}{\varphi(1,\gamma)=e^{\tfrac{i\pi}{\gamma}(\gamma^2-2\gamma-3)}\,\sqrt{\gamma}\;\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}}
+
+\SecMark{§ 21}\GSec{21}{}
+
+Die Quadratwurzeln, welche in dieser Formel vorkommen, sind alle so zu nehmen, daß ihr reeller Theil positiv ist; die \gesperrt{Gauß}'sche Reihe $\varphi(1,\gamma)$ ist daher eindeutig bestimmt.
+
+Um indeß den Ausdruck auf der rechten Seite der Gleichung 20.\ in eine einfachere Form zu bringen, betrachten wir die Funktionen $f(x)$, welche wir durch die Gleichung:
+\[
+f(x)=\sqrt{\frac{1}{\gamma x-\delta i}}\;\sqrt{i\,\frac{\gamma x-\delta i}{2-i}}
+\]
+und durch die Bedingung definiren, daß die reellen Theile der Quadratwurzeln positiv genommen werden sollen.
+
+Die Funktion $f(x)$ ändert ihren Werth nicht, wenn man die Varieble $x$ irgend welche reelle Werthe continuirlich durchlaufen läßt, hat also für $x=1$ denselben Werth, wie für $x=\dfrac{\delta}{\gamma}$.
+
+Hieraus folgt, daß:
+\[
+\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}=\sqrt{i\,\frac{\delta-\delta i}{2-i}}\;\sqrt{\frac{1}{\delta-\delta i}}=\sqrt{i\,\frac{1-i}{2-i}}\;\sqrt{\frac{1}{1-i}}
+\]
+
+Ebenso läßt sich nachweisen, daß:
+\[
+\sqrt{i\,\frac{1-i}{2-i}}\;\sqrt{i(2-i)}=\sqrt{i\,\frac{1-i}{1-i}}\;\sqrt{i(1-i)}=\sqrt{i}\;\sqrt{i(1-i)}
+\]
+
+\NextFolio{18}\SecMark{§ 22}\GSec{22}{}
+
+Trägt man diese Werthe für die Wurzeln in die Formel 20.\ ein, dann wird:
+\[
+\begin{aligned}
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{\frac{1}{1-i}}\;\sqrt{i}\;\sqrt{i(1-i)}\\
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{\sqrt{2}\;e^{\tfrac{i\pi}{4}}}\;\sqrt{e^{\tfrac{i\pi}{2}}}\;\sqrt{\frac{e^{\tfrac{i\pi}{4}}}{\sqrt{2}}}\\
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{e^{\tfrac{i\pi}{4}}}\;\sqrt{e^{\tfrac{i\pi}{2}}}\;\sqrt{e^{\tfrac{i\pi}{4}}}
+\end{aligned}
+\]
+
+Nun sind aber diejenigen Werthe der Wurzeln, für welche der reelle Theil positiv ist:
+\[
+e^{\tfrac{i\pi}{8}}\qquad\qquad e^{\tfrac{i\pi}{4}}\qquad\qquad e^{\tfrac{i\pi}{8}}
+\]
+mithin:
+\[
+\varphi(1,\gamma)=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma-1)^2}
+\]
+\GRule
+
+\ThesesTitle{{\Huge\gesperrt{THESEN,}}\\[2.2em]
+{\small welche}\\[1.6em]
+{\Large\textbf{zur Erlangung der venia legendi}}\\[1.6em]
+{\small an der}\\[1.4em]
+{\large Ludewigs-Universität zu Giessen}\\[1.8em]
+{\large\textbf{Mittwoch den 29.~Juli 1863,}}\\[0.4em]
+\gesperrt{Vormittags 10 Uhr,}\\[1.8em]
+\gesperrt{in der kleinen Aula der Universität}\\[1.4em]
+{\small öffentlich vertheidigen wird}\\[1.4em]
+{\large Dr.\ phil.\ Paul Gordan.}
+\vfill
+\rule{0.4\linewidth}{0.4pt}\\[1em]
+\textbf{Gießen, 1863.}\\[0.3em]
+{\small Druck von \gesperrt{Wilhelm Keller}.}}
+
+\NextFolio{21}\GThese{I.}
+
+Diejenigen Theile der Mathematik, deren Anwendung auf andere Wissenschaften nicht ersichtlich ist, müssen mit demselben Eifer betrieben werden, wie die übrigen.
+
+\GThese{II.}
+
+Die \Example{88}Variationsrechnung muß als ein besonderer Zweig der Integralrechnung angesehen werden.
+
+\GThese{III.}
+
+Die Moleculartheorie ist nicht unbedingt nothwendig, um die physikalischen Erscheinungen der Rechnung zugänglich zu machen.
+
+\GThese{IV.}
+
+Man hat bis jetzt keine genaue Vorstellung über die Natur der vollständigen Lösung einer \Example{71}partiellen Differentialgleichung, wenn dieselbe von einer höheren als der ersten Ordnung ist.
+
+\GThese{V.}
+
+In den Elementen der \Example{91}Zahlentheorie muß auch Selbstverständliches bewiesen werden.
+
+\NextFolio{22}\GThese{VI}
+
+Die Probleme der Variationsrechnung der partiellen Differentialgleichungen und der höheren Mechanik sind im Wesentlichen identisch.
+
+\GThese{VII.}
+
+Es existirt in den mathematischen Wissenschaften etwas, das der Gerechtigkeit entspricht.
+
+\GThese{VIII.}
+
+Die Probleme, welche sich die Riemannsche \Example{52}Geometrie der Lage stellt, sind begrifflich einfacher, als selbst die \Example{67}neuere Geometrie.
+
+\GThese{IX.}
+
+Es ist als ein wesentlicher Fortschritt der Analysis anzusehen, wenn sie sich dazu erhebt, gewisse oft vorkommende Combinationen mit eignen Namen zu bezeichnen.
+
+\GThese{X.}
+
+Der Begriff einer Function ist bis jetzt noch nicht vollständig erfaßt und genau definirt worden.
+
+\GThese{XI.}
+
+Es ist von großem Werthe, selbst Bekanntes durch neue Methoden zu beweisen.
+
+\GThese{XII.}
+
+Die Integralrechnung kann nicht im eigentlichen Sinne eine Wissenschaft genannt werden.
+
+\GRule

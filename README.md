@@ -5,14 +5,14 @@ typeset in LaTeX from scans of the prints, and English translations.
 
 | Work | Original | English | Status |
 | --- | --- | --- | --- |
-| *De linea geodetica*, dissertation (Berlin, 1862) | [Latin PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Latin.pdf) · [LaTeX](de-linea-geodetica/tex/latin) | [PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_English.pdf) · [LaTeX](de-linea-geodetica/tex/english) | complete, with [apparatus](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Apparatus.pdf) ([LaTeX](de-linea-geodetica/tex/apparatus)) |
-| *Ueber die Transformation der Θ-Functionen*, Habilitationsschrift (Gießen, 1863) | [German PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_German.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_German.tex) | [PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_English.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_English.tex) | complete, with [apparatus](thetafunctionen/pdf/Gordan_Thetafunctionen_Apparatus.pdf) ([LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_Apparatus.tex)) |
+| *De linea geodetica*, dissertation (Berlin, 1862) | [Latin PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Latin.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_Latin.tex) | [PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_English.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_English.tex) | complete; both languages read whole against the print in December 2026. [Reader of the three short works](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
+| *Ueber die Transformation der Θ Funktionen*, with his twelve theses (Giessen, 1863) | [German PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_German.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_German.tex) | [PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_English.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_English.tex) | complete; both languages read whole against the print in December 2026. [The same reader](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
 | A. Clebsch and P. Gordan, *Theorie der Abelschen Functionen* (Leipzig: Teubner, 1866) | [German PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_German.tex) | [PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](abelsche-functionen/reader)) |
-| *Ueber das Formensystem binaerer Formen* (Leipzig: Teubner, 1875) | [German PDF](formensystem/pdf/Gordan_Formensystem_German.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_German.tex) | [PDF](formensystem/pdf/Gordan_Formensystem_English.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_English.tex) | complete |
+| *Über das Formensystem binaerer Formen* (Leipzig: Teubner, 1875) | [German PDF](formensystem/pdf/Gordan_Formensystem_German.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_German.tex) | [PDF](formensystem/pdf/Gordan_Formensystem_English.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_English.tex) | complete; both languages read whole against the print in December 2026. [The same reader](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
 | *Vorlesungen über Invariantentheorie*, ed. G. Kerschensteiner, vol. I, *Determinanten* (1885) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_I)) |
 | *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_II)) |
 
-Each PDF has its LaTeX source beside it in the table; the sources of the separate volumes are in the `tex/` folder of each work.
+Each PDF has its LaTeX source beside it in the table.
 
 The English of the *Vorlesungen* was completed in November 2026; how it was made, and the records of that run, are in
 [vorlesungen/translation/english_2026-11](vorlesungen/translation/english_2026-11). The earlier files
@@ -21,9 +21,18 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
 
 ## Quality and completeness
 
-- ***De linea geodetica* and *Thetafunctionen*.** Complete diplomatic transcriptions with separate English
-  translations. Each has an apparatus listing the readings that needed a decision. Both had a final audit against the
-  scan in a separate AI session before release; for the *Thetafunctionen* it found and corrected five errors.
+- **The three short works** (*De linea geodetica*, *Ueber die Transformation der Θ Funktionen*, *Über das Formensystem binaerer Formen*). Complete in the original
+  language and in English, with the dedication, life and theses of 1862 and the twelve theses of 1863.
+  - They were read whole in December 2026: the originals against scans of the prints, and the English against the originals. No place is left in doubt. The Latin text
+    and its translation were corrected; the two German texts were set anew from the scans and translated again. See the [proofreading record](short-works/proofreading).
+  - Misprints of the prints are kept in the texts. The appendix of the reader lists them, 75 for 1862, 44 for 1863 and 108 for 1875, with the reading that the context
+    requires. The footnotes of the English that begin "Translator's note" (44, 29 and 60) explain most of them.
+  - The formulas of the two languages were compared one by one by a script, and the words of the originals with a machine reading of the scans.
+  - The numerical example of 1862, the transformation formulas of 1863 and most of the relations between transvectants of 1875 were tested by calculation. The translator's
+    notes give what was found: errors of calculation in the example of 1862, a statement in § 15 of 1863 that does not hold in every case, and four wrong coefficients in
+    § 17 of 1875, which do not change the conclusions drawn from those formulas.
+  - These texts replace the earlier ones. The page files in `de-linea-geodetica/tex/` (`latin`, `english`, `apparatus`, `shared`) and the two apparatus files belong to the
+    earlier versions and are kept only for existing links.
 - ***Theorie der Abelschen Functionen*.** Complete in German and English, with title page, preface, the authors' list of misprints and table of contents.
   - The book was read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English against the German.
     No place is left in doubt. The changes are listed in the [proofreading record](abelsche-functionen/proofreading).
@@ -32,8 +41,6 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
   - The formulas of the two languages were compared one by one by a script. Two results of the Twelfth Part were also tested numerically; the notes at §§ 91 and
     92 give their corrected forms.
   - This text replaces the earlier one, which had been checked in installments and spot-checked on two pages (128 and 238) on 27 October 2026.
-- ***Formensystem*.** Complete in German and English; checked against the scan by AI during production. Not spot
-  checked again.
 - ***Vorlesungen über Invariantentheorie*.** Both volumes are complete in German and English, with title page, preface, table of contents
   and the publisher's pages.
   - Both volumes were read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English
@@ -47,7 +54,7 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
   - Formulas are set at normal size, and wide ones are broken at a sign. The figure on p. 6 of volume I and the closing ornaments are
     redrawn; the printer's device of the title pages is not reproduced.
   - The records of the translation of November 2026 are in [vorlesungen/translation/english_2026-11](vorlesungen/translation/english_2026-11).
-- The separate PDFs do not mark the page breaks of the prints; page references in the text refer to the prints. The German–English readers
+- The separate PDFs do not mark the page breaks of the prints; page references in the text refer to the prints. The readers
   give the printed page numbers in the margin, each linked to the same page in the other language.
 
 ## How it was made
@@ -68,7 +75,8 @@ made by Claude Opus 5.5 (Anthropic) at effort max. The run cost $15.14 in API us
 
 On 21 and 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read both volumes of the *Vorlesungen* whole, corrected both
 languages, compared their formulas by script, compiled the glossaries, the guides to the notation and the lists of misprints, and
-made the German–English readers. On 22 December 2026 it did the same for the *Theorie der Abelschen Functionen*.
+made the German–English readers. On 22 December 2026 it did the same for the *Theorie der Abelschen Functionen* and for the three short works; for the works of 1863 and 1875
+it also made the German text and the translation anew.
 
 ## Sources
 
@@ -77,14 +85,13 @@ made the German–English readers. On 22 December 2026 it did the same for the *
 - *Vorlesungen über Invariantentheorie*: the Göttingen State and University Library scans (GDZ),
   PPN588632619 (vol. I) and PPN588632678 (vol. II). For doubtful places also a second copy at the Internet Archive,
   drpaulgordansvo01gordgoog, which holds both volumes.
-- *De linea geodetica*, *Thetafunctionen* and *Formensystem*: scans of the prints.
+- *De linea geodetica*: Google Books, 9u09AAAAcAAJ. *Ueber die Transformation der Θ Funktionen*: Google Books, ZYA_AAAAcAAJ and jFJaAAAAYAAJ (Princeton University).
+  *Über das Formensystem binaerer Formen*: Internet Archive, berdasformensys00gordgoog.
 
 ## Building
 
-Run `pdflatex` twice on each source: in the `tex/` folders, and for *De linea geodetica* on `main.tex` in each of
-`tex/latin`, `tex/english` and `tex/apparatus`. For the German–English readers of the *Vorlesungen*, run
-`pdflatex main.tex` in `vorlesungen/reader/volume_I` or `vorlesungen/reader/volume_II` until the references settle (three or four times); the reader of the
-*Theorie der Abelschen Functionen* is in `abelsche-functionen/reader`.
+Run `pdflatex` twice on each source in the `tex/` folders. For a reader, run `pdflatex main.tex` in its folder until the references settle (two to four times):
+`vorlesungen/reader/volume_I`, `vorlesungen/reader/volume_II`, `abelsche-functionen/reader` and `short-works/reader`.
 
 ## Rights
 

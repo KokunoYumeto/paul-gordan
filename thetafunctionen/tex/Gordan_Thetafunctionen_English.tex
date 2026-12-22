@@ -1,880 +1,950 @@
-\documentclass[10pt]{article}
+% Paul Gordan, On the transformation of the Theta-functions, inaugural dissertation (Giessen: Wilhelm Keller, 1863), with his theses of 29 July 1863. English translation.
+% Compile with pdfLaTeX (twice). The line "% !PRINTED n" and the command \weberpage{n} mark the beginning of printed page n; they print nothing.
+\documentclass[11pt]{article}
+\usepackage[ngerman,english]{babel}
+\usepackage[a4paper,left=19.5mm,right=19.5mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[a4paper,margin=18mm]{geometry}
-\usepackage{amsmath,amssymb,mathtools}
+\usepackage{textcomp}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb,mathtools}
+\usepackage{array,longtable,enumitem,etoolbox,needspace}
+\usepackage{tikz}
 \usepackage{microtype}
-\usepackage{graphicx}
-\usepackage[hidelinks]{hyperref}
-\pdfinfoomitdate=1
-\pdfsuppressptexinfo=-1
-\pdftrailerid{<474f5244414e2d54484554412d454e2d31><474f5244414e2d54484554412d454e2d31>}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.28em}
-\setlength{\abovedisplayskip}{0.45em}
-\setlength{\belowdisplayskip}{0.45em}
-\newcommand{\dd}{\partial}
-\newcommand{\sourceanchor}[1]{\hypertarget{source-#1}{}}
-\allowdisplaybreaks
-\hypersetup{pdftitle={On the Transformation of Theta Functions - English translation},pdfauthor={Paul Gordan},pdfsubject={Faithful English rendering of the 1863 German source}}
+\setcounter{MaxMatrixCols}{30}
+% --- setting: the same as in the bilingual reader
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{5em}
+\setlength\lineskiplimit{1.5pt}\setlength\lineskip{3pt}
+\setlength\extrarowheight{1.5pt}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000 \brokenpenalty=2500 \interfootnotelinepenalty=1800
+\raggedbottom
+\allowdisplaybreaks[1]
+\setlist[enumerate]{topsep=2pt,itemsep=0pt,parsep=0pt,partopsep=0pt}
+\renewcommand{\thefootnote}{\arabic{footnote})}
+% a little air between the bars of a determinant and its elements; a run of dots keeps the width of at least five dots
+\makeatletter\renewenvironment{vmatrix}{\left|\mkern4mu\env@matrix}{\endmatrix\mkern4mu\right|}
+\def\hdots@for#1#2{\multicolumn{#2}c{\m@th\dotsspace@1.5mu\mkern-#1\dotsspace@
+ \xleaders\hbox{$\m@th\mkern#1\dotsspace@.\mkern#1\dotsspace@$}\hskip 2.1em plus 1fill\mkern-#1\dotsspace@}}\makeatother
+% a formula in the line may break after a comma, as after a relation
+\AtBeginDocument{\mathchardef\GorMathComma=\mathcode`\,\relax\mathcode`\,="8000\relax}
+{\catcode`\,=\active\gdef,{\GorMathComma\penalty\relpenalty}}
+% --- letters of the print: slanted Greek capitals, open rho, long s
+\let\Gamma\varGamma \let\Delta\varDelta \let\Theta\varTheta \let\Lambda\varLambda \let\Xi\varXi \let\Pi\varPi
+\let\Sigma\varSigma \let\Upsilon\varUpsilon \let\Phi\varPhi \let\Psi\varPsi \let\Omega\varOmega \let\rho\varrho
+\DeclareTextSymbol{\textlongs}{TS1}{115}\DeclareTextSymbolDefault{\textlongs}{TS1}
+\DeclareUnicodeCharacter{017F}{\textlongs}
+% --- marks of the text
+\providecommand{\glqq}{\quotedblbase}\providecommand{\grqq}{\textquotedblleft}
+\newcommand{\weberpage}[1]{}                                                      % printed page n begins here
+\newcommand{\gesperrt}[1]{\textls[130]{#1}}                                       % letter-spaced word
+\newcommand{\weq}[2]{\begin{equation}\tag{#1}#2\end{equation}}                    % formula with the number (n)
+\newcommand{\GTag}[2]{\begin{equation}\tag*{#1}#2\end{equation}}                  % formula with another label
+\newcommand{\GNote}[1]{\begingroup\renewcommand{\thefootnote}{*)}\footnote{#1}\addtocounter{footnote}{-1}\endgroup} % note *) of the print
+\newcommand{\GMark}{\hbox{\textsuperscript{\normalfont *)}}}\newcommand{\GNoteText}[1]{\begingroup\renewcommand{\thefootnote}{*)}\footnotetext{#1}\endgroup} % the same for a mark in a displayed formula
+\newcommand{\GTheil}[2]{\par\addvspace{24pt plus 4pt}\Needspace{12\baselineskip}{\centering{\large\gesperrt{#1}}\\[0.4em]{\large\textbf{#2}}\par}\nobreak\vskip 8pt\relax}
+\newcommand{\GSec}[3][]{\par\addvspace{18pt plus 4pt}\Needspace{7\baselineskip}{\centering\S\,#2.\ \textbf{#3}\ifstrempty{#1}{}{\\[0.2em]{#1}}\par}\nobreak\vskip 9pt\relax}
+\newcolumntype{Z}[1]{>{\centering\arraybackslash}p{#1}}
+\newenvironment{GListe}{\par\smallskip\begingroup\leftskip=5em\parindent=-1.8em\relax}{\par\endgroup\smallskip}  % short items with a hanging indent
+\newenvironment{GTafel}{\setlength{\LTpre}{4pt}\setlength{\LTpost}{6pt}\begin{longtable}{@{}p{0.475\linewidth}|p{0.475\linewidth}@{}}}{\end{longtable}}  % text in two columns with a rule between them
+\newcommand{\GKopf}[2]{\multicolumn{1}{@{}c|}{\rule{0pt}{17pt}#1}&\multicolumn{1}{c@{}}{#2}\\*[3pt]}
+% --- table of contents of the print
+\newcommand{\InhKopf}[2]{\par\noindent{\scriptsize #1\hfill #2}\par}
+\newcommand{\InhTheil}[2]{\par\addvspace{12pt}\Needspace{6\baselineskip}{\centering{\large\gesperrt{#1}}\\[0.4em]{\bfseries #2}\par}\nobreak\vskip 3pt}
+\newcommand{\Inh}[3]{{\leftskip=4.6em\rightskip=2.6em\parfillskip=-2.6em\parindent=0pt\leavevmode\llap{\makebox[4.1em][r]{#1.}\hspace{0.5em}}#2\nobreak\dotfill\nobreak\makebox[2.6em][r]{#3}\par}}
+% --- signs of this work
+\newcommand{\gq}[1]{``#1''}
+\makeatletter\newcommand{\GRef}[2]{\begingroup\tagsleft@false\let\veqno\@@eqno\begin{equation}\tag*{#1}#2\end{equation}\endgroup\ignorespaces}\makeatother   % formula with a reference at the right
+\newsavebox{\GCell}   % a row of formulas with its natural height and a little air
+\newcommand{\GCellEnd}{\egroup\ht\GCell=\dimexpr\ht\GCell+4pt\relax\dp\GCell=\dimexpr\dp\GCell+4pt\relax\box\GCell}
+\newenvironment{GRows}{\begin{tabular*}{\linewidth}{@{}w{l}{7em}@{\extracolsep{\fill}}>{\setbox\GCell\hbox\bgroup$\displaystyle}c<{$\GCellEnd}@{\extracolsep{\fill}}w{r}{7em}@{}}}{\end{tabular*}}   % rows: label, formula, reference
+\newcommand{\GDitto}{\kern.4em\quotedblbase\kern2.2em\quotedblbase}   % ditto marks under "e formula:"
+\newcommand{\GRule}{\par\medskip{\centering\rule{7em}{0.4pt}\par}\medskip}
+% sum (product) with its limits and, at the lower right of the sign, the letter over which it runs
+\newcommand{\GOp}[4]{\sbox0{$\displaystyle#1_{#2}^{#3}$}\sbox2{$\displaystyle#1$}#1_{#2}^{#3}\kern-.5\dimexpr\wd0-\wd2\relax{\vphantom{#1}}_{#4}\,}
+\newcommand{\GSum}[3]{\GOp{\sum}{#1}{#2}{#3}}\newcommand{\GProd}[3]{\GOp{\prod}{#1}{#2}{#3}}
+\newcommand{\GThese}[1]{\par\addvspace{14pt plus 2pt}\Needspace{4\baselineskip}{\centering #1\par}\nobreak\vskip 4pt\relax}   % number of a thesis
+\newcommand{\GCap}[2]{\par\addvspace{26pt plus 4pt}\Needspace{12\baselineskip}{\centering{\large\gesperrt{#2}}\par}\nobreak\vskip 2pt\relax}
+\AtBeginDocument{\frenchspacing}
 \begin{document}
-\small
-
-% Source: Google Books page-image witnesses PA1-PA20, Gordan 1863 theta transformation.
-% Non-authorial Google watermark and PA2 library stamp/digitization debris are not translated as authorial text.
-\sourceanchor{PA01}
+% ===== pdf idx 1, printed 1 =====
+% !PRINTED 1
+\weberpage{1}
+\thispagestyle{empty}
 \begin{center}
-{\Large ON THE TRANSFORMATION}\\[0.7em]
-{\normalsize OF}\\[0.7em]
-{\large \(\Theta\)-FUNCTIONS.}\\[1.2em]
-\includegraphics[width=0.15\linewidth]{assets/PA01_title_divider_presentation_4x.png}\\[1.4em]
-{\large INAUGURAL DISSERTATION}\\[0.7em]
-{\normalsize OF THE PHILOSOPHICAL FACULTY}\\[0.55em]
-{\normalsize OF THE}\\[0.55em]
-{\normalsize LUDWIGS-UNIVERSITY GIESSEN}\\[0.75em]
-{\large FOR OBTAINING THE VENIA LEGENDI}\\[0.75em]
-{\normalsize SUBMITTED}\\[0.55em]
-{\normalsize BY}\\[0.55em]
-{\large PAUL GORDAN,}\\[-0.15em]
-{\scriptsize Dr. phil.}\\[2.4em]
-\includegraphics[width=0.52\linewidth]{assets/PA01_title_ornament_presentation_4x.png}\\[0.8em]
-{\normalsize GIESSEN, 1863.}\\[-0.1em]
-{\normalsize PRINTED BY WILHELM KELLER.}
+\vspace*{2\baselineskip}
+{\LARGE\gesperrt{ON THE TRANSFORMATION}}\\[1.1em]
+{\small OF THE}\\[1.1em]
+{\Large $\Theta$-\gesperrt{FUNCTIONS.}}\\[2.2em]
+\rule{5em}{0.4pt}\\[2.2em]
+{\large\textbf{INAUGURAL DISSERTATION}}\\[1.1em]
+{\scriptsize PRESENTED}\\[0.9em]
+TO THE FACULTY OF PHILOSOPHY\\[0.9em]
+{\scriptsize OF THE}\\[0.9em]
+LUDWIG UNIVERSITY OF GIESSEN\\[1.1em]
+{\large\textbf{FOR OBTAINING THE VENIA LEGENDI}}\\[1.1em]
+{\scriptsize BY}\\[0.9em]
+{\Large PAUL GORDAN,}\\[0.2em]
+{\scriptsize Dr.\ phil.}
+\vfill
+\rule{0.6\linewidth}{0.4pt}\\[1em]
+GIESSEN, 1863.\\[0.3em]
+{\scriptsize\gesperrt{PRINTED BY WILHELM KELLER.}}
 \end{center}
+% verso (page 2): no printed text
+\clearpage
+% ===== pdf idx 3, printed 3 =====
+% !PRINTED 3
+\weberpage{3}
+\GSec{1}{}
 
-\sourceanchor{PA02}% blank/copy-specific unit; no authorial text
-\sourceanchor{PA03}
-\subsection*{\S. 1.}
-The series
+The series:
 \[
-\sum_{\alpha=-\infty}^{\infty} e^{a\alpha^{2}+2ib\alpha}
+\GSum{-\infty}{\infty}{\alpha}e^{a\alpha^2+2ib\alpha}
 \]
-is convergent for all finite (real and imaginary) values of the variable \(b\), provided that the real part of the quantity \(a\) is essentially negative; it is called a \(\Theta\)-function and denoted by \(\Theta(a,b)\); the quantities \(a\) and \(b\), on which it depends, shall bear the names modulus and argument.
+is convergent for all finite (real and imaginary) values of the variable $b$, provided that the real part of the quantity $a$ is essentially negative; it is called a $\Theta$-function and denoted by $\Theta(a,b)$; the quantities $a$ and $b$, on which it depends, shall bear the names modulus and argument.
 
-\subsection*{\S. 2.}
-The most important properties of the \(\Theta\)-functions consist in the following relations, whose proof we may pass over here.
+\GSec{2}{}
 
-If \(n\) denotes any integer, then:
-\begin{align*}
-1.\quad& \Theta(a,b+n\pi)=\Theta(a,b)\\
-2.\quad& e^{-\frac{b^{2}}{a}}\Theta(a,b)=e^{-\frac{(b+nia)^{2}}{a}}\Theta(a,b+nia)\\
-3.\quad& \Theta(a,b)=e^{n^{2}a-2nib}\Theta(a,b+nia)\\
-4.\quad& \Theta(a+2n\pi i,b)=\Theta(a,b)\\
-5.\quad& \Theta\!\left(a+n\pi i,b\pm \frac{n\pi}{2}\right)=\Theta(a,b)\\
-6.\quad& \frac{\dd^{2}\Theta(a,b)}{\dd b^{2}}+4\frac{\dd\Theta(a,b)}{\dd a}=0.
-\end{align*}
+The most important properties of the $\Theta$-functions consist in the following relations, whose proof we can pass over here.
 
-\subsection*{\S. 3.}
-By equations 1) and 3) a \(\Theta\)-function is completely defined. That is: if the synectic function \(f(b)\) satisfies the relations
+If $n$ denotes any integer, then:\footnote{Translator's note: in the second formula the letter \ensuremath{b} is missing in the exponent on the right, \ensuremath{-(b+nia)^2}; in the fourth and fifth formulas read \ensuremath{a+2n\pi i} and \ensuremath{a+n\pi i}.}
+\GTag{\textbf{1.}}{\Theta(a,b+n\pi)=\Theta(a,b)}
+\GTag{\textbf{2.}}{e^{\tfrac{-b^2}{a}}\,\Theta(a,b)=e^{\tfrac{-(\phantom{b}+nia)^2}{a}}\,\Theta(a,b+nia)}
+\GTag{\textbf{3.}}{\Theta(a,b)=e^{an^2-2bin}\,\Theta(a,b+nia)}
+\GTag{\textbf{4.}}{\Theta(a+2n\pi,b)=\Theta(a,b)}
+\GTag{\textbf{5.}}{\Theta\left(a+n\pi,b\pm\frac{n\pi}{2}\right)=\Theta(a,b)}
+\GTag{\textbf{6.}}{\frac{\partial^2\Theta(a,b)}{\partial b^2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0.}
+
+\GSec{3}{}
+
+By the equations 1) and 3) a $\Theta$-function is completely defined. That is:
+
+If the synectic function $f(b)$ satisfies the relations:
 \[
-f(b+n\pi)=f(b)
+\begin{aligned}
+&f(b+n\pi)=f(b)\\
+&f(b)=e^{an^2-2ibn}\,f(b+nia),
+\end{aligned}
 \]
-\[
-f(b)=e^{n^{2}a-2ibn}f(b+nia),
-\]
-then, up to a constant factor, it is equal to \(\Theta(a,b)\).
+then, up to a constant factor, it is equal to $\Theta(a,b)$.
 
-\sourceanchor{PA04}
+% ===== pdf idx 4, printed 4 =====
+% !PRINTED 4
+\weberpage{4}
 \begin{center}Proof.\end{center}
-The first relation teaches us that the function \(f\) can be developed in a series of the form
-\[
-f(b)=\sum_{\alpha=-\infty}^{\infty} e^{x_{\alpha}+\alpha ib};
-\]
-with the aid of the latter formula one can set up relations between the constants \(x\).
 
-Since the series
+The 1st relation teaches us that the function $f$ can be expanded in a series of the form:\footnote{Translator's note: read \ensuremath{x_\alpha+2\alpha ib}, as in the following formulas.}
 \[
-f(b)=\sum_{\alpha=-\infty}^{\infty}e^{x_{\alpha}+2ib\alpha}
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+\alpha ib};
 \]
-and
-\[
-e^{an^{2}-2ibn}f(b+nia)=\sum_{\beta=-\infty}^{\infty}e^{x_{\beta}+2ib\beta+an^{2}-2ibn-2\beta an}
-\]
-are identical, the coefficients of powers of the same height of \(e^{ib}\) in the two series must agree.
+with the help of the latter formula one can set up relations between the constants $x$.
 
-Putting therefore
+Since the series:
+\[
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2ib\alpha}
+\]
+and:
+\[
+e^{an^2-2ibn}\,f(b+nia)=\GSum{-\infty}{\infty}{\beta}e^{x_\beta+2ib\beta+an^2-2ibn-2\beta an}
+\]
+are identical, the coefficients of equally high powers of $e^{ib}$ must agree in the two series.
+
+If one therefore puts:
 \[
 \beta=n+\alpha,
 \]
-one must have
+then:
 \[
-x_{\alpha}=x_{\beta}-2\beta an+an^{2}.
+x_\alpha=x_\beta-2\beta an+an^2
 \]
-This relation is always valid, whatever integers \(\alpha\) and \(n\) may be; it is therefore permitted to put \(0\) for \(\alpha\), \(\alpha\) for \(n\), and \(\alpha\) for \(\beta\); then
+must hold.
+
+This relation is always valid, whatever integers $\alpha$ and $n$ may be; it is therefore permitted to put $0$ for $\alpha$, and $\alpha$ for $n$ and for $\beta$; then:
 \[
-x_{\alpha}=x_{0}+a\alpha^{2}
+x_\alpha=x_0+a\alpha^2,
 \]
-is obtained, and if we substitute this value in our equation,
+and if we substitute this value in our equation:
 \[
-f(b)=\sum_{\alpha=-\infty}^{\infty}e^{a\alpha^{2}+2ib\alpha+x_{0}}.
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{a\alpha^2+2ib\alpha+x_0}.
 \]
 
-\subsection*{\S. 4.}
-The theorem just derived comes from Jacobi and was proved by him in \textit{Fund.} p. 176 in a manner similar to that used here; however, it is capable of an important extension.
+\GSec{4}{}
 
-If the synectic function \(f(b)\) satisfies the relations
+The theorem just derived is due to \gesperrt{Jacobi} and was proved by him in the Fund.\ p.~176 in a way similar to that used here; it is, however, capable of an important extension.
+
+If the synectic function $f(b)$ satisfies the relations:
 \[
-f(b+\pi)=f(b)
+\begin{aligned}
+&f(b+\pi)=f(b)\\
+&f(b)=e^{c-2nib}\,f(b+ia),
+\end{aligned}
 \]
-\[
-f(b)=e^{c-2nib}f(b+ia),
-\]
-in which \(c\) denotes a constant and \(n\) a given number, then one can determine \(f(b)\) as a sum of \(n\) \(\Theta\)-functions, each of which has a power of \(e^{ib}\) and an arbitrary constant as factor.
+in which $c$ denotes a constant and $n$ a given number, then one can determine $f(b)$ as a sum of $n$ $\Theta$-functions, each of which has a power of $e^{ib}$ and an arbitrary constant as factor.
 
 \begin{center}Proof.\end{center}
-The relation
+
+The relation:
 \[
 f(b+\pi)=f(b)
 \]
-teaches us again that one can develop the function \(f(b)\) in a series of the form
-\sourceanchor{PA05}
-\begin{equation*}
- f(b)=\sum_{\alpha=-\infty}^{\infty}e^{x_{\alpha}+2ib\alpha}.
-\tag{1}
-\end{equation*}
-Meanwhile we use the formula
+again teaches us that the function $f(b)$ can be expanded in a series of the form:
+%CONT>>
+% ===== pdf idx 5, printed 5 =====
+% !PRINTED 5
+\weberpage{5}%
+%<<CONT
+\weq{1}{f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2ib\alpha},}
+while we use the formula:
 \[
-f(b)=e^{c-2nib}f(b+ia)
+f(b)=e^{c-2nib}\,f(b+ia)
 \]
-to set up relational equations between the constants \(x\).
+to set up equations of relation between the constants $x$.
 
-From the identity of the two series
+From the identity of the two series:\footnote{Translator's note: in the first series read \ensuremath{2ib\alpha}.}
 \[
-f(b)=\sum_{\alpha=-\infty}^{\infty}e^{x_{\alpha}+2ib\alpha}
+f(b)=\GSum{-\infty}{\infty}{\alpha}e^{x_\alpha+2iba}
 \]
-and
+and:
 \[
-e^{c-2nib}f(b+ia)=\sum_{\beta=-\infty}^{\infty}e^{x_{\beta}+2ib\beta-2ibn+c-2\beta a}
+e^{c-2nib}\,f(b+ia)=\GSum{-\infty}{\infty}{\beta}e^{x_\beta+2ib\beta-2ibn+c-2\beta a}
 \]
-it follows that, when one puts
+it follows that, if one puts:
 \[
 \beta=n+\alpha,
 \]
-then
+then:
 \[
-x_{\alpha}=x_{\beta}+c-2\beta a=x_{\alpha+n}+c-2an-2a\alpha.
+x_\alpha=x_\beta+c-2\beta a=x_{\alpha+n}+c-2an-2a\alpha.
 \]
-From this equation we see that the first \(n\) of the constants \(x\) are arbitrary, while the remaining \(x\)'s can then be calculated from them.
 
-We shall now transform the series in which we have developed \(f(b)\) into a double series, and to that end put
+From this equation we see that the first $n$ of the constants $x$ are arbitrary, whereas the remaining $x$ can be calculated from these.
+
+We now want to transform the series in which we have expanded $f(b)$ into a double series, and to this end we put:
 \[
 \alpha=n\gamma+\delta.
 \]
-Now, in order that \(\alpha\) take all integral values from \(-\infty\) to \(+\infty\), in summing over \(\gamma\) we must put all numbers from \(-\infty\) to \(+\infty\), while at the same time we sum over the values 0 to \(n-1\) of \(\delta\).
 
-Thus the two formulae arise:
-\begin{align}
- f(b)&=\sum_{\delta=0}^{n-1}e^{2ib\delta}\sum_{\gamma=-\infty}^{\infty}e^{x_{\gamma n+\delta}+2ibn\gamma} \tag{2}\\
- x_{\gamma n+\delta}&=x_{(\gamma+1)n+\delta}+c-2a\delta-2an(\gamma+1). \tag{3}
-\end{align}
-If in formula (3) we let \(\gamma\) take all values from 0 to \(\gamma-1\), we obtain the following system of equations:
-\begin{align*}
- x_{n+\delta}&=x_{\delta}-c+2a\delta+2an\\
- x_{2n+\delta}&=x_{n+\delta}-c+2a\delta+4an\\
- x_{3n+\delta}&=x_{2n+\delta}-c+2a\delta+6an\\
- &\hspace{2em}\cdots\cdots\cdots\cdots\cdots\cdots\\
- x_{\gamma n+\delta}&=x_{(\gamma-1)n+\delta}-c+2a\delta+2\gamma an.
-\end{align*}
-And if we add all these formulae,
-\[
-x_{\gamma n+\delta}=x_{\delta}-\gamma c+2\gamma a\delta+an(\gamma+1)\gamma.
-\]
-Entering this value into our double series (2), we finally obtain
-\begin{align*}
- f(b)&=\sum_{\delta=0}^{n-1}e^{2ib\delta+x_{\delta}}\sum_{\gamma=-\infty}^{\infty}e^{an\gamma^{2}+an\gamma-\gamma c+2\gamma a\delta+2ibn\gamma}\\
- &=\sum_{\delta=0}^{n-1}C_{\delta}e^{2ib\delta}\Theta\!\left(an,bn-\frac{ian}{2}+\frac{ic}{2}-ia\delta\right).
-\end{align*}
+Now, in order that $\alpha$ may take all integral values from $-\infty$ to $+\infty$, we must, in the summation, put for $\gamma$ all numbers from $-\infty$ to $+\infty$, while at the same time we sum over the values $0$ to $n-1$ of $\delta$.
 
-\sourceanchor{PA06}
-\subsection*{\S. 5.}
-From formulae 1. and 3. it is easy to infer that the function
-\[
-f(b)=e^{\frac{b^{2}}{a}}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)
-\]
-satisfies the relations
-\[
-f(b+\pi)=f(b)
-\]
-\[
-f(b+ia)=e^{-a+2ib}f(b).
-\]
-By the theorem proved in \S. 3, therefore,
-\[
-f(b)=C\Theta(a,b)
-\]
-and hence identically
-\begin{equation*}
-\Theta(a,b)=C e^{\frac{b^{2}}{a}}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right),
-\tag{1}
-\end{equation*}
-where in this formula \(C\) is independent of \(b\), and so denotes a function of the modulus \(a\) still to be determined.
+Thus the two formulas result:
+\weq{2}{f(b)=\GSum{0}{n-1}{\delta}e^{2ib\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{x_{\gamma n+\delta}+2ib\gamma n}}
+\weq{3}{x_{\gamma n+\delta}=x_{(\gamma+1)n+\delta}+c-2a\delta-2an(\gamma+1).}
 
-\subsection*{\S. 6.}
-The determination of \(C\) can be carried out in the following way. Substitute, in formula 6,
+If in formula (3) we let $\gamma$ take all values from $0$ to $\gamma-1$, then we obtain the following system of equations:
 \[
-\frac{\dd^{2}\Theta(a,b)}{\dd b^{2}}+4\frac{\dd\Theta(a,b)}{\dd a}=0,
+\begin{array}{@{}r@{\;}c@{\;}l@{\;}l@{}}
+x_{n+\delta}&=&x_\delta&-c+2a\delta+2an\\[2pt]
+x_{2n+\delta}&=&x_{n+\delta}&-c+2a\delta+4an\\[2pt]
+x_{3n+\delta}&=&x_{2n+\delta}&-c+2a\delta+6an\\[2pt]
+\multicolumn{4}{c}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}\\[2pt]
+x_{\gamma n+\delta}&=&x_{(\gamma-1)n+\delta}&-c+2a\delta+2\gamma an,
+\end{array}
 \]
-for \(\Theta(a,b)\) its value from equation (1); then one obtains
-\begin{align*}
-& C e^{\frac{b^{2}}{a}}\Biggl\{\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)\!\left(\frac{2}{a}+\frac{4b^{2}}{a^{2}}\right)
- +2\frac{\dd\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{ib\pi}{a}\right)}\cdot\frac{i\pi}{a}\cdot\frac{2b}{a}
- -\frac{\dd^{2}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{ib\pi}{a}\right)^{2}}\cdot\frac{4\pi^{2}}{a^{2}}\Biggr\}\\
-&\quad +4C e^{\frac{b^{2}}{a}}\Biggl\{\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)\cdot\left(-\frac{b^{2}}{a^{2}}\right)
--\frac{\dd\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{ib\pi}{a}\right)}\cdot\frac{ib\pi}{a^{2}}
--\frac{\dd\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{\pi^{2}}{a}\right)}\cdot\frac{\pi^{2}}{a^{2}}\Biggr\}\\
-&\quad +4\frac{\dd C}{\dd a}e^{\frac{b^{2}}{a}}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)=0.
-\end{align*}
-Since now, by formula 6,
+and if we add all these formulas:
 \[
-\frac{\dd^{2}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{ib\pi}{a}\right)^{2}}+4\frac{\dd\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right)}{\dd\left(\frac{\pi^{2}}{a}\right)}=0,
+x_{\gamma n+\delta}=x_\delta-\gamma c+2\gamma a\delta+an(\gamma+1)\gamma.
 \]
-one has
-\[
-\frac{C}{a}+2\frac{\dd C}{\dd a}=0,
-\quad\text{and therefore}\quad
-C=\sqrt{\frac{c}{a}},
-\]
-where \(c\) is now independent of both \(b\) and \(a\).
 
-\sourceanchor{PA07}
-Entering for \(C\) its value just found into equation (1), there results
+If we enter this value in our double series (2), we finally obtain:
 \[
-\Theta(a,b)=\sqrt{\frac{c}{a}}e^{\frac{b^{2}}{a}}\Theta\!\left(\frac{\pi^{2}}{a},\frac{ib\pi}{a}\right).
+\begin{aligned}
+f(b)&=\GSum{0}{n-1}{\delta}e^{2ib\delta+x_\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{an\gamma^2+an\gamma-\gamma c+2\gamma a\delta+2ibn\gamma}\\
+&=\GSum{0}{n-1}{\delta}C_\delta\,e^{2ib\delta}\,\Theta\left(an,bn-\frac{ian}{2}+\frac{ic}{2}-ia\delta\right).
+\end{aligned}
 \]
-The constant \(c\) can be determined by putting \(b=0\) and \(a=-\pi\) in this formula.
 
-One then obtains
-\[
-\Theta(-\pi,0)=\sqrt{\frac{c}{-\pi}}\Theta(-\pi,0),
-\]
-and hence
-\[
-c=-\pi
-\]
-and
-\begin{equation*}
-\Theta(a,b)=\sqrt{\frac{-\pi}{a}}e^{\frac{b^{2}}{a}}\Theta\!\left(\frac{\pi^{2}}{a},\frac{bi\pi}{a}\right).
-\tag{7.}
-\end{equation*}
+% ===== pdf idx 6, printed 6 =====
+% !PRINTED 6
+\weberpage{6}
+\GSec{5}{}
 
-\subsection*{\S. 7.}
-The square root in this formula must be chosen so that its real part is positive.
+From the formulas 1 and 3 it can easily be inferred that the function:
+\[
+f(b)=e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)
+\]
+satisfies the relations:
+\[
+\begin{aligned}
+&f(b+\pi)=f(b)\\
+&f(b+ia)=e^{-a+2ib}\,f(b).
+\end{aligned}
+\]
+
+By the theorem proved in \S\,3, therefore:
+\[
+f(b)=C\,\Theta(a,b),
+\]
+and hence identically:\footnote{Translator's note: the sign \ensuremath{\Theta} is missing before the parenthesis.}
+\weq{1}{\Theta(a,b)=C\,e^{\tfrac{b^2}{a}}\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right),}
+in which formula $C$ is independent of $b$, and thus denotes a function of the modulus $a$ that is still to be determined.
+
+\GSec{6}{}
+
+The determination of $C$ can be effected in the following way.~--- If in the formula 6
+\[
+\frac{\partial_2\Theta(a,b)}{\partial b^2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
+\]
+one substitutes for $\Theta(a,b)$ its value from equation (1), then one obtains:\footnote{Translator's note: in the first brace the last factor should be \ensuremath{\frac{\pi^2}{a^2}}; in the second brace read \ensuremath{\frac{-b^2}{a^2}} for \ensuremath{\frac{-b^2}{a}}, \ensuremath{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)} for \ensuremath{\Theta\left(\frac{\pi}{a},\frac{ib\pi}{a}\right)}, and in the last denominator \ensuremath{\partial\left(\frac{\pi^2}{a}\right)}.}
+\[
+\begin{aligned}
+&C\,e^{\tfrac{b^2}{a}}\left\{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)\left(\frac{2}{a}+\frac{4b^2}{a^2}\right)+2\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)}\cdot\frac{i\pi}{a}\cdot\frac{2b}{a}-\frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}\cdot\frac{4\pi^2}{a^2}\right\}\\
+&+4\,C\,e^{\tfrac{b^2}{a}}\left\{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)\cdot\left(\frac{-b^2}{a}\right)-\frac{\partial\Theta\left(\dfrac{\pi}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)}\cdot\frac{ib\pi}{a^2}-\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}\cdot\frac{\pi^2}{a^2}\right\}\\
+&+4\,\frac{\partial C}{\partial a}\,e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)=0.
+\end{aligned}
+\]
+
+Now since, by formula 6:
+\[
+\frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}+4\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{\pi^2}{a}\right)}=0,
+\]
+it follows that:
+\[
+\frac{C}{a}+2\,\frac{\partial C}{\partial a}=0,\qquad\qquad\text{hence}\qquad\qquad C=\sqrt{\frac{c}{a}},
+\]
+where $c$ is now independent both of $b$ and of $a$.
+
+If for $C$ its value just found is entered in equation (1), then there results:\footnote{Translator's note: read \ensuremath{e^{\frac{b^2}{a}}}, as in formula 7.}
+%CONT>>
+% ===== pdf idx 7, printed 7 =====
+% !PRINTED 7
+\weberpage{7}%
+%<<CONT
+\[
+\Theta(a,b)=\sqrt{\frac{c}{a}}\;e^{\tfrac{-b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right).
+\]
+
+The constant $c$ can be determined by putting, in this formula, $0$ for $b$ and $-\pi$ for $a$.
+
+One then obtains:
+\[
+\Theta(-\pi,0)=\sqrt{\frac{c}{-\pi}}\;\Theta(-\pi,0),
+\]
+hence:
+\[
+c=-\pi,
+\]
+and:
+\GTag{\textbf{7.}}{\Theta(a,b)=\sqrt{\frac{-\pi}{a}}\;e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{bi\pi}{a}\right).}
+
+\GSec{7}{}
+
+In this formula the square root must be so chosen that its real part is positive.
 
 \begin{center}Proof.\end{center}
-For \(a=-\pi\) the square root receives the value 1; for this value of \(a\), therefore, the real part of the root is positive.
 
-If now for \(a=a_{1}\) the real part of the root were negative, then a value \(a_{2}\) would have to lie between \(a_{1}\) and \(-\pi\), for which the real part of \(\sqrt{\frac{-\pi}{a_{2}}}\) vanished.
+For $a=-\pi$ the square root takes the value $1$; for this value of $a$, therefore, the real part of the root is positive.
 
-This, however, is not possible, since the real part of \(a\) is always essentially negative (see \S. 1.)
+If now for $a=a_1$ the real part of the root were negative, then there would have to be a value $a_2$ between $a_1$ and $-\pi$ for which the real part of $\sqrt{\dfrac{-\pi}{a_2}}$ vanished.
 
-\subsection*{\S. 8.}
-By means of formula 7, one can recognize in what manner the function \(\Theta(a,b)\) approaches infinity when the modulus of \(a\) decreases more and more.
+But this is not possible, since the real part of $a$ is always essentially negative. (See \S\,1.)
 
-For decreasing \(a\), namely, the value of the function
+\GSec{8}{}
+
+By means of formula 7 one can recognize in what way the function $\Theta(a,b)$ approaches infinity when the absolute value of $a$ decreases more and more.
+
+For as $a$ becomes smaller, the value of the function:
 \[
-\Theta\!\left(\frac{\pi^{2}}{a},0\right)=\sqrt{\frac{-a}{\pi}}\Theta(a,0)
+\Theta\left(\frac{\pi^2}{a},0\right)=\sqrt{\frac{-a}{\pi}}\;\Theta(a,0)
 \]
 approaches unity more and more.
 
-\(\Theta(a,0)\) therefore becomes infinite like
+$\Theta(a,0)$ therefore becomes infinite like $\sqrt{\dfrac{-\pi}{a}}$.
+
+\GSec{9}{}
+
+Formula 7 is of great importance in the theory of the $\Theta$-functions. \gesperrt{Jacobi}, as \gesperrt{Rosenhain} states in his treatise: \textit{sur les fonctions de deux variables et à quatre périodes}, proved it in a somewhat different way; here, however, we have preferred this kind of proof, because we want to make use of the method applied in it in yet another way.
+
+% ===== pdf idx 8, printed 8 =====
+% !PRINTED 8
+\weberpage{8}
+For in the present investigation it is our intention, starting from formula 7, to arrive at the most general formula by which a $\Theta$-function can be transformed into another $\Theta$-function multiplied by an exponential function.
+
+\GSec{10}{}
+
+If in formula 7 one puts $a+2\lambda i\pi$ instead of $a$, and if one denotes the expressions:
 \[
-\sqrt{\frac{-\pi}{a}}.
+\frac{\pi^2}{a+2\lambda i\pi}\quad\text{and}\quad\frac{ib\pi}{a+2\lambda i\pi}
+\]
+by $a_1$ and $b_1$, then the equation results:
+\[
+\Theta(a,b)=\sqrt{i\,\frac{b_1}{b}}\;e^{\tfrac{b^2}{a+2\lambda i\pi}}\,\Theta(a_1,b_1).
 \]
 
-\subsection*{\S. 9.}
-Formula 7 is of great importance in the theory of \(\Theta\)-functions. Jacobi has given it, as Rosenhein states in his treatise \textit{sur les fonctions de deux variables et à quatre périodes}, proved in a somewhat different way; here, however, we have preferred this kind of proof because we intend to use the method applied in it in yet another way.
+In a similar way one can put:\footnote{Translator's note: read \ensuremath{b_2=\frac{ib_1\pi}{a_1+2\lambda_1i\pi}}.}
+\[
+a_2=\frac{\pi^2}{a_1+2\lambda_1i\pi},\qquad\qquad b_2=\frac{ib\pi}{a_1+2\lambda_1i\pi};
+\]
+then:\footnote{Translator's note: read \ensuremath{\Theta(a_1,b_1)} on the left and \ensuremath{b_1^2} in the exponent.}
+\[
+\Theta(a,b)=\sqrt{i\,\frac{b_2}{b_1}}\;e^{\tfrac{b^2}{a_1+2\lambda_1i\pi}}\,\Theta(a_2,b_2).
+\]
 
-\sourceanchor{PA08}
-In the present investigation it is namely our intention, starting from formula 7, to arrive at the most general formula by which a \(\Theta\)-function can be transformed into another \(\Theta\)-function multiplied by an exponential function.
+If one continues in this way, one comes to the following system of equations:
+\[
+\begin{alignedat}{3}
+a_1&=\frac{\pi^2}{a_0+2\lambda_0i\pi}&\quad b_1&=\frac{ib_0\pi}{a_0+2\lambda_0i\pi}&\quad\Theta(a_0,b_0)&=\sqrt{i\,\frac{b_1}{b_0}}\;e^{\tfrac{b_0^2}{a_0+2\lambda_0i\pi}}\,\Theta(a_1,b_1)\\
+a_2&=\frac{\pi^2}{a_1+2\lambda_1i\pi}&\quad b_2&=\frac{ib_1\pi}{a_1+2\lambda_1i\pi}&\quad\Theta(a_1,b_1)&=\sqrt{i\,\frac{b_2}{b_1}}\;e^{\tfrac{b_1^2}{a_1+2\lambda_1i\pi}}\,\Theta(a_2,b_2)\\
+a_3&=\frac{\pi^2}{a_2+2\lambda_2i\pi}&\quad b_3&=\frac{ib_2\pi}{a_2+2\lambda_2i\pi}&\quad\Theta(a_2,b_2)&=\sqrt{i\,\frac{b_3}{b_2}}\;e^{\tfrac{b_2^2}{a_2+2\lambda_2i\pi}}\,\Theta(a_3,b_3)\\
+a_n&=\frac{\pi^2}{a_{n-1}+2\lambda_{n-1}i\pi}&\quad b_n&=\frac{ib_{n-1}\pi}{a_{n-1}+2\lambda_{n-1}i\pi}&\quad\Theta(a_{(n-1)},b_{(n-1)})&=\sqrt{i\,\frac{b_n}{b_{n-1}}}\;e^{\tfrac{b_{n-1}^2}{a_{n-1}+2\lambda_{(n-1)}i\pi}}\,\Theta(a_n,b_n),
+\end{alignedat}
+\]
+from which, as one can easily see, the following relations result:\footnote{Translator's note: in the continued fraction all the numerators should be \ensuremath{\pi^2}.}
+\[
+a_n=\cfrac{\pi}{2\lambda_{(n-1)}i\pi+\cfrac{\pi^2}{2\lambda_{n-2}i\pi+\cfrac{\pi_2}{2\lambda_{n-3}i\pi+\cfrac{\pi_2}{\ddots\;+\cfrac{\pi^2}{2\lambda i\pi+a}}}}}\quad=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},
+\]
+\[
+b_n=b\,\GProd{0}{n-1}{m}\left(\frac{i\pi}{a_m+2\lambda_mi\pi}\right)=b\,\varphi(a),
+\]
+\[
+\Theta(a,b)=\sqrt{i^n\,\frac{b_n}{b}}\;e^{\,\sum\limits_0^{n-1}{}_m\,\tfrac{b_m^2}{a_m+2\lambda_mi\pi}}\,\Theta(a_n,b_n).
+\]
 
-\subsection*{\S. 10.}
-If in formula 7 one puts \(a+2\lambda i\pi\) instead of \(a\), and denotes the expressions
-\[
-\frac{\pi^{2}}{a+2\lambda i\pi}\quad\text{and}\quad \frac{ib\pi}{a+2\lambda i\pi}
-\]
-by \(a_1\) and \(b_1\), then the equation is obtained:
-\[
-\Theta(a,b)=\sqrt{i\frac{b_1}{b}}\,e^{\frac{b^{2}}{a+2\lambda i\pi}}\Theta(a_1,b_1).
-\]
-In a similar way one can put
-\[
-a_2=-\frac{\pi^{2}}{a_1+2\lambda_1 i\pi},\qquad
-b_2=\frac{i b_1\pi}{a_1+2\lambda_1 i\pi},
-\]
-and then one has
-\[
-\Theta(a,b)=\sqrt{i\frac{b_2}{b_1}}\,e^{\frac{b_1^{2}}{a_1+2\lambda_1 i\pi}}\Theta(a_2,b_2).
-\]
-Continuing thus, one comes to the following system of equations:
-\begin{align*}
-a_1&=\frac{\pi^{2}}{a_0+2\lambda_0 i\pi},&
- b_1&=\frac{i b_0\pi}{a_0+2\lambda_0 i\pi},&
- \Theta(a_0,b_0)&=\sqrt{i\frac{b_1}{b_0}}\,e^{\frac{b_0^{2}}{a_0+2\lambda_0 i\pi}}\Theta(a_1,b_1),\\
-a_2&=\frac{\pi^{2}}{a_1+2\lambda_1 i\pi},&
- b_2&=\frac{i b_1\pi}{a_1+2\lambda_1 i\pi},&
- \Theta(a_1,b_1)&=\sqrt{i\frac{b_2}{b_1}}\,e^{\frac{b_1^{2}}{a_1+2\lambda_1 i\pi}}\Theta(a_2,b_2),\\
-a_3&=\frac{\pi^{2}}{a_2+2\lambda_2 i\pi},&
- b_3&=\frac{i b_2\pi}{a_2+2\lambda_2 i\pi},&
- \Theta(a_2,b_2)&=\sqrt{i\frac{b_3}{b_2}}\,e^{\frac{b_2^{2}}{a_2+2\lambda_2 i\pi}}\Theta(a_3,b_3),\\
-a_n&=\frac{\pi^{2}}{a_{n-1}+2\lambda_{n-1}i\pi},&
- b_n&=\frac{i b_{n-1}\pi}{a_{n-1}+2\lambda_{n-1}i\pi},&
- \Theta(a_{n-1},b_{n-1})&=\sqrt{i\frac{b_n}{b_{n-1}}}\,e^{\frac{b_{n-1}^{2}}{a_{n-1}+2\lambda_{n-1}i\pi}}\Theta(a_n,b_n),
-\end{align*}
-from which, as one can easily survey, the following relations result:
-\begin{align*}
-a_n&=\cfrac{\pi^{2}}{2\lambda_{n-1}i\pi+\cfrac{\pi^{2}}{2\lambda_{n-2}i\pi+\cfrac{\pi^{2}}{2\lambda_{n-3}i\pi+\cfrac{\pi^{2}}{\ddots+\cfrac{\pi^{2}}{2\lambda i\pi+a}}}}}
-    =i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\\
-b_n&=b\prod_{\sigma=0}^{n-1}\left(\frac{i\pi}{a_\sigma+2\lambda_\sigma i\pi}\right)=b\varphi(a),\\
-\Theta(a,b)&=\sqrt{i^{n}\frac{b_n}{b}}\;e^{\sum_{\sigma=0}^{n-1}\frac{b_\sigma^{2}}{a_\sigma+2\lambda_\sigma i\pi}}\Theta(a_n,b_n).
-\end{align*}
-\sourceanchor{PA09}
-If in this formula we put the expressions
-\begin{align*}
-8a.\quad&\sqrt{i^{n}\frac{b_n}{b}}=\chi(a),&
-\frac{1}{b^{2}}\sum_{\sigma=0}^{n-1}\frac{b_\sigma^{2}}{a_\sigma+2\lambda_\sigma i\pi}&=\psi(a),&
- i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}&=A,
-\end{align*}
-then finally our equation assumes the form
-\begin{equation*}
-\Theta(a,b)=\chi(a)e^{b^{2}\psi(a)}\Theta(A,b\varphi(a)).
-\tag{8b.}
-\end{equation*}
-And between the quantities \(\varphi(a)\) and \(\psi(a)\) there is the relation
-\begin{equation*}
-\chi^{2}(a)=\varphi'(a).
-\tag{9.}
-\end{equation*}
+% ===== pdf idx 9, printed 9 =====
+% !PRINTED 9
+\weberpage{9}
+If in this formula we put the expressions:
+\GTag{\textbf{8}\,a.:}{\sqrt{i^n\,\frac{b_n}{b}}=\chi(a),\qquad\frac{1}{b^2}\,\GSum{0}{n-1}{m}\frac{b_m^2}{a_m+2\lambda_mi\pi}=\psi(a),\qquad i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}=A,}
+then our equation finally takes the form:
+\GTag{\textbf{8}\,b.}{\Theta(a,b)=\chi(a)\,e^{b^2\psi(a)}\,\Theta\left(A,b\varphi(a)\right),}
+and between the quantities $\varphi(a)$ and $\psi(a)$\,\footnote{Translator's note: read \ensuremath{\chi(a)}.} there exists the relation:
+\GTag{\textbf{9.}}{\chi^8(a)=\varphi^4(a).}
 
-\subsection*{\S. 11.}
-From the development of the continued fraction for \(A\), one can easily recognize that the numbers \(\alpha\ \beta\ \gamma\ \delta\) are subject to the following conditions:
-\begin{align*}
-(1)\quad&\alpha\delta-\beta\gamma=1,\\
-(2)\quad&(\alpha-\beta)(\gamma-\delta)\text{ is odd.}
-\end{align*}
-Conversely, if any four numbers \(\alpha\ \beta\ \gamma\ \delta\) satisfy these two conditions, then the fraction
-\[
-A=i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
-\]
-can always be developed into a continued fraction of the above form; then an identity such as equation 8 always holds.
+\GSec{11}{}
 
-Thus it is permitted for us to assume, in what follows, that the numbers \(\alpha\ \beta\ \gamma\ \delta\) are given; the matter now is to determine, for this case, the functions \(\varphi(a)\), \(\psi(a)\), and \(\chi(a)\).
+From the expansion of the continued fraction for $A$ one can easily recognize that the numbers $\alpha\;\beta\;\gamma\;\delta$ are subject to the following conditions:
+\weq{1}{\alpha\delta-\beta\gamma=1}
+\weq{2}{(\alpha-\beta)(\gamma-\delta)\text{ is odd}.}
 
-\subsection*{\S. 12.}
-To attain this purpose, we shall apply a procedure similar to that by means of which the constant \(C\) was found in \S. 5.
+If, conversely, any four numbers $\alpha\;\beta\;\gamma\;\delta$ satisfy these two conditions, then the fraction:
+\[
+A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
+\]
+can always be expanded in a continued fraction of the above form; an identity like equation 8 then always holds.
 
-We begin again from formula 6:
-\[
-\frac{\dd^{2}\Theta(a,b)}{\dd b^{2}}+4\frac{\dd\Theta(a,b)}{\dd a}=0
-\]
-and substitute therein, for \(\Theta(a,b)\), its value from equation 8; then the equation results:
-\begin{align*}
-&\chi(a)e^{b^{2}\psi(a)}\Biggl\{\Theta(A,b\varphi(a))\bigl(4b^{2}\psi^{2}(a)+2\psi(a)\bigr)
-+\frac{\dd\Theta(A,b\varphi(a))}{\dd(b\varphi(a))}\bigl(4b\varphi(a)\psi(a)\bigr)\\
-&\qquad\qquad
-+\frac{\dd^{2}\Theta(A,b\varphi(a))}{\dd(b\varphi(a))^{2}}\varphi^{2}(a)\Biggr\}\\
-&\quad+4\chi(a)e^{b^{2}\psi(a)}\Biggl\{\Theta(A,b\varphi(a))\bigl(b^{2}\psi'(a)\bigr)
-+\frac{\dd\Theta(A,b\varphi(a))}{\dd(b\varphi(a))}\bigl(b\varphi'(a)\bigr)
-+\frac{\dd\Theta(A,b\varphi(a))}{\dd A}\frac{dA}{da}\Biggr\}\\
-&\quad+4\chi'(a)e^{b^{2}\psi(a)}\Theta(A,b\varphi(a))=0.
-\end{align*}
-Now, however, by formula 6,
-\[
-\frac{\dd^{2}\Theta(A,b\varphi(a))}{\dd(b\varphi(a))^{2}}+4\frac{\dd\Theta(A,b\varphi(a))}{\dd A}=0,
-\]
-and hence
-\sourceanchor{PA10}
-\begin{align}
-&\Theta(A,b\varphi(a))\left\{4b^{2}\psi^{2}(a)+2\psi(a)+4b^{2}\psi'(a)+4\frac{\chi'(a)}{\chi(a)}\right\} \notag\\
-&\quad+4b\frac{\dd\Theta(A,b\varphi(a))}{\dd(b\varphi(a))}\left\{\varphi(a)\psi(a)+\varphi'(a)\right\}
-+\frac{\dd\Theta(A,b\varphi(a))}{\dd A}\left\{4\frac{dA}{da}-4\varphi^{2}(a)\right\}=0. \tag{1}
-\end{align}
-This equation holds for all values of \(a\) and \(b\); one can therefore take \(b=0\). Then, however,
-\[
-\Theta(A,0)\left\{2\psi(a)+4\frac{\chi'(a)}{\chi(a)}\right\}+4\frac{\dd\Theta(A,0)}{\dd A}\left\{\frac{dA}{da}-\varphi^{2}(a)\right\}=0.
-\]
-\[
-d\log\Theta(A,0)=\frac{2\psi(a)+4\frac{\chi'(a)}{\chi(a)}}{4\varphi^{2}(a)-4\frac{dA}{da}}\,dA.
-\]
-But evidently \(\log\Theta(A,0)\) is not the integral of a rational function of \(A\); this equation can therefore be satisfied only by the numerator and denominator on the right side vanishing separately.
+We are therefore permitted to assume, for what follows, that the numbers $\alpha\;\beta\;\gamma\;\delta$ are given; it is now a matter of determining, for this case, the functions $\varphi(a)$, $\psi(a)$ and $\chi(a)$.
 
-It is therefore:
-\begin{align*}
-(2)\quad&\psi(a)+2\frac{\chi'(a)}{\chi(a)}=0,\\
-(3)\quad&\frac{dA}{da}=\varphi^{2}(a),
-\end{align*}
-and since, as one can easily convince oneself, in equation (1) both the coefficient of \(b\) and that of \(b^{2}\) must vanish,
-\begin{align*}
-(4)\quad&\psi^{2}(a)+\psi'(a)=0,\\
-(5)\quad&\varphi(a)\psi(a)+\varphi'(a)=0.
-\end{align*}
-If to these formulae one adds formula 8a,
-\[
-A=i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},
-\]
-then the functions \(\varphi(a)\), \(\psi(a)\), \(\chi(a)\) can easily be evaluated; one finds
-\[
-\varphi(a)=\frac{i\pi}{\gamma a+\delta i\pi},
-\qquad
-\psi(a)=\frac{\gamma}{\gamma a+\delta i\pi},
-\qquad
-\chi(a)=c\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}},
-\]
-in which formula we shall always take the real part of the square root to be positive.
+\GSec{12}{}
 
-The quantity \(c\) is independent of both \(b\) and \(a\), and hence depends only on the numbers \(\alpha\ \beta\ \gamma\ \delta\); from equation 9 we find that this constant \(c\) satisfies the equation
-\begin{equation*}
- c^{2}=1.
-\tag{10.}
-\end{equation*}
-By substituting the values of \(\varphi(a)\), \(\psi(a)\), and \(\chi(a)\) in equation 8b, one finally obtains
-\sourceanchor{PA11}
-\begin{multline*}
-11.\quad\Theta(a,b)=c\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\,
- e^{\frac{\gamma b^{2}}{\gamma a+\delta i\pi}}\\
-\cdot\Theta\!\left(\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{bi\pi}{\gamma a+\delta i\pi}\right).
-\end{multline*}
+To attain this purpose we shall apply a procedure similar to that by means of which the constant $C$ was found in \S\,5.\footnote{Translator's note: read \S\,6.}
 
-\subsection*{\S. 13.}
-This equation assumes a somewhat clearer form if we introduce the new variables \(\omega\), \(\omega_1\), and \(b_1\), which we define by the formulae
-\begin{equation*}
-\left.
+We start again from formula 6:\footnote{Translator's note: read \ensuremath{\partial b^2}.}
+\[
+\frac{\partial_2\Theta(a,b)}{\partial b_2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
+\]
+and substitute in it for $\Theta(a,b)$ its value from equation 8; the equation then results:\footnote{Translator's note: in the first brace the last derivative is a second one, \ensuremath{\partial^2\Theta}, and in the second brace the last derivative is a first one, \ensuremath{\partial\Theta}.}
+\[
 \begin{aligned}
-\omega&=\gamma a+\delta i\pi,\\
-\omega_1&=\gamma A-\alpha i\pi,\\
-b_1&=b\sqrt{\frac{\omega}{\pi}}
+&\chi(a)\,e^{b^2\psi(a)}\left\{\Theta\left(A,b\varphi(a)\right)\left(4b^2\psi^2(a)+2\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left(4b\varphi(a)\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}\cdot\varphi^2(a)\right\}\\
+&+4\,\chi(a)\,e^{b^2\psi(a)}\left\{\Theta\left(A,b\varphi(a)\right)\left(b^2\psi'(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left(b\varphi'(a)\right)+\frac{\partial_2\Theta\left(A,b\varphi(a)\right)}{\partial A}\cdot\frac{dA}{da}\right\}\\
+&+4\,\chi'(a)\,e^{b^2\psi(a)}\,\Theta\left(A,b\varphi(a)\right)=0.
 \end{aligned}
-\right\}
-\tag{1}
-\end{equation*}
-By substituting these variables into formula 11, the equation results:
-\begin{equation*}
-12.\quad
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma}, b\sqrt{\frac{\omega}{\pi}}\right)
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma}{\pi}b^{2}}
-\Theta\!\left(\frac{\omega_1+\alpha i\pi}{\gamma}, ib\sqrt{\frac{\omega_1}{\pi}}\right)
-\end{equation*}
-and from formulae (1) themselves,
-\begin{equation*}
-13.\quad \omega\omega_1=\pi^{2}.
-\end{equation*}
-There is a simple check by which one can subsequently convince oneself of the correctness of formula 12: namely, it is easily seen that the expression on the right side remains unchanged when \(b\sqrt{\frac{\omega}{\pi}}\) is increased by \(\pi\), and assumes the factor
-\[
-e^{-\frac{\omega-\delta i\pi}{\gamma}+2ib\sqrt{\frac{\omega}{\pi}}}
 \]
-when \(b\sqrt{\frac{\omega}{\pi}}\) is increased by \(i\frac{\omega-\delta i\pi}{\gamma}\).
 
-\subsection*{\S. 14.}
-We have shown above (\S. 11) that the integers \(\alpha\ \beta\ \gamma\ \delta\) are subject to the two conditions that
-\begin{align*}
-1.\quad&\alpha\delta-\beta\gamma=1,\\
-2.\quad&(\alpha-\beta)(\gamma-\delta)\quad\text{is odd.}
-\end{align*}
-These conditions can be identically fulfilled by allowing the numbers \(\alpha\ \beta\ \gamma\ \delta\) to depend on four other numbers \(\alpha_1\ \beta_1\ \gamma_1\ \delta_1\), which satisfy only the one condition
-\begin{equation*}
-14.\quad \alpha_1\delta_1-\beta_1\gamma_1=1,
-\end{equation*}
-through the following relations:
-\begin{align*}
-\alpha&=\alpha_1-\alpha_1\gamma_1,\\
-\beta&=\gamma_1\{\beta_1^{2}-\alpha_1^{2}\delta_1-\alpha_1\beta_1\delta_1\}+\alpha_1\delta_1(\alpha_1-1),\\
-\gamma&=\gamma_1,\\
-\delta&=\delta_1+\gamma_1\delta_1(\alpha_1-\beta_1)=\alpha_1\delta_1\lvert\gamma_1+\delta_1\rvert.
-\end{align*}
-Substituting these values in formula 12, the equation results:
-\begin{multline*}
-\Theta\!\left(\frac{\omega-\delta_1 i\pi-\gamma_1\delta_1(\alpha_1-\beta_1)i\pi}{\gamma_1}, b\sqrt{\frac{\omega}{\pi}}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma_1 b^{2}}{\pi}}
-\Theta\!\left(\frac{\omega_1+\alpha_1 i\pi-\alpha_1\gamma_1 i\pi}{\gamma_1}, ib\sqrt{\frac{\omega_1}{\pi}}\right),
-\end{multline*}
-\sourceanchor{PA12}
-which, if one drops the indices and applies formula 5, passes into the following:
-\begin{multline*}
-15.\quad
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma}, b\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta}{2}\pi+\frac{\beta\delta\pi}{2}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\Theta\!\left(\frac{\omega_1+\alpha i\pi}{\gamma}, ib\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}\right).
-\end{multline*}
-Or, if one substitutes back,
+But now, by formula 6:
 \[
-\frac{\omega-\delta i\pi}{\gamma}=a,
-\qquad b\sqrt{\frac{\omega}{\pi}}=b_1,
+\frac{\partial^2\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}+4\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}=0,
 \]
-\begin{multline*}
-16.\quad
-\Theta\!\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)
-=c\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\,e^{\frac{\gamma b^{2}}{\gamma a+\delta i\pi}}\\
-\cdot\Theta\!\left(i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
-\end{multline*}
+%CONT>>
+% ===== pdf idx 10, printed 10 =====
+% !PRINTED 10
+\weberpage{10}%
+%<<CONT
+hence:\footnote{Translator's note: the plus sign before the second line is missing.}
+\weq{1}{\begin{aligned}
+&\Theta\left(A,b\varphi(a)\right)\left\{4b^2\psi^2(a)+2\psi(a)+4b^2\psi'(a)+4\,\frac{\chi'(a)}{\chi(a)}\right\}+4b\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left\{\varphi(a)\psi(a)+\varphi'(a)\right\}\\
+&\hspace{7em}\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}\left\{4\,\frac{dA}{da}-4\varphi^2(a)\right\}=0.
+\end{aligned}}
 
-\subsection*{\S. 15.}
-This formula is the most general one by which a \(\Theta\)-function can be transformed into another; one can use it (Jacobi, letter to Herr Crelle, vol. 30) to evaluate slowly convergent \(\Theta\)-series by quickly convergent ones.
-
-If, namely, the real part of the modulus \(a\) is numerically smaller than \(\pi\sqrt{\frac{3}{4}}\), then a modulus of the form
+This equation holds for all values of $a$ and $b$; one can therefore take $b=0$. But then:
 \[
-i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
-\qquad(\text{where }\alpha\delta-\beta\gamma=1\text{ is})
+\Theta(A,0)\left\{2\psi(a)+4\,\frac{\chi'(a)}{\chi(a)}\right\}+\frac{d\Theta(A,0)}{dA}\left\{4\,\frac{dA}{da}-4\varphi^2(a)\right\}=0,
 \]
-can always be determined in such a way that its real part numerically exceeds that of \(a\).
-
-In the opposite case this is impossible.
-
-\subsection*{\S. 16.}
-Before we proceed to the evaluation of the constant \(c\), we shall bring formula 15 into a somewhat more general form.
-
-If in it one puts, instead of \(b\), the binomial \(b+\frac{\mu\pi}{\gamma}\sqrt{\frac{\omega_1}{\pi}}\), then it passes into the following:
-\begin{multline*}
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma}, b\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma}{\pi}\left(b+\frac{\mu\pi}{\gamma}\sqrt{\frac{\omega_1}{\pi}}\right)^2}
-\Theta\!\left(\frac{\omega_1+\alpha i\pi}{\gamma}, ib\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\omega\pi}{\gamma}+\mu i\left(\frac{\omega_1+\alpha i\pi}{\gamma}\right)\right)
-\end{multline*}
-\begin{multline*}
-=c\sqrt{\frac{-\pi}{\omega}}\,
- e^{\frac{\gamma b^2}{\pi}+2b\mu\sqrt{\frac{\omega_1}{\pi}}+\mu^{2}\frac{\omega_1}{\gamma}-\mu^{2}\left(\frac{\omega_1+\alpha i\pi}{\gamma}\right)
-+2\mu i\left(ib\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\omega\pi}{\gamma}\right)}\\
-\cdot\Theta\!\left(\frac{\omega_1+\alpha i\pi}{\gamma}, ib\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\omega\pi}{\gamma}\right).
-\end{multline*}
-and hence it is:
-\begin{multline*}
-17.\quad
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma}, b\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}+\mu^{2}\frac{\alpha i\pi}{\gamma}+\mu\alpha i\pi}
-\Theta\!\left(\frac{\omega_1+\alpha i\pi}{\gamma}, ib\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\omega\pi}{\gamma}\right).
-\end{multline*}
-
-% PA13-PA20 English continuation; PA18 is alternate final-page witness, PA19 blank, PA20 controlling full final page; formulas preserve the German-source mathematical notation.
-\sourceanchor{PA13}
-\subsection*{\S. 17.}
-After all necessary preparations have now been made, we can finally proceed to the evaluation of the constant \(c\).
-
-Here it must be distinguished whether the number \(\gamma\) is odd or even, since the methods which we shall use for determining \(c\) differ from one another in several points.
-
-We begin our investigation with the case in which:
 \[
-\gamma\quad\text{is odd}
+d\log\Theta(A,0)=\frac{2\psi(a)+4\,\dfrac{\chi'(a)}{\chi(a)}}{4\varphi^2(a)-4\,\dfrac{dA}{da}}\,dA.
 \]
-In order not to have to distinguish further subcases, we set:
+
+Evidently, however, $\log\Theta(A,0)$ is not the integral of a rational function of $A$; therefore this equation can be satisfied only if on the right-hand side numerator and denominator vanish separately.
+
+Therefore:
+\weq{2}{\psi(a)+2\,\frac{\chi'(a)}{\chi(a)}=0}
+\weq{3}{\frac{dA}{da}=\varphi^2(a),}
+and since, as one can easily convince oneself, in equation (1) both the coefficient of $b$ and that of $b^2$ must vanish:
+\weq{4}{\psi^2(a)+\psi'(a)=0}
+\weq{5}{\varphi(a)\psi(a)+\varphi'(a)=0.}
+
+If to these formulas one adds the formula 8\,a:
 \[
-(1)\qquad \alpha=2p+\lambda\gamma
+A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},
 \]
-then the numbers \(\alpha\) and \(\lambda\) are even and odd at the same time, and Formula 17 passes into the following:
-\begin{multline*}
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma},
- b\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}+2p\frac{\mu^{2}i\pi}{\gamma}+\lambda\mu^{2}i\pi+\lambda\mu i\pi}
-\Theta\!\left(\frac{\omega_{1}+2p i\pi+\lambda\gamma i\pi}{\gamma},
- ib\sqrt{\frac{\omega_{1}}{\pi}}+\frac{\lambda\pi}{2}+2p\frac{\mu\pi}{\gamma}\right).
-\end{multline*}
-But now \(\mu^{2}+\mu\) is always even, hence
-\(e^{\lambda\mu^{2}i\pi+\lambda\mu i\pi}=1\); therefore, if Formula 5 is applied:
-\begin{multline*}
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma},
- b\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}+2p\mu^{2}\frac{i\pi}{\gamma}}
-\Theta\!\left(\frac{\omega_{1}+2p i\pi}{\gamma},
- ib\sqrt{\frac{\omega_{1}}{\pi}}+2p\mu\frac{\pi}{\gamma}\right)
-\end{multline*}
-or, if instead of the \(\Theta\)-functions one substitutes the series which represent them:
-\begin{multline*}
-\sum_{u=-\infty}^{\infty}
- e^{\frac{\omega}{\gamma}u^{2}+2biu\sqrt{\frac{\omega}{\pi}}-\frac{\delta i\pi}{\gamma}u^{2}+iu\delta\pi(\lambda+\beta)+\frac{2\mu i\pi u}{\gamma}}\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\sum_{t=-\infty}^{\infty}
- e^{\frac{\omega_{1}}{\gamma}t^{2}-2bt\sqrt{\frac{\omega_{1}}{\pi}}+\frac{2p i\pi}{\gamma}t^{2}+4p\frac{\mu i\pi}{\gamma}t+\frac{2p i\pi}{\gamma}\mu^{2}}.
-\end{multline*}
-Now set, in this formula, successively for \(\mu\) the values:
+then the functions $\varphi(a)\;\psi(a)\;\chi(a)$ can easily be evaluated; one finds:
 \[
-0\quad 1\quad 2\quad \ldots\quad \gamma-1
+\begin{aligned}
+\varphi(a)&=\frac{i\pi}{\gamma a+\delta i\pi},\\
+\psi(a)&=\frac{\gamma}{\gamma a+\delta i\pi},\\
+\chi(a)&=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}},
+\end{aligned}
 \]
-and sum the equations arising in this way. Then there results:
-\begin{multline*}
-\sum_{u=-\infty}^{\infty}
- e^{\frac{\omega}{\gamma}u^{2}+2biu\sqrt{\frac{\omega}{\pi}}-\frac{\delta i\pi}{\gamma}u^{2}+iu\delta\pi(\lambda+\beta)}
-\sum_{\mu=0}^{\gamma-1}e^{\frac{2\mu i\pi u}{\gamma}}\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\sum_{t=-\infty}^{\infty}e^{\frac{\omega_{1}}{\gamma}t^{2}-2bt\sqrt{\frac{\omega_{1}}{\pi}}}
-\sum_{\mu=0}^{\gamma-1}e^{\frac{2p i\pi}{\gamma}(\mu+t)^{2}}.
-\end{multline*}
+in which formula we shall always take the real part of the square root to be positive. The quantity $c$ is independent both of $b$ and of $a$, and thus depends only on the numbers $\alpha\;\beta\;\gamma\;\delta$; from equation 9 we find that this constant $c$ satisfies the equation:
+\GTag{\textbf{10.}}{c^8=1.}
+
+By substituting the values of $\varphi(a)\;\psi(a)$ and $\chi(a)$ in equation 8\,b one finally obtains:\footnote{Translator's note: the first argument of \ensuremath{\Theta} on the right should be \ensuremath{i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}}.}
+%CONT>>
+% ===== pdf idx 11, printed 11 =====
+% !PRINTED 11
+\weberpage{11}%
+%<<CONT
+\GTag{\textbf{11.}}{\Theta(a,b)=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{bi\pi}{\gamma a+\delta i\pi}\right).}
+
+\GSec{13}{}
+
+This equation takes a somewhat clearer form if we introduce the new variables $\omega\;\omega_1$ and $b_1$, which we define by the formulas:
+\GRef{(1)}{\left.\begin{aligned}
+\omega&=\gamma a+\delta i\pi\\
+\omega_1&=\gamma A-\alpha i\pi\\
+b_1&=b\,\sqrt{\frac{\pi}{\omega}}
+\end{aligned}\;\right\}}
+
+By substituting these variables in formula 11, the equation results:
+\GTag{\textbf{12.}}{\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}\right)=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right),}
+and from the formulas (1) themselves:
+\GTag{\textbf{13.}}{\omega\omega_1=\pi^2.}
+
+There is a simple test by which one can afterwards convince oneself of the correctness of formula 12; for it is easily seen that the expression on the right-hand side remains unchanged when $b\,\sqrt{\dfrac{\omega}{\pi}}$ is increased by $\pi$, and takes on the factor: $e^{-\tfrac{\omega-\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}}$ when $b\,\sqrt{\dfrac{\omega}{\pi}}$ is increased by $i\,\dfrac{\omega-\delta i\pi}{\gamma}$.
+
+\GSec{14}{}
+
+We have shown above (\S\,11) that the integers $\alpha\;\beta\;\gamma\;\delta$ are subject to the two conditions that:
+\GTag{1.}{\alpha\delta-\beta\gamma=1}
+\GTag{2.}{(\alpha-\beta)(\gamma-\delta)\qquad\text{is odd.}}
+
+These conditions can be satisfied identically by letting the numbers $\alpha\;\beta\;\gamma\;\delta$ depend on $4$ other numbers $\alpha_1\;\beta_1\;\gamma_1\;\delta_1$, which satisfy only the one condition:
+\GTag{\textbf{14.}}{\alpha_1\delta_1-\beta_1\gamma_1=1,}
+by the relations:\footnote{Translator's note: for the conditions 1 and 2 to be satisfied, the term \ensuremath{+2\beta_1} must be added to the value of \ensuremath{\beta}, and in the first expression for \ensuremath{\delta} one must read \ensuremath{(\alpha_1+\beta_1)}. Formula 15 is not affected by this.}
+\[
+\begin{aligned}
+\alpha&=\alpha_1-\alpha_1\gamma_1\\
+\beta&=\gamma_1\{\beta_1^2-\alpha_1^2\delta_1-\alpha_1\beta_1\delta_1\}+\alpha_1\delta_1(\alpha_1-1)\\
+\gamma&=\gamma_1\\
+\delta&=\delta_1+\gamma_1\delta_1(\alpha_1-\beta_1)=\alpha_1\delta_1\{\gamma_1+\delta_1\}.
+\end{aligned}
+\]
+
+If these values are substituted in formula 12, then the equation results:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta_1i\pi-\gamma_1\delta_1(\alpha_1-\beta_1)i\pi}{\gamma_1},b\,\sqrt{\frac{\omega}{\pi}}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma_1\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha_1i\pi-\alpha_1\gamma_1i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}\right),
+\end{aligned}
+\]
+%CONT>>
+% ===== pdf idx 12, printed 12 =====
+% !PRINTED 12
+\weberpage{12}%
+%<<CONT
+which, if one drops the indices and applies formula 5, passes into the following:\footnote{Translator's note: in the last \ensuremath{\Theta} the index of \ensuremath{\gamma_1} should be dropped too.}
+\GTag{\textbf{15.}}{\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta}{2}\,\pi+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}\right),
+\end{aligned}}
+or, if one substitutes back:
+\[
+\frac{\omega-\delta i\pi}{\gamma}=a,\qquad\qquad b\,\sqrt{\frac{\omega}{\pi}}=b_1,
+\]
+\GTag{\textbf{16.}}{\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
+\end{aligned}}
+
+\GSec{15}{}
+
+This formula is the most general by which a $\Theta$-function can be transformed into another; one can use it (\gesperrt{Jacobi}, letter to Hermite. Crelle vol.~30)\footnote{Translator's note: the letter is in vol.~32 (1846), pp.~176--181.} to evaluate slowly convergent $\Theta$-series by means of rapidly convergent ones.
+
+For if the real part of the modulus $a$ is numerically smaller than $\pi\,\sqrt{\dfrac{3}{4}}$, then a modulus of the form:
+\[
+i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}\qquad(\text{where }\alpha\delta-\beta\gamma=1)
+\]
+can always be so determined that its real part exceeds that of $a$ numerically.
+
+In the opposite case this is impossible.\footnote{Translator's note: this is not so in every case. For \ensuremath{a=\frac{-9+i}{10}\pi} the real part, \ensuremath{-\frac{9}{10}\pi}, is numerically greater than \ensuremath{\pi\sqrt{\frac{3}{4}}}, and yet the real part of the modulus \ensuremath{\frac{\pi^2}{a}}, which is \ensuremath{-\frac{45}{41}\pi}, exceeds it numerically.}
+
+\GSec{16}{}
+
+Before we pass to the evaluation of the constant $c$, we want to bring formula 15 into a somewhat more general form.
+
+If in it one puts instead of $b$ the binomial $b+\dfrac{\mu\pi}{\gamma}\,\sqrt{\dfrac{\omega_1}{\pi}}$, then it passes into the following:
+\GRef{(see formula 3)}{\begin{aligned}[b]
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\tfrac{\gamma}{\pi}\left(b+\tfrac{\mu\pi}{\gamma}\sqrt{\tfrac{\omega_1}{\pi}}\right)^2}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}+\mu i\left(\frac{\omega_1+\alpha i\pi}{\gamma}\right)\right)\\
+&=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2b\mu\sqrt{\tfrac{\omega_1}{\pi}}+\mu^2\tfrac{\omega_1}{\gamma}-\mu^2\left(\tfrac{\omega_1+\alpha i\pi}{\gamma}\right)+2\mu i\left(ib\sqrt{\tfrac{\omega_1}{\pi}}+\tfrac{\alpha\pi}{2}+\tfrac{\mu\alpha\pi}{\gamma}\right)}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right),
+\end{aligned}}
+and hence:\footnote{Translator's note: the first square root on the right should be \ensuremath{\sqrt{\frac{-\pi}{\omega}}}.}
+\GTag{\textbf{17.}}{\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&\qquad=c\,\sqrt{\frac{-\pi}{\pi}}\;e^{\gamma\tfrac{b^2}{\pi}+\mu^2\tfrac{\alpha i\pi}{\gamma}+\mu\alpha i\pi}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right).
+\end{aligned}}
+
+% ===== pdf idx 13, printed 13 =====
+% !PRINTED 13
+\weberpage{13}
+\GSec{17}{}
+
+Now that all the necessary preparations have been made, we can at last pass to the evaluation of the constant $c$.
+
+Here a distinction must be made as to whether the number $\gamma$ is odd or even, since the methods that we want to use for the determination of $c$ differ from each other in several points.
+
+We begin our investigation for the case that:
+\[
+\gamma\text{ is odd}.
+\]
+In order not to have to distinguish further subcases, we put:
+\weq{1}{\alpha=2p+\lambda\gamma;}
+then the numbers $\alpha$ and $\lambda$ are even and odd together, and formula 17 passes into the following:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2p\tfrac{\mu^2i\pi}{\gamma}+\lambda\mu^2i\pi+\lambda\mu i\pi}\,\Theta\left(\frac{\omega_1+2pi\pi+\lambda\gamma i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\lambda\pi}{2}+2p\,\frac{\mu\pi}{\gamma}\right).
+\end{aligned}
+\]
+
+But now $\mu^2+\mu$ is always even, hence $e^{\lambda\mu^2i\pi+\lambda\mu i\pi}=1$; therefore, if formula 5 is applied:
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2p\mu^2\tfrac{i\pi}{\gamma}}\,\Theta\left(\frac{\omega_1+2pi\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+2p\mu\,\frac{\pi}{\gamma}\right),
+\end{aligned}
+\]
+or, if instead of the $\Theta$-functions one substitutes the series that represent them:
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{\tfrac{\omega}{\gamma}u^2+2biu\sqrt{\tfrac{\omega}{\pi}}-\tfrac{\delta i\pi}{\gamma}u^2+iu\delta\pi(\lambda+\beta)+\tfrac{2\mu i\pi u}{\gamma}}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega_1}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}+\tfrac{2pi\pi}{\gamma}t^2+4p\tfrac{\mu i\pi}{\gamma}t+\tfrac{2pi\pi}{\gamma}\mu^2}.
+\end{aligned}
+\]
+
+If in this formula we now put for $\mu$ successively the values:
+\[
+0\quad1\quad2\quad.\quad.\quad.\quad.\quad.\quad\gamma-1
+\]
+and sum the equations arising in this way, then there results:\footnote{Translator's note: in the second line read \ensuremath{\frac{\omega_1}{\gamma}t^2}.}
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{\tfrac{\omega}{\gamma}u^2+2biu\sqrt{\tfrac{\omega}{\pi}}-\tfrac{\delta i\pi}{\gamma}u^2+iu\delta\pi(\lambda+\beta)}\,\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2\mu i\pi u}{\gamma}}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}}\,\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}(\mu+t)^2}.
+\end{aligned}
+\]
+
 The sum:
 \[
-\sum_{\mu=0}^{\gamma-1}e^{\frac{2p i\pi}{\gamma}(\mu+t)^{2}}
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}(\mu+t)^2}
 \]
-\sourceanchor{PA14}
-is entirely independent of \(t\); it is therefore equal to the sum:
+%CONT>>
+% ===== pdf idx 14, printed 14 =====
+% !PRINTED 14
+\weberpage{14}%
+%<<CONT
+is completely independent of $t$, and so is equal to the sum:
 \[
-\sum_{\mu=0}^{\gamma-1}e^{\frac{2p i\pi}{\gamma}\mu^{2}}.
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2pi\pi}{\gamma}\mu^2}.
 \]
-This latter is called a Gaussian series, since Gauss was the first to investigate it thoroughly; here we shall use his notation and denote its value by \(\varphi(p,\gamma)\).
+
+The latter bears the name \gesperrt{Gaussian} series,\footnote{Translator's note: now called a quadratic Gauss sum.} since \gesperrt{Gauss} was the first to investigate it thoroughly; we shall use his notation here and denote its value by $\varphi(p,\gamma)$.
 
 On the left-hand side of our equation there occurs the sum:
 \[
-\sum_{\mu=0}^{\gamma-1}e^{\frac{2\mu i\pi}{\gamma}u}
+\GSum{0}{\gamma-1}{\mu}e^{\tfrac{2ui\pi}{\gamma}\mu};
 \]
-This assumes the value \(\gamma\) when \(u\) is a multiple of \(\gamma\), but vanishes in the other case.
+this takes the value $\gamma$ when $u$ is a multiple of $\gamma$, but vanishes in the other case.
 
-It is therefore permitted to put \(\gamma v\) in place of \(u\), and then, in the summation for \(v\), we must take all integral values from \(-\infty\) to \(+\infty\).
+We are therefore permitted to put $\gamma v$ in place of $u$, and must then, in the summation, take for $v$ all integral values from $-\infty$ to $+\infty$.
 
 In this way we arrive at the formula:
-\begin{multline*}
-\gamma\sum_{v=-\infty}^{\infty}
- e^{\gamma\omega v^{2}+2\gamma ibv\sqrt{\frac{\omega}{\pi}}-\frac{\delta i\pi}{\gamma}\gamma^{2}v^{2}+i\gamma v\delta\pi(\lambda+\beta)}\\
-=c\varphi(p,\gamma)\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\sum_{t=-\infty}^{\infty}e^{\frac{\omega_{1}}{\gamma}t^{2}-2bt\sqrt{\frac{\omega_{1}}{\pi}}}.
-\end{multline*}
-or:
-\begin{equation*}
-\gamma\Theta\!\left(\gamma\omega-\gamma\delta i\pi,
- \gamma b\sqrt{\frac{\omega}{\pi}}-\frac{\pi\gamma\delta}{2}(1+\lambda+\beta)\right)
-=c\varphi(p,\gamma)\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\Theta\!\left(\frac{\omega_{1}}{\gamma},ib\sqrt{\frac{\omega_{1}}{\pi}}\right)
-\end{equation*}
-and, if we set:
 \[
-\omega=-\pi,
-\qquad \omega_{1}=-\pi,
-\qquad b=0
+\begin{aligned}
+&\gamma\,\GSum{-\infty}{\infty}{v}e^{\omega\gamma v^2+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\,v-\delta i\pi\gamma v^2+i\gamma v\delta\pi(\lambda+\beta)}\\
+&\quad=c\,\varphi(p,\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{\tfrac{\omega_1}{\gamma}t^2-2bt\sqrt{\tfrac{\omega_1}{\pi}}},
+\end{aligned}
+\]
+or:\footnote{Translator's note: the first argument of the last \ensuremath{\Theta} should be \ensuremath{\frac{\omega_1}{\gamma}}.}
+\[
+\gamma\,\Theta\left(\gamma\omega,\gamma b\,\sqrt{\frac{\omega}{\pi}}-\frac{\pi\gamma\delta}{2}(1+\lambda+\beta)\right)=c\,\varphi(p,\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right),
+\]
+and, if we put:
+\[
+\omega=-\pi,\qquad\omega_1=-\pi,\qquad b=0,
 \]
 then:
 \[
-\gamma\Theta\!\left(-\gamma\pi,\frac{\delta\pi}{2}(1+\alpha+\beta)\right)
-=c\varphi(p,\gamma)\Theta\!\left(-\frac{\pi}{\gamma},0\right).
+\gamma\,\Theta\left(-\gamma\pi,\frac{\delta\pi}{2}(1+\alpha+\beta)\right)=c\,\varphi(p,\gamma)\;\Theta\left(\frac{-\pi}{\gamma},0\right).
 \]
-But since \(\gamma\) is odd,
+
+But now, since $\gamma$ is odd:
+\GRef{(see formula 14)}{\delta(\alpha+\beta+1)\;\text{ is always even},}
+and by formula 7:
 \[
-\delta(\alpha+\beta+1)\quad\text{is always even} \qquad\text{(see F. 14)}
-\]
-and according to Formula 7:
-\[
-\Theta\!\left(-\frac{\pi}{\gamma},0\right)=\sqrt{\gamma}\,\Theta(-\gamma\pi,0)
+\Theta\left(\frac{-\pi}{\gamma},0\right)=\sqrt{\gamma}\;\Theta(-\gamma\pi,0),
 \]
 hence:
 \[
-\frac{1}{c}=\frac{\varphi(p,\gamma)}{\sqrt{\gamma}}
-=\frac{\varphi(4p,\gamma)}{\sqrt{\gamma}}
-=\frac{\varphi((2\alpha-2\lambda\gamma),\gamma)}{\sqrt{\gamma}}
-=\frac{\varphi(2\alpha,\gamma)}{\sqrt{\gamma}}.
+\frac{1}{c}=\frac{\varphi(p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi(4p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi\left((2\alpha-2\lambda\gamma),\gamma\right)}{\sqrt{\gamma}}=\frac{\varphi(2\alpha,\gamma)}{\sqrt{\gamma}}.
 \]
-If we carry this value into Equation 16, then for the case in which \(\gamma\) is odd we obtain the equation:
-\begin{multline*}
-18.\quad
-\Theta\!\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)
-=\frac{\sqrt{\gamma}}{\varphi(2\alpha,\beta)}
-\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}
- e^{\frac{\gamma b^{2}}{\gamma a+\delta i\pi}}\\
-\cdot\Theta\!\left(i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},
-\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
-\end{multline*}
 
-\subsection*{\S. 18.}
-Let us now pass to the second case and assume that
+If we enter this value in equation 16, then for the case that $\gamma$ is odd we obtain the equation:\footnote{Translator's note: read \ensuremath{\varphi(2\alpha,\gamma)}.}
+\GTag{\textbf{18.}}{\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=\frac{\sqrt{\gamma}}{\varphi(2\alpha,g)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
+\end{aligned}}
+
+\GSec{18}{}
+
+Let us now pass to the 2nd case and assume that
 \[
-\gamma\quad\text{is even}
+\gamma\;\text{ is even}.
 \]
-\sourceanchor{PA15}
-The numbers \(\alpha\) and \(\delta\) are then odd, and Equation 17 can be brought into the following form:
-\begin{multline*}
-\Theta\!\left(\frac{\omega-\delta i\pi}{\gamma},
- b\sqrt{\frac{\omega}{\pi}}+(\beta+1)\frac{\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}+\mu^{2}\frac{\alpha i\pi}{\gamma}+\mu i\pi}
-\Theta\!\left(\frac{\omega_{1}+\alpha i\pi}{\gamma},
- ib\sqrt{\frac{\omega_{1}}{\pi}}+\frac{\pi}{2}+\frac{\alpha\mu\pi}{\gamma}\right).
-\end{multline*}
-We now proceed in a manner similar to that above.
+%CONT>>
+% ===== pdf idx 15, printed 15 =====
+% !PRINTED 15
+\weberpage{15}%
+%<<CONT
+The numbers $\alpha$ and $\delta$ are then odd, and equation 17 can be brought into the following form:\footnote{Translator's note: the first square root on the right should be \ensuremath{\sqrt{\frac{-\pi}{\omega}}}.}
+\[
+\begin{aligned}
+&\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+(\beta+1)\,\frac{\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
+&\quad=c\,\sqrt{\frac{-\pi}{\gamma}}\;e^{\gamma\tfrac{b^2}{\pi}+\mu^2\tfrac{\alpha i\pi}{\gamma}+\mu i\pi}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}+\frac{\alpha\mu\pi}{\gamma}\right).
+\end{aligned}
+\]
 
-For the \(\Theta\)-functions we introduce the series represented by them; then we put for \(\mu\) all integers from 0 to \(2\gamma-1\), and sum the equations so obtained.
+We now proceed in a way similar to that above.
 
-The reason why this time we carry out the summation over \(2\gamma\) terms instead of over \(\gamma\) terms consists in the fact that otherwise we might possibly obtain identically 0 on both sides of the resulting equation, from which result no conclusions about the value of the constant \(c\) could be drawn.
+For the $\Theta$-functions we introduce the series represented by them; then we put for $\mu$ all integers from $0$ to $2\gamma-1$ and sum the equations obtained in this way.
 
-If we carry out the indicated operations, then we obtain the formula:
-\begin{multline*}
-\sum_{u=-\infty}^{\infty}
- e^{u^{2}\frac{\omega}{\gamma}-u^{2}\frac{\delta i\pi}{\gamma}+2ib\sqrt{\frac{\omega}{\pi}}u+ui\pi(\beta+1)}
-\sum_{\mu=0}^{2\gamma-1}e^{\frac{2\mu i\pi}{\gamma}\left(u-\frac{\gamma}{2}\right)}\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\sum_{t=-\infty}^{\infty}e^{t^{2}\frac{\omega_{1}}{\gamma}-2bt\sqrt{\frac{\omega_{1}}{\pi}}+ti\pi}
-\sum_{\mu=0}^{2\gamma-1}e^{\frac{2\alpha i\pi}{2\gamma}(t+\mu)^{2}}.
-\end{multline*}
+The reason why this time we carry out the summation over $2\gamma$ terms instead of over $\gamma$ terms is that otherwise we might possibly obtain identically $0$ on both sides of the resulting equation, a result from which no conclusions about the value of the constant $c$ could be drawn.
+
+If we carry out the operations indicated, then we obtain the formula:
+\[
+\begin{aligned}
+&\GSum{-\infty}{\infty}{u}e^{u^2\tfrac{\omega}{\gamma}-u^2\tfrac{\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}\,u+ui\pi(\beta+1)}\,\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\mu i\pi}{\gamma}\left(u-\tfrac{\gamma}{2}\right)}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\GSum{-\infty}{\infty}{t}e^{t^2\tfrac{\omega_1}{\gamma}-2b\sqrt{\tfrac{\omega_1}{\pi}}\,t+ti\pi}\,\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\alpha i\pi}{2\gamma}(t+\mu)^2}.
+\end{aligned}
+\]
+
 Now:
 \[
-\sum_{\mu=0}^{2\gamma-1}e^{\frac{2\alpha i\pi}{2\gamma}(t+\mu)^{2}}=\varphi(\alpha,2\gamma)
+\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\alpha i\pi}{2\gamma}(t+\mu)^2}=\varphi(\alpha,2\gamma),
 \]
 and the sum:
 \[
-\sum_{\mu=0}^{2\gamma-1}e^{\frac{2\mu i\pi}{\gamma}\left(u-\frac{\gamma}{2}\right)}
+\GSum{0}{2\gamma-1}{\mu}e^{\tfrac{2\mu i\pi}{\gamma}\left(u-\tfrac{\gamma}{2}\right)}
 \]
-is equal to \(2\gamma\) when \(u\) is of the form \(v\gamma+\frac{\gamma}{2}\); but this latter sum vanishes for every other value of \(u\).
+is equal to $2\gamma$ when $u$ is of the form $v\gamma+\dfrac{\gamma}{2}$; but this last sum vanishes for every other value of $u$.
 
-Thus here too, as in the preceding case, it is permitted to put \(v\gamma+\frac{\gamma}{2}\) for \(u\), and we must then sum over all integral values of \(v\) from \(-\infty\) to \(+\infty\). It then becomes:
-\begin{multline*}
-2\gamma\sum_{v=-\infty}^{\infty}
- e^{\gamma\omega\left(v+\frac12\right)^{2}-\gamma\delta i\pi\left(v+\frac12\right)^{2}
- +2\gamma ib\sqrt{\frac{\omega}{\pi}}\left(v+\frac12\right)+\gamma i\pi(\beta+1)\left(v+\frac12\right)}\\
-=c\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}\varphi(\alpha,2\gamma)
-\sum_{t=-\infty}^{\infty}e^{\frac{\omega_{1}}{\gamma}t^{2}-2bt\sqrt{\frac{\omega_{1}}{\pi}}+ti\pi}
-\end{multline*}
-\begin{multline*}
-2\gamma\sum_{v=-\infty}^{\infty}
- e^{\gamma v^{2}\omega+\gamma v\omega+2\gamma ib\sqrt{\frac{\omega}{\pi}}v+\frac{\gamma\omega}{4}
- -\gamma\delta\frac{i\pi}{4}+\gamma ib\sqrt{\frac{\omega}{\pi}}
- +\gamma i\pi\frac{\beta+1}{2}}\\
-=c\varphi(\alpha,2\gamma)\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\Theta\!\left(\frac{\omega_{1}}{\gamma}, ib\sqrt{\frac{\omega_{1}}{\pi}}+\frac{\pi}{2}\right)
-\end{multline*}
-\sourceanchor{PA16}
-\begin{multline*}
-2\gamma e^{\frac{\gamma\omega}{4}-\gamma\delta\frac{i\pi}{4}+\gamma ib\sqrt{\frac{\omega}{\pi}}+\gamma\frac{i\pi}{2}(\beta+1)}
-\Theta\!\left(\gamma\omega,\gamma b\sqrt{\frac{\omega}{\pi}}-i\gamma\frac{\omega}{2}\right)\\
-=c\varphi(\alpha,2\gamma)\sqrt{\frac{-\pi}{\omega}}\,e^{\frac{\gamma b^{2}}{\pi}}
-\Theta\!\left(\frac{\omega_{1}}{\gamma},ib\sqrt{\frac{\omega_{1}}{\pi}}+\frac{\pi}{2}\right).
-\end{multline*}
-We set here:
+Here too, therefore, much as we did in the previous case, it is permitted to put $v\gamma+\dfrac{\gamma}{2}$ for $u$, and we must then sum over all integral values of $v$ from $-\infty$ to $+\infty$. Then:
 \[
-\omega=-\frac{\pi}{\gamma};\qquad \omega_{1}=-\gamma\pi;
-\qquad b\sqrt{\frac{\omega}{\pi}}=\frac{i\rho}{2}=-\frac{i\pi}{2\gamma};
-\qquad b=\frac{\pm\pi}{2\sqrt{\gamma}},
+\begin{aligned}
+&2\gamma\,\GSum{-\infty}{\infty}{v}e^{\gamma\omega\left(v+\tfrac{1}{2}\right)^2-\gamma\delta i\pi\left(v+\tfrac{1}{2}\right)^2+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\left(v+\tfrac{1}{2}\right)+\gamma i\pi(\beta+1)\left(v+\tfrac{1}{2}\right)}\\
+&\quad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\varphi(\alpha,2\gamma)\,\GSum{-\infty}{\infty}{t}e^{\omega_1\tfrac{t^2}{\gamma}-2bt\sqrt{\tfrac{\omega_1}{\pi}}+i\pi t}\\
+&2\gamma\,\GSum{-\infty}{\infty}{v}e^{v^2\gamma\omega+v\gamma\omega+2\gamma ib\sqrt{\tfrac{\omega}{\pi}}\,v+\gamma\tfrac{\omega}{4}-\gamma\delta\tfrac{i\pi}{4}+\gamma ib\sqrt{\tfrac{\omega}{\pi}}+\gamma i\pi\left(\tfrac{\beta+1}{2}\right)}\\
+&\quad=c\,\varphi(\alpha,2\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}\right),
+\end{aligned}
 \]
+% ===== pdf idx 16, printed 16 =====
+% !PRINTED 16
+\weberpage{16}
 \[
-ib\sqrt{\frac{\omega_{1}}{\pi}}=\pm\frac{\pi}{2};
-\qquad \gamma\frac{b^{2}}{\pi}=\frac{\pi}{4},
+\begin{aligned}
+&2\gamma\,e^{\gamma\tfrac{\omega}{4}-\gamma\delta\tfrac{i\pi}{4}+\gamma ib\sqrt{\tfrac{\omega}{\pi}}+\gamma\tfrac{i\pi}{2}(\beta+1)}\,\Theta\left(\gamma\omega,\gamma b\,\sqrt{\frac{\omega}{\pi}}-i\gamma\,\frac{\omega}{2}\right)\\
+&\quad=c\,\varphi(\alpha,2\gamma)\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\pi}{2}\right).
+\end{aligned}
 \]
-then:
-\begin{multline*}
-2\gamma e^{-\frac{\pi}{4}-\gamma\delta\frac{i\pi}{4}+\frac{\pi}{2}+\gamma\frac{i\pi}{2}(\beta+1)}
-\Theta(-\pi,0)=c\varphi(\alpha,2\gamma)e^{\frac{\pi}{4}}\\
-2\sqrt{\gamma}\,e^{\gamma\frac{i\pi}{4}(2\beta+2-\delta)}=c\varphi(\alpha,2\gamma).
-\end{multline*}
-By substitution of this value into Equation 16, for the case in which \(\gamma\) is even we obtain the formula:
-\begin{equation*}
-19.\quad
-\Theta\!\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)
-=2\frac{\sqrt{\gamma}}{\varphi(\alpha,2\gamma)}
- e^{\gamma\frac{i\pi}{4}(2\beta+2-\delta)}
-\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}
-\Theta\!\left(i\pi\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},
-\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
-\end{equation*}
 
-\subsection*{\S. 19.}
-Since the Gaussian series for all values of \(\alpha\) and \(\gamma\) have been calculated both by Gauss himself in his memoir \textit{summatio quarumdam serierum singularium}, and also by Dirichlet in several papers published in the 17th and 18th volumes of Crelle's Journal, our purpose has in fact been reached, since we have established general formulas for the transformation of \(\Theta\)-functions.
+If here we put:
+\[
+\omega=\frac{-\pi}{\gamma};\quad\omega_1=-\gamma\pi;\quad b\,\sqrt{\frac{\omega}{\pi}}=\frac{i\omega}{2}=\frac{-i\pi}{2\gamma};\quad b=\frac{\pm\pi}{2\sqrt{\gamma}};\quad ib\,\sqrt{\frac{\omega_1}{\pi}}=\pm\frac{\pi}{2};\quad\gamma\,\frac{b^2}{\pi}=\frac{\pi}{4},
+\]
+then:\footnote{Translator's note: on the right of the first line the factors \ensuremath{\sqrt{\gamma}\,\Theta(-\pi,0)} are missing; in the second line the letter \ensuremath{e} is missing before the exponent.}
+\[
+\begin{gathered}
+2\gamma\,e^{-\tfrac{\pi}{4}-\gamma\delta\tfrac{i\pi}{4}+\tfrac{\pi}{2}+\gamma\tfrac{i\pi}{2}(\beta+1)}\,\Theta(-\pi,0)=c\,\varphi(\alpha,2\gamma)\,e^{\tfrac{\pi}{4}}\\
+2\sqrt{\gamma}\;{}^{\gamma\tfrac{i\pi}{4}(2\beta+2-\delta)}=c\,\varphi(\alpha,2\gamma).
+\end{gathered}
+\]
 
-Nevertheless, we believe that it will be of some interest if we evaluate the Gaussian series directly from our formulas.
+By substituting this value in equation 16 we obtain, for the case that $\gamma$ is even, the formula:\footnote{Translator's note: on the right the factor \ensuremath{e^{\frac{\gamma b^2}{\gamma a+\delta i\pi}}} of formula 16 is missing.}
+\GTag{\textbf{19.}}{\begin{aligned}
+&\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
+&\qquad=2\,\frac{\sqrt{\gamma}}{\varphi(\alpha,2\gamma)}\;e^{\gamma\tfrac{i\pi}{4}(2\beta+2-\delta)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right).
+\end{aligned}}
 
-In order, however, not to become too prolix, we shall here determine only the sum:
+\GSec{19}{}
+
+Since the \gesperrt{Gaussian} series have been calculated for all values of $\alpha$ and $\gamma$ both by \gesperrt{Gauss} himself in his treatise: \textit{summatio quarundam serierum singularium}, and by \gesperrt{Dirichlet} in several treatises published in the 17th and 18th volumes of Crelle's Journal, our purpose is really attained, since we have established general formulas for the transformation of the $\Theta$-functions.
+
+We believe, however, that it will be of some interest if we evaluate the \gesperrt{Gaussian} series directly from our formulas.
+
+But in order not to become too long-winded, we want here to determine only the sum:
 \[
 \varphi(1,\gamma)
 \]
-for the case in which \(\gamma\) is odd, since the other Gaussian series can easily be expressed from this one.
+for the case where $\gamma$ is odd, since the other \gesperrt{Gaussian} series can easily be calculated from this one.
 
-\subsection*{\S. 20.}
-In order to attain our purpose, we start from Formula 18 and set in it:
+\GSec{20}{}
+
+To attain our purpose, we start from formula 18 and put in it:
 \[
-\alpha=2,
-\qquad \beta=1,
-\qquad \delta=\frac{\gamma+1}{2},
-\qquad a=-\pi,
-\qquad b=0
+\alpha=2,\qquad\quad\beta=1,\qquad\quad\delta=\frac{\gamma+1}{2},\qquad\quad a=-\pi,\qquad\quad b=0;
 \]
-then:
-\begin{equation*}
-\Theta\!\left(-\pi,\frac{\delta\pi}{2}\right)
-=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}
-\sqrt{\frac{1}{\gamma-\delta i}}
-\Theta\!\left(i\pi\frac{2-i}{\gamma-\delta i},0\right)
-\tag{1}
-\end{equation*}
-In a way similar to that in which we proceeded in \S. 10, the following system of equations can now be derived:
-\sourceanchor{PA17}
-\begin{align*}
-\Theta\!\left(i\pi\frac{2-i}{\gamma-\delta i},0\right)
-&=\sqrt{i\frac{\gamma-\delta i}{2-i}}\,
-\Theta\!\left(-i\pi\frac{\gamma-\delta i}{2-i},0\right) &&\text{(see F. 7.)}\\
-\Theta\!\left(-i\pi\frac{\gamma-\delta i}{2-i},0\right)
-&=\Theta\!\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right) &&\text{(see F. 5.)}\\
-\Theta\!\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)
-&=\sqrt{i(2-i)}\,e^{\delta^{2}\frac{i\pi}{4}(i-2)}
-\Theta\!\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right) &&\text{(see F. 7.)}\\
-\Theta\!\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)
-&=\Theta\!\left(-\pi,\frac{i\pi\delta}{2}\right) &&\text{(see F. 1 and 4.)}\\
-\Theta\!\left(-\pi,\frac{i\pi\delta}{2}\right)
-&=e^{\delta^{2}\frac{\pi}{4}}\Theta\!\left(-\pi,\frac{\delta\pi}{2}\right) &&\text{(see F. 7.)}
-\end{align*}
-If all these formulas (including F. (1)) are multiplied together, then one obtains the equation:
+then:\footnote{Translator's note: in the last \ensuremath{\Theta} read \ensuremath{2-i} for \ensuremath{2-i\pi}.}
+\GRef{(1)}{\Theta\left(-\pi,\frac{\delta\pi}{2}\right)=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\Theta\left(i\pi\,\frac{2-i\pi}{\gamma-\delta i},0\right).}
+
+Now, in a way similar to that in \S\,10, the following system of equations can be derived:
+%CONT>>
+% ===== pdf idx 17, printed 17 =====
+% !PRINTED 17
+\weberpage{17}%
+%<<CONT
+\GRef{(see formula 7)}{\Theta\left(i\pi\,\frac{2-i}{\gamma-\delta i},0\right)=\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)}
+\GRef{(see formula 5)}{\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)=\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)}
+\GRef{(see formula 7)}{\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)=\sqrt{i(2-i)}\;e^{\delta^2\tfrac{i\pi}{4}(i-2)}\,\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)}
+\GRef{(see formulas 1 and 4)}{\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)=\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)}
+\GRef{(see formula 7)}{\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)=e^{\delta^2\tfrac{\pi}{4}}\,\Theta\left(-\pi,\frac{\delta\pi}{2}\right).}
+
+If all these formulas (including formula (1)) are multiplied together, then one obtains the equation:
 \[
-1=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}
-\sqrt{\frac{1}{\gamma-\delta i}}
-\sqrt{i\frac{\gamma-\delta i}{2-i}}
-\sqrt{i(2-i)}\,e^{-\delta^{2}\frac{i\pi}{2}}
+1=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}\;e^{-\delta^2\tfrac{i\pi}{2}},
 \]
-or, since:
+or since:\footnote{Translator's note: in the exponent of the second formula read \ensuremath{\frac{i\pi}{8}}, as in \S\,22.}
 \[
--\delta^{2}=-\frac{\gamma^{2}}{4}-\frac{\gamma}{2}-\frac{1}{4}
-=\frac{\gamma^{2}}{4}-\frac{\gamma}{2}-\frac{3}{4}\quad \bmod(4),
+-\delta^2=-\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{1}{4}=\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{3}{4}\qquad\qquad\operatorname{mod}\,(4),
 \]
-\begin{equation*}
-\varphi(1,\gamma)=e^{\frac{i\pi}{8}(\gamma^{2}-2\gamma-3)}
-\sqrt{\gamma}\sqrt{\frac{1}{\gamma-\delta i}}
-\sqrt{i\frac{\gamma-\delta i}{2-i}}
-\sqrt{i(2-i)}.
-\tag{20}
-\end{equation*}
+\GRef{20}{\varphi(1,\gamma)=e^{\tfrac{i\pi}{\gamma}(\gamma^2-2\gamma-3)}\,\sqrt{\gamma}\;\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}.}
 
-\subsection*{\S. 21.}
-The square roots which occur in this formula are all to be taken so that their real part is positive; the Gaussian series \(\varphi(1,\gamma)\) is therefore determined uniquely.
+\GSec{21}{}
 
-In order, however, to bring the expression on the right-hand side of Equation 20 into a simpler form, we consider the function \(f(x)\), which we define by the equation:
+The square roots that occur in this formula are all to be so taken that their real part is positive; the \gesperrt{Gaussian} series $\varphi(1,\gamma)$ is therefore uniquely determined.
+
+But in order to bring the expression on the right-hand side of equation 20 into a simpler form, we consider the functions $f(x)$, which we define by the equation:
 \[
-f(x)=\sqrt{\frac{1}{\gamma x-\delta i}}\sqrt{i\frac{\gamma x-\delta i}{2-i}}
+f(x)=\sqrt{\frac{1}{\gamma x-\delta i}}\;\sqrt{i\,\frac{\gamma x-\delta i}{2-i}}
 \]
-and by the condition that the real parts of the square roots are to be taken positive.
+and by the condition that the real parts of the square roots shall be taken positive.
 
-The function \(f(x)\) does not change its value when the variable \(x\) traverses any real values continuously; for \(x=1\) it therefore has the same value as for \(x=\frac{\delta}{\gamma}\).
+The function $f(x)$ does not change its value when one lets the variable $x$ run continuously through any real values, and so has for $x=1$ the same value as for $x=\dfrac{\delta}{\gamma}$.
 
-It follows from this that:
-\begin{multline*}
-\sqrt{\frac{1}{\gamma-\delta i}}\sqrt{i\frac{\gamma-\delta i}{2-i}}
-=\sqrt{\frac{1}{\delta-\delta i}}\sqrt{i\frac{\delta-\delta i}{2-i}}\\
-=\sqrt{\frac{1}{\delta-\delta i}}\sqrt{\frac{i\delta}{2-i}}
-=\sqrt{\frac{i}{2-i}}\sqrt{\frac{1}{1-i}}.
-\end{multline*}
-Similarly it can be shown that:
+From this it follows that:
 \[
-\sqrt{i\frac{1-i}{2-i}}\sqrt{i(2-i)}
-=\sqrt{i\frac{1-i}{1-i}}\sqrt{i(1-i)}
-=\sqrt{i}\sqrt{i(1-i)}.
+\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}=\sqrt{i\,\frac{\delta-\delta i}{2-i}}\;\sqrt{\frac{1}{\delta-\delta i}}=\sqrt{i\,\frac{1-i}{2-i}}\;\sqrt{\frac{1}{1-i}}.
 \]
 
-\sourceanchor{PA18}% alternate final-page witness
-\sourceanchor{PA19}% blank unit
-\sourceanchor{PA20}% controlling full final page
-\subsection*{\S. 22.}
-If these values for the roots are carried into Formula 20, then:
+It can likewise be shown that:
 \[
-\varphi(1,\gamma)=\sqrt{\gamma}\,e^{\frac{i\pi}{8}(\gamma^{2}-2\gamma-3)}
-\sqrt{\frac{1}{1-i}}\sqrt{i}\sqrt{i(1-i)}
+\sqrt{i\,\frac{1-i}{2-i}}\;\sqrt{i(2-i)}=\sqrt{i\,\frac{1-i}{1-i}}\;\sqrt{i(1-i)}=\sqrt{i}\;\sqrt{i(1-i)}.
 \]
+
+% ===== pdf idx 18, printed 18 =====
+% !PRINTED 18
+\weberpage{18}
+\GSec{22}{}
+
+If these values for the roots are entered in formula 20, then:
 \[
-\varphi(1,\gamma)=\sqrt{\gamma}\,e^{\frac{i\pi}{8}(\gamma^{2}-2\gamma-3)}
-\sqrt{\frac{1}{\sqrt{2}e^{-\frac{i\pi}{4}}}}
-\sqrt{e^{\frac{i\pi}{2}}}
-\sqrt{\sqrt{2}e^{\frac{i\pi}{4}}}
+\begin{aligned}
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{\frac{1}{1-i}}\;\sqrt{i}\;\sqrt{i(1-i)}\\
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{\sqrt{2}\;e^{\tfrac{i\pi}{4}}}\;\sqrt{e^{\tfrac{i\pi}{2}}}\;\sqrt{\frac{e^{\tfrac{i\pi}{4}}}{\sqrt{2}}}\\
+\varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{e^{\tfrac{i\pi}{4}}}\;\sqrt{e^{\tfrac{i\pi}{2}}}\;\sqrt{e^{\tfrac{i\pi}{4}}}.
+\end{aligned}
 \]
+
+But now those values of the roots for which the real part is positive are:
 \[
-\varphi(1,\gamma)=\sqrt{\gamma}\,e^{\frac{i\pi}{8}(\gamma^{2}-2\gamma-3)}
-\sqrt{e^{\frac{i\pi}{4}}}\sqrt{e^{\frac{i\pi}{2}}}\sqrt{e^{\frac{i\pi}{4}}}
-\]
-But the values of the roots for which the real part is positive are:
-\[
-e^{\frac{i\pi}{8}}
-\qquad e^{\frac{i\pi}{4}}
-\qquad e^{\frac{i\pi}{8}}
+e^{\tfrac{i\pi}{8}},\qquad\qquad e^{\tfrac{i\pi}{4}},\qquad\qquad e^{\tfrac{i\pi}{8}},
 \]
 hence:
 \[
-\varphi(1,\gamma)=\sqrt{\gamma}\,e^{\frac{i\pi}{8}(\gamma-1)^{2}}
+\varphi(1,\gamma)=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma-1)^2}.
 \]
+\GRule
+
+\clearpage
+% ===== pdf idx 19, printed 19 =====
+% !PRINTED 19
+\weberpage{19}
+\thispagestyle{empty}
 \begin{center}
-\includegraphics[width=0.23\linewidth]{assets/PA20_final_ornament_presentation_4x.png}
+\vspace*{3\baselineskip}
+{\Huge\gesperrt{THESES,}}\\[2.2em]
+{\small which,}\\[1.6em]
+{\Large\textbf{for obtaining the venia legendi}}\\[1.6em]
+{\small at the}\\[1.4em]
+{\large Ludwig University of Giessen,}\\[1.8em]
+{\large\textbf{on Wednesday, 29 July 1863,}}\\[0.4em]
+\gesperrt{at 10 o'clock in the morning,}\\[1.8em]
+\gesperrt{in the small hall of the University,}\\[1.4em]
+{\small will be publicly defended by}\\[1.4em]
+{\large Dr.\ phil.\ Paul Gordan.}
+\vfill
+\rule{0.4\linewidth}{0.4pt}\\[1em]
+\textbf{Giessen, 1863.}\\[0.3em]
+{\small Printed by \gesperrt{Wilhelm Keller}.}
 \end{center}
+% verso (page 20): no printed text
+\clearpage
+% ===== pdf idx 21, printed 21 =====
+% !PRINTED 21
+\weberpage{21}
+\GThese{I.}
+
+Those parts of mathematics whose application to other sciences is not apparent must be pursued with the same zeal as the others.
+
+\GThese{II.}
+
+The calculus of variations must be regarded as a special branch of the integral calculus.
+
+\GThese{III.}
+
+The molecular theory is not absolutely necessary in order to make the physical phenomena accessible to calculation.
+
+\GThese{IV.}
+
+Up to now one has no exact idea of the nature of the complete solution of a partial differential equation when it is of a higher order than the first.
+
+\GThese{V.}
+
+In the elements of the theory of numbers even what is self-evident must be proved.
+
+% ===== pdf idx 22, printed 22 =====
+% !PRINTED 22
+\weberpage{22}
+\GThese{VI.}
+
+The problems of the calculus of variations, of partial differential equations and of higher mechanics are essentially identical.
+
+\GThese{VII.}
+
+There exists in the mathematical sciences something that corresponds to justice.
+
+\GThese{VIII.}
+
+The problems that the Riemannian geometry of position sets itself are conceptually simpler than even those of the newer geometry.
+
+\GThese{IX.}
+
+It is to be regarded as an essential advance of analysis when it rises to designating certain frequently occurring combinations by names of their own.
+
+\GThese{X.}
+
+The concept of a function has not yet been completely grasped and exactly defined.
+
+\GThese{XI.}
+
+It is of great value to prove by new methods even what is known.
+
+\GThese{XII.}
+
+The integral calculus cannot in the proper sense be called a science.
+
+\GRule
 
 \end{document}

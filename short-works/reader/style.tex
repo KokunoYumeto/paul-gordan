@@ -1,0 +1,146 @@
+% Reader navigation and the marks of the text, common to the three works and their languages.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Paul Gordan, Three Short Works, 1862–1875: On the Geodetic Line, On the Transformation of the Theta Functions, On the System of Forms of Binary Forms. AI-transcribed originals and English AI translation},
+pdfsubject={De linea geodetica. Ueber die Transformation der Theta Funktionen. Ueber das Formensystem binaerer Formen. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Paul Gordan},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\newcommand{\BookName}{Gordan-Three-Short-Works-}
+\renewcommand*{\HyperDestNameFilter}[1]{\BookName#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\makeatother
+\interfootnotelinepenalty=1800
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\BookName#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\hyphenpenalty=10000\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newcommand{\THead}[1]{\noindent{\sffamily\footnotesize\bfseries\color{Ink}\makebox[.112\linewidth][l]{}\hfill\makebox[.098\linewidth][r]{#1}\makebox[.098\linewidth][r]{ENGLISH}}\par\vskip 6pt\Rule}
+\newcommand{\PagesOf}[1]{\makebox[.098\linewidth][r]{\sffamily\bfseries\Go{\Here-#1}{\PageFor{\Here-#1}}}\makebox[.098\linewidth][r]{\sffamily\bfseries\Go{\Other-#1}{\PageFor{\Other-#1}}}}
+\newcommand{\RowLabel}[2]{\vtop{\hsize=.112\linewidth\raggedright\leavevmode\sffamily\color{Ochre}\bfseries\strut #1\par\ifstrempty{#2}{}{\vskip 1pt{\normalfont\sffamily\footnotesize\leavevmode\color{Ink}\strut #2\par}}}}
+% a section with its title in both languages; a part of the text without a title in the print, with our description in brackets
+\newcommand{\TRow}[5]{\par\vfil\noindent\hbox to\linewidth{\RowLabel{#2}{#3}\parbox[t]{.69\linewidth}{\raggedright\Go{\Here-#1}{\strut\foreignlanguage{ngerman}{#4}}\par\vskip 1pt\Go{\Other-#1}{\itshape\strut#5}}\hfill\PagesOf{#1}}\par\vfil\Rule}
+\newcommand{\DRow}[4]{\par\vfil\noindent\hbox to\linewidth{\RowLabel{#2}{#3}\parbox[t]{.69\linewidth}{\raggedright\Go{\Other-#1}{\strut#4}}\hfill\PagesOf{#1}}\par\vfil\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill Contents\enspace\Go{list-1}{1862}\enspace\Go{list-2}{1863}\enspace\Go{list-3}{1875}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% ----- the languages; the Latin words are divided after the list in latin_words.tex, so that no patterns are needed
+\newlanguage\GorLatin
+\newcommand{\LatinWords}{\language\GorLatin\lefthyphenmin=2 \righthyphenmin=2 }
+\newcommand{\LA}[1]{{\LatinWords #1}}
+\newcommand{\GLQ}{“}\newcommand{\GRQ}{”}\newcommand{\gq}[1]{\GLQ#1\GRQ}
+\newcommand{\LowQuotes}{\renewcommand{\GLQ}{\quotedblbase}\renewcommand{\GRQ}{\textquotedblleft}}
+\newcommand{\Speakla}{\LatinWords\LowQuotes}\newcommand{\Speakde}{\selectlanguage{ngerman}\LowQuotes\renewcommand{\ThesesName}{Thesen}\renewcommand{\ApplName}{Anwendungen}}\newcommand{\Speaken}{\selectlanguage{english}}
+% ----- one text: \ReadText{work}{language}{other language}{name}{name of the other}{year}{bookmark}{file}
+\newcommand{\ReadText}[8]{\begingroup\renewcommand{\Work}{#1}\renewcommand{\Here}{#1-#2}\renewcommand{\Other}{#1-#3}\renewcommand{\HereName}{#4}\renewcommand{\OtherName}{#5}\renewcommand{\Year}{#6}%
+ \bookmark[dest=\BookName #1-#2-title,level=1]{#7}\setcounter{footnote}{0}\ifdefstring{\Work}{L}{\renewcommand{\SecLevel}{3}}{}\gdef\Chap{}\gdef\ChapPlace{}\csname Speak#2\endcsname\input{#8}\clearpage\endgroup}
+\newcommand{\Work}{L}\newcommand{\Year}{1862}\newcommand{\Chap}{}\newcommand{\SecLevel}{2}\newcommand{\ThesesName}{Theses}\newcommand{\ApplName}{Applications}
+\newcommand{\OtherName}{English}\newcommand{\HereName}{Latin}\newcommand{\Here}{L-la}\newcommand{\Other}{L-en}
+\newcommand{\ListKey}{\csname ListKey\Work\endcsname}\newcommand{\GlossKey}{\csname GlossKey\Work\endcsname}
+\newcommand{\ListKeyL}{list-1}\newcommand{\ListKeyT}{list-2}\newcommand{\ListKeyF}{list-3}
+\newcommand{\GlossKeyL}{glossary}\newcommand{\GlossKeyT}{glossary-german}\newcommand{\GlossKeyF}{glossary-german}
+% ----- running heads: the section and the printed page at the top of the page
+\newmarks\PlaceMarks
+\newmarks\FolioMarks
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \edef\TopFolio{\firstmarks\FolioMarks}\edef\ToList{\ListKey}\edef\ToGloss{\GlossKey}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Gordan, Three Short Works}\quad\Year, \HereName\enspace\textcolor{Hairline}{/}\enspace\firstmarks\PlaceMarks%
+ \hfil\Go{\ToList}{Contents}\quad\Go{\ToGloss}{Glossary}\quad\Go{symbols}{Notation}\quad
+ \Go{\Other-f-\TopFolio}{\OtherName\enspace\(\rightarrow\)}}\kern4pt\Rule}\endgroup}
+\makeatletter
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\footnotesize\Go{cover}{\bfseries Gordan, Three Short Works}\quad\textcolor{Ink}{Editorial appendix}\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% ----- printed page numbers in the margin, each linked to the same page in the other language
+\newcommand{\PlacePrint}[4]{\csgappto{GorSide@#3}{\put(192mm,\dimexpr#4sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2}{\FolioLabel{#1}{#2}}}}}}
+\AddToHook{shipout/foreground}{\csname GorSide@\number\c@page\endcsname}
+% pages without a printed number stand in brackets
+\newcommand{\FolioLabel}[2]{\ifcsname Bare@\@car#1\@nil-#2\endcsname[#2]\else#2\fi}
+\@for\X:=L-41,L-42,T-19,T-21,T-22\do{\expandafter\let\csname Bare@\X\endcsname\relax}
+\newcommand{\WriteFolio}[1]{\AtKey{\Here-f-#1}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\newcommand{\Folio}[1]{\leavevmode\marks\FolioMarks{#1}\WriteFolio{#1}\ignorespaces}
+\newcommand{\FolioM}[1]{\ifmeasuring@\else\marks\FolioMarks{#1}\hbox to 0pt{\WriteFolio{#1}\hss}\fi}
+\newcommand{\PendingFolio}{}
+\newcommand{\NextFolio}[1]{\gdef\PendingFolio{\Folio{#1}}}
+\newcommand{\TakeFolio}{\PendingFolio\gdef\PendingFolio{}}
+\makeatother
+\newcommand{\Example}[1]{\AtKey{\Here-example-#1}}
+\pdfstringdefDisableCommands{\def\Example#1{}\def\gesperrt#1{#1}}
+% ----- headings; the number or the title leads to the same place in the other language
+\newcommand{\SecMarkText}{}\newcommand{\SecMark}[1]{\gdef\SecMarkText{#1}}
+\newcommand{\ChapName}[1]{Chapter~\ifcase#1\or I\or II\or III\or IV\or V\or VI\or VII\or VIII\or IX\fi}
+\newcommand{\GCap}[2]{\par\addvspace{32pt plus 4pt}\Needspace{14\baselineskip}\gdef\Chap{#1.}\gdef\ChapPlace{\ChapName{#1}, }\marks\PlaceMarks{\ChapName{#1}}%
+ {\centering\TakeFolio\Drop{\Here-c-#1}{2}{#2}\Go{\Other-c-#1}{\large\gesperrt{#2}}\par}\nobreak\vskip 2pt\relax}
+\newcommand{\ChapPlace}{}
+\newcommand{\SecNeed}{7}
+\newcommand{\GSec}[3][]{\par\addvspace{20pt plus 4pt}\Needspace{\SecNeed\baselineskip}\gdef\SecNeed{7}\marks\PlaceMarks{\ChapPlace\S\,#2}%
+ {\centering\TakeFolio\edef\X{\noexpand\Drop{\Here-s-\Chap#2}{\SecLevel}}\X{\SecMarkText}\Go{\Other-s-\Chap#2}{\S\,#2.}\ifstrempty{#3}{}{\enspace\textbf{#3}}\par\ifstrempty{#1}{}{\nobreak\vskip 2pt #1\par}}\nobreak\vskip 9pt\relax}
+\newcommand{\GTeil}[1]{\par\addvspace{34pt plus 4pt}\Needspace{16\baselineskip}\marks\PlaceMarks{\ApplName}{\centering\TakeFolio\Drop{\Here-applications}{2}{\ApplName}\Go{\Other-applications}{\Large #1}\par}\nobreak\vskip 4pt\relax}
+\newcommand{\GUnter}[1]{\par\addvspace{12pt plus 3pt}\Needspace{5\baselineskip}{\centering\TakeFolio #1\par}\nobreak\vskip 5pt\relax}
+\newcommand{\GThese}[1]{\par\addvspace{14pt plus 2pt}\Needspace{4\baselineskip}{\centering\TakeFolio #1\par}\nobreak\vskip 4pt\relax}
+\newcommand{\GHead}[3]{\par\addvspace{36pt plus 4pt}\Needspace{10\baselineskip}\marks\PlaceMarks{#2}{\centering\TakeFolio\Drop{\Here-#1}{2}{#2}\Go{\Other-#1}{#3}\par}\nobreak\vskip 12pt\relax}
+% a section, a chapter or a printed page named in the text leads there in the same language
+\newcommand{\SR}[2]{\Go{\Here-s-#1}{\S\,#2}}
+\newcommand{\PR}[1]{\Go{\Here-f-#1}{#1}}
+% ----- title pages
+\newcommand{\TitlePage}[2]{\marks\PlaceMarks{Title page}\Folio{#1}\AtKey{\Here-title}\vspace*{2\baselineskip}\begin{center}#2\end{center}\clearpage}
+\newcommand{\Dedications}[2]{\marks\PlaceMarks{Dedication}\Folio{III}\vspace*{0.14\textheight}\begin{center}#1\end{center}\vspace{0.16\textheight}\Folio{V}\begin{center}#2\end{center}\clearpage}
+\newcommand{\ThesesTitle}[1]{\clearpage\marks\PlaceMarks{\ThesesName}\Folio{19}\Drop{\Here-theses}{2}{\ThesesName}\vspace*{2\baselineskip}\begin{center}#1\end{center}\clearpage}
+% ----- marks of the text
+% notes are marked 1), 2), ... so that the mark cannot be read as a power
+\renewcommand{\thefootnote}{\arabic{footnote})}
+\setlist[enumerate]{topsep=2pt,itemsep=0pt,parsep=0pt,partopsep=0pt}
+\setlength\extrarowheight{1.5pt}
+\newcommand{\gesperrt}[1]{\textls[130]{#1}}
+\newcommand{\weq}[2]{\begin{equation}\tag{#1}#2\end{equation}}
+\newcommand{\GTag}[2]{\begin{equation}\tag*{#1}#2\end{equation}}
+\newcommand{\GNote}[2][*)]{\begingroup\renewcommand{\thefootnote}{#1}\footnote{#2}\addtocounter{footnote}{-1}\endgroup}
+% a formula with a reference at the right; rows with a label, a formula and a reference
+\makeatletter\newcommand{\GRef}[2]{\begingroup\tagsleft@false\let\veqno\@@eqno\begin{equation}\tag*{#1}#2\end{equation}\endgroup\ignorespaces}\makeatother
+\newsavebox{\GCell}
+\newcommand{\GCellEnd}{\egroup\ht\GCell=\dimexpr\ht\GCell+4pt\relax\dp\GCell=\dimexpr\dp\GCell+4pt\relax\box\GCell}
+\newenvironment{GRows}{\begin{tabular*}{\linewidth}{@{}w{l}{7em}@{\extracolsep{\fill}}>{\setbox\GCell\hbox\bgroup$\displaystyle}c<{$\GCellEnd}@{\extracolsep{\fill}}w{r}{7em}@{}}}{\end{tabular*}}
+\newcommand{\GDitto}{\kern.4em\quotedblbase\kern2.2em\quotedblbase}
+\newcommand{\GRule}{\par\medskip{\centering\rule{7em}{0.4pt}\par}\medskip}
+% a sum or product with its limits and, at the lower right of the sign, the letter over which it runs
+\newcommand{\GOp}[4]{\sbox0{$\displaystyle#1_{#2}^{#3}$}\sbox2{$\displaystyle#1$}#1_{#2}^{#3}\kern-.5\dimexpr\wd0-\wd2\relax{\vphantom{#1}}_{#4}\,}
+\newcommand{\GSum}[3]{\GOp{\sum}{#1}{#2}{#3}}\newcommand{\GProd}[3]{\GOp{\prod}{#1}{#2}{#3}}
+\newcommand{\tg}{\operatorname{tg}}\newcommand{\arc}{\operatorname{arc}}
+% short items with a hanging indent
+\newenvironment{GListe}{\par\smallskip\begingroup\leftskip=5em\parindent=-1.8em\relax}{\par\endgroup\smallskip}
+\AtBeginDocument{\frenchspacing}
+% ----- letters of the print: slanted Greek capitals, open rho
+\let\Gamma\varGamma \let\Delta\varDelta \let\Theta\varTheta \let\Lambda\varLambda \let\Xi\varXi \let\Pi\varPi
+\let\Sigma\varSigma \let\Upsilon\varUpsilon \let\Phi\varPhi \let\Psi\varPsi \let\Omega\varOmega \let\rho\varrho
+\DeclareTextSymbol{\textlongs}{TS1}{115}\DeclareTextSymbolDefault{\textlongs}{TS1}
+\DeclareUnicodeCharacter{017F}{\textlongs}
+\setcounter{MaxMatrixCols}{30}
+% a little air between the bars of a determinant and its elements, as in the print
+\makeatletter\renewenvironment{vmatrix}{\left|\mkern4mu\env@matrix}{\endmatrix\mkern4mu\right|}\makeatother
+% a run of dots keeps the width of at least five dots, also where every row has dots in these columns
+\makeatletter\def\hdots@for#1#2{\multicolumn{#2}c{\m@th\dotsspace@1.5mu\mkern-#1\dotsspace@
+ \xleaders\hbox{$\m@th\mkern#1\dotsspace@.\mkern#1\dotsspace@$}\hskip 2.1em plus 1fill\mkern-#1\dotsspace@}}\makeatother
+\allowdisplaybreaks[1]
+% a formula in the line may break after a comma, as after a relation
+\AtBeginDocument{\mathchardef\GorMathComma=\mathcode`\,\relax\mathcode`\,="8000\relax}
+{\catcode`\,=\active\gdef,{\GorMathComma\penalty\relpenalty}}
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{5em}
+\setlength\lineskiplimit{1.5pt}\setlength\lineskip{3pt}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
