@@ -253,8 +253,8 @@ I should like to close these introductory remarks by expressing my warmest thank
 \Inh{115}{The Jacobian is an alternating function}{121}
 \Inh{116}{Representation of a minor of the Jacobian}{121}
 \Inh{117--118}{Product theorem for Jacobians}{122}
-\Inh{119}{The Jacobian as a product of partial differential quotients}{125}
-\Inh{120}{Differential quotients of minors of the Jacobian}{127}
+\Inh{119}{The Jacobian as a product of partial derivatives}{125}
+\Inh{120}{Derivatives of minors of the Jacobian}{127}
 \Inh{121--125}{Jacobian of a system of functions between which a relation exists}{128}
 \InhPar{10}{The greatest common factor.}
 \Inh{126--127}{Euclidean procedure for two integers $a$ and $b$}{131}
@@ -2419,7 +2419,7 @@ column 2 unchanged.}
 \times \begin{vmatrix}
 1 & 0 & 0 & 0 & 0\\
 \alpha_1 & 1 & 0 & 0 & 0\\
-\alpha_1^2, & \alpha_1+\alpha_2, & \alpha_3-\alpha_2, & \alpha_4-\alpha_2, & \alpha_5-\alpha_2\\
+\alpha_1^2, & \alpha_1+\alpha_2, & \alpha_3-\alpha_2, & \alpha_4-\alpha_2, & \alpha_5-\alpha_2\\[9pt]
 \alpha_1^3, & \dfrac{\alpha_2^2-\alpha_1^2}{\alpha_2-\alpha_1}, & (\alpha_3-\alpha_2)\displaystyle\sum_{1}^{3}\alpha_i, & \alpha_4^2-\alpha_2^2+\alpha_1(\alpha_4-\alpha_2), & \ldots\\[12pt]
 \alpha_1^4, & \dfrac{\alpha_2^4-\alpha_1^4}{\alpha_2-\alpha_1}, & \cdots, & \cdots, & \ldots
 \end{vmatrix}
@@ -2431,7 +2431,7 @@ column 2 unchanged.}
 \times \begin{vmatrix}
 1 & 0 & 0 & 0 & 0\\
 \alpha_1 & 1 & 0 & 0 & 0\\
-\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 1 & 1\\
+\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 1 & 1\\[9pt]
 \alpha_1^3, & \dfrac{\alpha_2^2-\alpha_1^2}{\alpha_2-\alpha_1}, & \displaystyle\sum_{1}^{3}\alpha_i, & \alpha_1+\alpha_2+\alpha_4, & \alpha_1+\alpha_2+\alpha_5\\[12pt]
 \alpha_1^4, & \dfrac{\alpha_2^3-\alpha_1^3}{\alpha_2-\alpha_1}, & \cdots, & \cdots, & \ldots
 \end{vmatrix}
@@ -2449,7 +2449,7 @@ column 2 unchanged.}
 \begin{array}{lllll}
 1 & 0 & 0 & 0 & 0 \\
 \alpha_1 & 1 & 0 & 0 & 0 \\
-\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\
+\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\[9pt]
 \alpha_1^3, & \dfrac{\alpha_2^2-\alpha_1^2}{\alpha_2-\alpha_1}, & \displaystyle\sum_1^3\alpha_i, & \alpha_4-\alpha_3, & \alpha_5-\alpha_3 \\[12pt]
 \alpha_1^4, & \dfrac{\alpha_2^4-\alpha_1^4}{\alpha_2-\alpha_1}, & \cdots, & (\alpha_4-\alpha_3)\displaystyle\sum_1^4\alpha_i, & (\alpha_5-\alpha_3)\left(\displaystyle\sum_1^5\alpha_i-\alpha_4\right)
 \end{array}
@@ -2462,7 +2462,7 @@ column 2 unchanged.}
 \begin{array}{lllll}
 1 & 0 & 0 & 0 & 0 \\
 \alpha_1 & 1 & 0 & 0 & 0 \\
-\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\
+\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\[9pt]
 \alpha_1^3, & \dfrac{\alpha_2^2-\alpha_1^2}{\alpha_2-\alpha_1}, & \displaystyle\sum_1^3\alpha_i, & 1, & 1 \\[12pt]
 \alpha_1^4, & \dfrac{\alpha_2^4-\alpha_1^4}{\alpha_2-\alpha_1}, & \cdots, & \displaystyle\sum_1^4\alpha_i, & \displaystyle\sum_1^5\alpha_i-\alpha_4
 \end{array}
@@ -2474,7 +2474,7 @@ column 2 unchanged.}
 \begin{array}{lllll}
 1 & 0 & 0 & 0 & 0 \\
 \alpha_1 & 1 & 0 & 0 & 0 \\
-\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\
+\alpha_1^2, & \alpha_1+\alpha_2, & 1 & 0 & 0 \\[9pt]
 \alpha_1^3, & \dfrac{\alpha_2^2-\alpha_1^2}{\alpha_2-\alpha_1}, & \displaystyle\sum_1^3\alpha_i, & 1, & 0 \\[12pt]
 \alpha_1^4, & \dfrac{\alpha_2^4-\alpha_1^4}{\alpha_2-\alpha_1}, & \cdots, & \displaystyle\sum_1^4\alpha_i, & 1
 \end{array}
@@ -6294,7 +6294,7 @@ y_1=f_1(x_1x_2\ldots x_n),\quad y_2=f_2(x_1x_2\ldots x_n),\quad\cdots,\quad y_n=
 \]
 The quantities $x_i$ are then called the independent variables, in contrast to the dependent quantities $y_i$.
 
-From all the $n^2$ first partial differential quotients of these functions $y_i$ with respect to the $n$ independent variables $x_i$ we can form a determinant
+From all the $n^2$ first partial derivatives of these functions $y_i$ with respect to the $n$ independent variables $x_i$ we can form a determinant
 %CONT>>
 % ===== pdf idx 135, printed 121.0 =====
 % !PRINTED 121
@@ -6303,8 +6303,8 @@ From all the $n^2$ first partial differential quotients of these functions $y_i$
 \[
 R=\begin{vmatrix}
 \dfrac{\partial y_1}{\partial x_1} & \dfrac{\partial y_1}{\partial x_2} & \dfrac{\partial y_1}{\partial x_3} & \cdots & \dfrac{\partial y_1}{\partial x_n}\\[2ex]
-\dfrac{\partial y_2}{\partial x_1} & \dfrac{\partial y_2}{\partial x_2} & \dfrac{\partial y_2}{\partial x_3} & \cdots & \dfrac{\partial y_2}{\partial x_n}\\[1.5ex]
-\hdotsfor{5}\\[1ex]
+\dfrac{\partial y_2}{\partial x_1} & \dfrac{\partial y_2}{\partial x_2} & \dfrac{\partial y_2}{\partial x_3} & \cdots & \dfrac{\partial y_2}{\partial x_n}\\[9pt]
+\hdotsfor{5}\\[9pt]
 \dfrac{\partial y_n}{\partial x_1} & \dfrac{\partial y_n}{\partial x_2} & \dfrac{\partial y_n}{\partial x_3} & \cdots & \dfrac{\partial y_n}{\partial x_n}
 \end{vmatrix}
 \]
@@ -6331,15 +6331,15 @@ Hence the minor of the element
 \]
 is here represented symbolically by
 \weq{1}{A_{ik}=(-1)^{i+k}\begin{pmatrix} y_1 & y_2 & \cdots & y_{i-1}, & y_{i+1} & \cdots & y_n\\ x_1 & x_2 & \cdots & x_{k-1}, & x_{k+1} & \cdots & x_n \end{pmatrix},}
-in which there are omitted, first, all the partial differential quotients with respect to $x_k$, and
+in which there are omitted, first, all the partial derivatives with respect to $x_k$, and
 %CONT>>
 % ===== pdf idx 136, printed 122.0 =====
 % !PRINTED 122
 \weberpage{122}%
 %<<CONT
-secondly, those of $y_i$ with respect to $x_1x_2\ldots x_n$. We can, however, also write this minor in the following form\footnote{Translator's note: The prefactor \ensuremath{(-1)^{i+k}} in (2) should be omitted. Expanding the Jacobian along the replaced row already gives the signed minor (1). In the matrix of partial differential quotients, the entry 1 is the \ensuremath{k}-th entry of row \ensuremath{i}, not of column \ensuremath{i}.}:
+secondly, those of $y_i$ with respect to $x_1x_2\ldots x_n$. We can, however, also write this minor in the following form\footnote{Translator's note: The prefactor \ensuremath{(-1)^{i+k}} in (2) should be omitted. Expanding the Jacobian along the replaced row already gives the signed minor (1). In the matrix of partial derivatives, the entry 1 is the \ensuremath{k}-th entry of row \ensuremath{i}, not of column \ensuremath{i}.}:
 \weq{2}{A_{ik}=(-1)^{i+k}\begin{pmatrix} y_1 & y_2 & \cdots & y_{i-1} & x_k & y_{i+1} & \cdots & y_n\\ x_1 & x_2 & \cdots & x_{k-1} & x_k & x_{k+1} & \cdots & x_n \end{pmatrix}.}
-For this Jacobian also contains the partial differential quotients of $x_k$ taken with respect to $x_1,x_2\ldots x_n$, all of which vanish except
+For this Jacobian also contains the partial derivatives of $x_k$ taken with respect to $x_1,x_2\ldots x_n$, all of which vanish except
 \[
 \frac{\partial x_k}{\partial x_k}=1
 \]
@@ -6370,8 +6370,8 @@ These $n$ functions $z_i$ have a Jacobian
 \[
 R'=\begin{vmatrix}
 \dfrac{\partial z_1}{\partial y_1} & \dfrac{\partial z_1}{\partial y_2} & \dfrac{\partial z_1}{\partial y_3} & \cdots & \dfrac{\partial z_1}{\partial y_n}\\[2ex]
-\dfrac{\partial z_2}{\partial y_1} & \dfrac{\partial z_2}{\partial y_2} & \dfrac{\partial z_2}{\partial y_3} & \cdots & \dfrac{\partial z_2}{\partial y_n}\\[1.5ex]
-\hdotsfor{5}\\[1ex]
+\dfrac{\partial z_2}{\partial y_1} & \dfrac{\partial z_2}{\partial y_2} & \dfrac{\partial z_2}{\partial y_3} & \cdots & \dfrac{\partial z_2}{\partial y_n}\\[9pt]
+\hdotsfor{5}\\[9pt]
 \dfrac{\partial z_n}{\partial y_1} & \dfrac{\partial z_n}{\partial y_2} & \dfrac{\partial z_n}{\partial y_3} & \cdots & \dfrac{\partial z_n}{\partial y_n}
 \end{vmatrix}
 =\begin{pmatrix} z_1 & z_2 & z_3 & \cdots & z_n\\ y_1 & y_2 & y_3 & \cdots & y_n \end{pmatrix}.
@@ -6387,8 +6387,8 @@ of $y_k = f_k(x)$, we can also form a second Jacobian of the functions $z_i$
 \[
 R'' = \begin{vmatrix}
 \dfrac{\partial z_1}{\partial x_1} & \dfrac{\partial z_1}{\partial x_2} & \dfrac{\partial z_1}{\partial x_3} & \cdots & \dfrac{\partial z_1}{\partial x_n} \\[2ex]
-\dfrac{\partial z_2}{\partial x_1} & \dfrac{\partial z_2}{\partial x_2} & \hdotsfor{2} & \dfrac{\partial z_2}{\partial x_n} \\[1.5ex]
-\hdotsfor{5} \\[1ex]
+\dfrac{\partial z_2}{\partial x_1} & \dfrac{\partial z_2}{\partial x_2} & \hdotsfor{2} & \dfrac{\partial z_2}{\partial x_n} \\[9pt]
+\hdotsfor{5} \\[9pt]
 \dfrac{\partial z_n}{\partial x_1} & \dfrac{\partial z_n}{\partial x_2} & \hdotsfor{2} & \dfrac{\partial z_n}{\partial x_n}
 \end{vmatrix}
 =
@@ -6416,15 +6416,15 @@ and $R'$, one obtains (after first transposing the determinant $R$)\footnote{Tra
 \[
 \begin{vmatrix}
 \dfrac{\partial z_1}{\partial y_1} & \dfrac{\partial z_1}{\partial y_2} & \cdots & \dfrac{\partial z_1}{\partial y_n} \\[2ex]
-\dfrac{\partial z_2}{\partial y_1} & \dfrac{\partial z_2}{\partial y_2} & \cdots & \dfrac{\partial z_2}{\partial y_n} \\[1.5ex]
-\hdotsfor{4} \\[1ex]
+\dfrac{\partial z_2}{\partial y_1} & \dfrac{\partial z_2}{\partial y_2} & \cdots & \dfrac{\partial z_2}{\partial y_n} \\[9pt]
+\hdotsfor{4} \\[9pt]
 \dfrac{\partial z_n}{\partial y_1} & \hdotsfor{2} & \dfrac{\partial z_n}{\partial y_n}
 \end{vmatrix}
 \cdot
 \begin{vmatrix}
 \dfrac{\partial y_1}{\partial x_1} & \dfrac{\partial y_2}{\partial x_1} & \dfrac{\partial y_3}{\partial x_1} & \cdots & \dfrac{\partial y_n}{\partial x_1} \\[2ex]
-\dfrac{\partial y_1}{\partial x_2} & \dfrac{\partial y_2}{\partial x_2} & \hdotsfor{2} & \dfrac{\partial y_n}{\partial x_2} \\[1.5ex]
-\hdotsfor{5} \\[1ex]
+\dfrac{\partial y_1}{\partial x_2} & \dfrac{\partial y_2}{\partial x_2} & \hdotsfor{2} & \dfrac{\partial y_n}{\partial x_2} \\[9pt]
+\hdotsfor{5} \\[9pt]
 \dfrac{\partial y_1}{\partial x_n} & \dfrac{\partial y_2}{\partial x_n} & \hdotsfor{2} & \dfrac{\partial y_n}{\partial x_n}
 \end{vmatrix}
 \]
@@ -6434,13 +6434,13 @@ and $R'$, one obtains (after first transposing the determinant $R$)\footnote{Tra
 \begin{array}{lll}
 \dfrac{\partial z_1}{\partial y_1}\dfrac{\partial y_1}{\partial x_1}+\dfrac{\partial z_1}{\partial y_2}\dfrac{\partial y_2}{\partial x_1}+\dfrac{\partial z_1}{\partial y_3}\dfrac{\partial y_3}{\partial x_1}+\cdots\dfrac{\partial z_1}{\partial y_n}\dfrac{\partial y_n}{\partial x_1}, & \cdots, & \dfrac{\partial z_1}{\partial y_1}\dfrac{\partial y_1}{\partial x_n}+\dfrac{\partial z_1}{\partial y_2}\dfrac{\partial y_2}{\partial x_n}+\cdots\dfrac{\partial z_1}{\partial y_n}\dfrac{\partial y_n}{\partial x_n} \\[2ex]
 \dfrac{\partial z_2}{\partial y_1}\dfrac{\partial y_1}{\partial x_1}+\dfrac{\partial z_2}{\partial y_2}\dfrac{\partial y_2}{\partial x_1}+\cdots+\dfrac{\partial z_2}{\partial y^n}\dfrac{\partial y_n}{\partial x_1}, & \cdots, & \dfrac{\partial z_2}{\partial y_1}\dfrac{\partial y_1}{\partial x_n}+\cdots\cdots\dfrac{\partial z_2}{\partial y_n}\dfrac{\partial y_n}{\partial x_n} \\[2ex]
-\hdotsfor{3} \\[1ex]
+\hdotsfor{3} \\[9pt]
 \dfrac{\partial z_n}{\partial y_1}\dfrac{\partial y_1}{\partial x_1}+\dfrac{\partial z_n}{\partial y_2}\dfrac{\partial y_n}{\partial x_1}+\cdots+\dfrac{\partial z_n}{\partial y_n}\dfrac{\partial y_n}{\partial x_1}, & \cdots, & \dfrac{\partial z_n}{\partial y_1}\dfrac{\partial y_1}{\partial x_1}+\dfrac{\partial z_n}{\partial y_2}\dfrac{\partial y_2}{\partial x_n}+\cdots\dfrac{\partial z_n}{\partial y_n}\dfrac{\partial y_n}{\partial x_n}
 \end{array}
 \right|.
 \]
 But the elements of the determinant on the right are nothing other than
-the partial differential quotients of the function $z_i$, when one supposes
+the partial derivatives of the function $z_i$, when one supposes
 %CONT>>
 % ===== pdf idx 138, printed 124.0 =====
 % !PRINTED 124
@@ -6471,8 +6471,8 @@ The relation (1) in no.~117 then becomes
 = 1.
 \]
 
-119. \textit{Calculation of the differential quotients $\dfrac{\partial x_i}{\partial y_k}$.} The second
-factor of the last equation contains the differential quotients $\dfrac{\partial x_i}{\partial y_k}$,
+119. \textit{Calculation of the derivatives $\dfrac{\partial x_i}{\partial y_k}$.} The second
+factor of the last equation contains the derivatives $\dfrac{\partial x_i}{\partial y_k}$,
 whose values we can obtain in two different ways. One way is to replace,
 in the inverse function $x_i = \varphi_i(y)$, the variables $y$ by the functions
 of the $x_k$, and to differentiate this inverse function with respect to $x_k$.
@@ -6509,7 +6509,7 @@ then by our theorem on the product of two Jacobians, no.~117 (1), we obtain
 
 But the determinant on the right is nothing other than the minor of the
 element $\dfrac{\partial y_k}{\partial x_i}$ in the determinant $R$ [cf.\ no.~116 (2)]. Thus for the
-partial differential quotient we have\footnote{Translator's note: The final member of (3) should be \ensuremath{A_{ki}}, not \ensuremath{A_{ik}}. The differentiated entry of \ensuremath{R} lies in row \ensuremath{k}, column \ensuremath{i}; the quotient immediately below has the indices in the correct order.}
+partial derivative we have\footnote{Translator's note: The final member of (3) should be \ensuremath{A_{ki}}, not \ensuremath{A_{ik}}. The differentiated entry of \ensuremath{R} lies in row \ensuremath{k}, column \ensuremath{i}; the quotient immediately below has the indices in the correct order.}
 \weq{3}{
 R \cdot \dfrac{\partial x_i}{\partial y_k} = \dfrac{\partial R}{\partial\!\left(\dfrac{\partial y_k}{\partial x_i}\right)} = A_{ik},
 }
@@ -6518,7 +6518,7 @@ or
 \dfrac{\partial x_i}{\partial y_k} = \dfrac{A_{ki}}{R}.
 \]
 
-119. \textit{The Jacobian as a product of partial differential quotients.}\footnote{Translator's note: The number 119 stands twice in the print, here and on p.~124, in the text as in the table of contents.}
+119. \textit{The Jacobian as a product of partial derivatives.}\footnote{Translator's note: The number 119 stands twice in the print, here and on p.~124, in the text as in the table of contents.}
 If $n$ variables $y$ are given, each depending on $n$ variables $x$,
 we are free to regard any $n$ of these $2n$ quantities as functions of the
 others. For simplicity, let us first take three functions $y_i$ depending
@@ -6538,7 +6538,7 @@ If we now form the Jacobian of the given system (1), it is
 R = \begin{pmatrix} y_1 & y_2 & y_3 \\ x_1 & x_2 & x_3 \end{pmatrix}.
 \]
 
-If, on the other hand, we form the partial differential quotients of $y_1$
+If, on the other hand, we form the partial derivatives of $y_1$
 with respect to $x_1$, of $y_2$ with respect to $x_2$, and of $y_3$ with respect
 to $x_3$, taking as our basis the dependence expressed by the system (2),
 we can represent them, according to our convention for the abbreviated
@@ -6575,7 +6575,7 @@ Substituting the value of $D$ in the relation ($b$), we thus obtain
 }
 or
 \weq{II}{R = \dfrac{\partial y_1}{\partial x_1} \cdot \dfrac{\partial y_2}{\partial x_2} \cdot \dfrac{\partial y_3}{\partial x_3},}
-where each of the three differential quotients on the right is to be taken
+where each of the three derivatives on the right is to be taken
 in a different sense, namely that determined by regarding the functions
 as follows:
 \[
@@ -6616,15 +6616,15 @@ R = \begin{pmatrix} y_1 & y_2 & y_3 & \cdots & y_n \\ x_1 & x_2 & x_3 & \cdots &
 \begin{pmatrix} y_1 & x_2 & x_3 & \cdots & x_{n-1} & x_n \\ x_1 & x_2 & x_3 & \hdotsfor{2} & x_n \end{pmatrix}.
 \end{gather*}
 
-120. \textit{Differential quotients of minors of the Jacobian.} If we denote the first-order minors of $R$ by $A_{11} A_{12} \ldots A_{nn}$, then the minors of the elements in the $k^{\mathrm{th}}$ row are represented by\footnote{Translator's note: The alternating sign marks before the differential quotients should be omitted. In the signed convention of no.~116 (1), each \ensuremath{A_{ki}} is the differential quotient of \ensuremath{R} with respect to the entry in row \ensuremath{k}, column \ensuremath{i}. The cancellation in the theorem below uses these signed minors.}
+120. \textit{Derivatives of minors of the Jacobian.} If we denote the first-order minors of $R$ by $A_{11} A_{12} \ldots A_{nn}$, then the minors of the elements in the $k^{\mathrm{th}}$ row are represented by\footnote{Translator's note: The alternating sign marks before the derivatives should be omitted. In the signed convention of no.~116 (1), each \ensuremath{A_{ki}} is the derivative of \ensuremath{R} with respect to the entry in row \ensuremath{k}, column \ensuremath{i}. The cancellation in the theorem below uses these signed minors.}
 \[
 A_{k1} = \pm \dfrac{\partial R}{\partial\,\dfrac{\partial y_k}{\partial x_1}}, \quad
 A_{k2} = \mp \dfrac{\partial R}{\partial\,\dfrac{\partial y_k}{\partial x_2}}, \quad \ldots, \quad
 A_{kn} = \pm \dfrac{\partial R}{\partial\,\dfrac{\partial y_k}{\partial x_n}}.
 \]
-If one now forms for each such minor $A_{ki}$ the differential quotient with respect to $x_i$ corresponding to the index $i$: $\dfrac{\partial A_{ki}}{\partial x_i}$, the following theorem holds:
+If one now forms for each such minor $A_{ki}$ the derivative with respect to $x_i$ corresponding to the index $i$: $\dfrac{\partial A_{ki}}{\partial x_i}$, the following theorem holds:
 
-``The sum of the partial differential quotients
+``The sum of the partial derivatives
 \[
 \frac{\partial A_{ki}}{\partial x_i}, \quad i = 1, 2 \ldots n,
 \]
@@ -6632,11 +6632,11 @@ is identically zero.'' The proof can be given by direct calculation\GNote{In inv
 \[
 R = (abc \ldots q)\, a_x^{n-1} b_x^{m-1} \cdots q_x^{s-1},
 \]
-and thus the sum of the corresponding differential quotients of all the minors of one row would yield only the expression
+and thus the sum of the corresponding derivatives of all the minors of one row would yield only the expression
 \[
 \sum \left[ (abc \ldots a)\, a_x^{n-2} b_x^{n-1} \cdots \right],
 \]
-which is seen at once from the bracket factors to vanish. If, for example, $R = (abc)\, a_x^6 b_x^6 c_x^6$, then the sum of the differential quotients of all the minors of the elements in the second row (numerical factors being disregarded throughout) is
+which is seen at once from the bracket factors to vanish. If, for example, $R = (abc)\, a_x^6 b_x^6 c_x^6$, then the sum of the derivatives of all the minors of the elements in the second row (numerical factors being disregarded throughout) is
 \[
 \begin{aligned}
 &- \frac{\partial(a_2 c_3)\, a_x^6 c_x^6}{\partial x_1} + \frac{\partial(a_1 c_3)\, a_x^6 c_x^6}{\partial x_2} - \frac{\partial(a_1 c_2)\, a_x^6 c_x^6}{\partial x_3}\\
@@ -6649,7 +6649,7 @@ In the expression on the right, however, every term is zero, since the determina
 % !PRINTED 128
 \weberpage{128}%
 %<<CONT
-general, $x_i$.\footnote{Translator's note: The minor just named should be \ensuremath{A_{ki}} rather than \ensuremath{A_{ik}}. The proof concerns the minors from the fixed row \ensuremath{k}, as the next differential quotient shows.} We therefore differentiate the determinant $A_{ki}$ with respect to each of its elements and multiply in each case by the differential quotient of that element with respect to $x_i$. The result is represented by
+general, $x_i$.\footnote{Translator's note: The minor just named should be \ensuremath{A_{ki}} rather than \ensuremath{A_{ik}}. The proof concerns the minors from the fixed row \ensuremath{k}, as the next derivative shows.} We therefore differentiate the determinant $A_{ki}$ with respect to each of its elements and multiply in each case by the derivative of that element with respect to $x_i$. The result is represented by
 \[
 \frac{\partial A_{ki}}{\partial x_i} = \sum_{l,m} \frac{\partial A_{ki}}{\partial\left(\dfrac{\partial y_l}{\partial x_m}\right)} \cdot \frac{\partial^2 y_l}{\partial x_i \partial x_m} = \sum_{l,m} A_{\substack{k\,l\\ i\,m}} \cdot \frac{\partial^2 y_l}{\partial x_i \partial x_m}.
 \]
@@ -6671,7 +6671,7 @@ We can then prove the theorem: ``If there is a relation $\Theta(y) = 0$ between 
 % !PRINTED 129
 \weberpage{129}%
 %<<CONT
-the resulting relation in $x_i$ is then identically zero, and hence all its partial differential quotients vanish:
+the resulting relation in $x_i$ is then identically zero, and hence all its partial derivatives vanish:
 \[
 \frac{\partial \Theta}{\partial x_1} = 0, \quad \frac{\partial \Theta}{\partial x_2} = 0, \quad \cdots \frac{\partial \Theta}{\partial x_n} = 0.
 \]
@@ -6679,8 +6679,8 @@ Since the quantities $x_i$ occur only in the functions $y_i$, these give rise to
 \[
 \begin{array}{@{}l@{}}
 \dfrac{\partial \Theta}{\partial y_1} \cdot \dfrac{\partial y_1}{\partial x_1} + \dfrac{\partial \Theta}{\partial y_2} \cdot \dfrac{\partial y_2}{\partial x_1} + \cdots \dfrac{\partial \Theta}{\partial y_n} \cdot \dfrac{\partial y_n}{\partial x_1} = 0 \\[2ex]
-\dfrac{\partial \Theta}{\partial y_1} \cdot \dfrac{\partial y_1}{\partial x_2} + \dfrac{\partial \Theta}{\partial y_2} \cdot \dfrac{\partial y_2}{\partial x_2} + \cdots \dfrac{\partial \Theta}{\partial y_n} \cdot \dfrac{\partial y_n}{\partial x_2} = 0 \\[1ex]
-\hdotsfor{1} \\[1ex]
+\dfrac{\partial \Theta}{\partial y_1} \cdot \dfrac{\partial y_1}{\partial x_2} + \dfrac{\partial \Theta}{\partial y_2} \cdot \dfrac{\partial y_2}{\partial x_2} + \cdots \dfrac{\partial \Theta}{\partial y_n} \cdot \dfrac{\partial y_n}{\partial x_2} = 0 \\[9pt]
+\hdotsfor{1} \\[9pt]
 \dfrac{\partial \Theta}{\partial y_1} \cdot \dfrac{\partial y_1}{\partial x_n} + \dfrac{\partial \Theta}{\partial y_2} \cdot \dfrac{\partial y_2}{\partial x_n} + \cdots \dfrac{\partial \Theta}{\partial y_n} \cdot \dfrac{\partial y_n}{\partial x_n} = 0.
 \end{array}
 \]
@@ -6714,11 +6714,11 @@ the Jacobian $R$ is given by
 = \begin{pmatrix} y_1 & y_2 & \cdots & y_{n-1} & x_n \\ x_1 & x_2 & \cdots & x_{n-1} & x_n \end{pmatrix}
 \begin{pmatrix} y_1 & y_2 & y_3 & \cdots & y_{n-1} & y_n \\ y_1 & y_2 & \hdotsfor{2} & y_{n-1} & x_n \end{pmatrix}.
 \]
-Now the left-hand side is zero by hypothesis, whereas the first factor on the right is different from zero by hypothesis. The second factor must therefore vanish. It is, however, nothing other than the differential quotient of $y_n$ with respect to $x_n$, where, in accordance with the meaning of our notation, $y_n$ is to be regarded as a function of
+Now the left-hand side is zero by hypothesis, whereas the first factor on the right is different from zero by hypothesis. The second factor must therefore vanish. It is, however, nothing other than the derivative of $y_n$ with respect to $x_n$, where, in accordance with the meaning of our notation, $y_n$ is to be regarded as a function of
 \[
 y_1 y_2 \ldots y_{n-1} x_n
 \]
-If, however, this differential quotient satisfies
+If, however, this derivative satisfies
 \[
 \frac{\partial y_n}{\partial x_n} = 0
 \]
@@ -7541,17 +7541,17 @@ x^0\cdot \varphi,\quad x^1\cdot \varphi,\quad x^2\cdot \varphi,\quad x^3\cdot \v
 we may think of the powers $x^k$ in them as replaced by $\xi_k$, thereby obtaining $m+n$
 linear functions of the $m+n$ quantities
 \[ \xi_0,\ \xi_1,\ \xi_2 \ldots \xi_k \ldots \xi_{n+m-1} \]
-The partial differential quotients with respect to these $m+n$ quantities are precisely the
+The partial derivatives with respect to these $m+n$ quantities are precisely the
 coefficients of the functions $f$ and $\varphi$, and hence we have
 \[
 R_{f,\varphi} =
 \begin{vmatrix}
 \dfrac{\partial(x^{n-1}f)}{\partial\xi_{n+m-1}}, & \dfrac{\partial(x^{n-1}f)}{\partial\xi_{n+m-2}}, & \dfrac{\partial(x^{n-1}f)}{\partial\xi_{n+m-3}} & \ldots & \dfrac{\partial(x^{n-1}f)}{\partial\xi_0} \\[2.5ex]
 \dfrac{\partial(x^{n-2}f)}{\partial\xi_{n+m-1}}, & \dfrac{\partial(x^{n-2}f)}{\partial\xi_{n+m-2}} & \hdotsfor{2} & \dfrac{\partial(x^{n-2}f)}{\partial\xi_0} \\[2ex]
-\hdotsfor{5} \\[1ex]
+\hdotsfor{5} \\[9pt]
 \dfrac{\partial(x^{m-1}\varphi)}{\partial\xi_{n+m-1}}, & \dfrac{\partial(x^{m-1}\varphi)}{\partial\xi_{n+m-2}}, & \dfrac{\partial(x^{m-1}\varphi)}{\partial\xi_{n+m-3}} & \ldots & \dfrac{\partial(x^{m-1}\varphi)}{\partial\xi_0} \\[2.5ex]
 \dfrac{\partial(x^{m-2}\varphi)}{\partial\xi_{n+m-1}} & \hdotsfor{4} \\[2ex]
-\hdotsfor{5} \\[1ex]
+\hdotsfor{5} \\[9pt]
 \dfrac{\partial(x^0\varphi)}{\partial\xi_{n+m-1}}, & \dfrac{\partial(x^0\varphi)}{\partial\xi_{n+m-2}}, & \dfrac{\partial(x^0\varphi)}{\partial\xi_{n+m-3}} & \ldots & \dfrac{\partial(x^0\varphi)}{\partial\xi_0}
 \end{vmatrix}.
 \]
@@ -7591,7 +7591,7 @@ no.~117, where it was expressed by
 
 We shall always choose the determinants by which we multiply in such a way that they have
 the value 1. This is achieved by choosing the functions and their independent variables
-in such a way that the partial differential quotients which come to stand on the diagonal
+in such a way that the partial derivatives which come to stand on the diagonal
 have the value 1, while either all those to its right or all those to its left in the
 matrix vanish. Division sometimes takes the place of multiplication, i.e., instead of
 multiplying by the Jacobian
@@ -7622,7 +7622,7 @@ x^{n-1}f, & x^{n-2}f, & \ldots & x^0f, & x^{m-1}\varphi, & x^{m-2}\varphi & \ldo
 \]
 represents a determinant of value 1. For each quantity in the numerator is a linear
 function of all the quantities in the denominator, and is such that the partial
-differential quotients with respect to them give the value 1 for the diagonal elements
+derivatives with respect to them give the value 1 for the diagonal elements
 and zero for those to the left, as a simple example may make clear.
 I assume $m=3$, $q=1$, $n=2$; then the first function in the
 %CONT>>
@@ -8208,7 +8208,7 @@ the first row of the second display, \ensuremath{x_{n-1}} should be
 \begin{aligned}
 \frac{1}{y-x}
 \begin{vmatrix} f(x), & \varphi(x) \\ f(y), & \varphi(y) \end{vmatrix}
-&= \begin{vmatrix} f(x), & \varphi(x) \\[4pt]
+&= \begin{vmatrix} f(x), & \varphi(x) \\[9pt]
 \dfrac{f(y)-f(x)}{y-x}, & \dfrac{\varphi(y)-\varphi(x)}{y-x} \end{vmatrix}\\
 &= \begin{vmatrix}
 f(x), & a_0 y^{n-1} + (a_0 x + a_1) y^{n-2} \cdots + (a_0 x_{n-1} + \cdots a_{n-1}) y^0 \\
@@ -8527,7 +8527,7 @@ b_0 & b_1 & b_2.. & b_p & 0 & 0 & 0 & 0 & \hdotsfor{2} & 0 & 0 & 0...\\
 \end{vmatrix}.
 \end{gathered}}
 The elements $e_{ik}$ of the last $q$ rows of this determinant are
-the differential quotients of the quantities
+the derivatives of the quantities
 $x^{q-1}\cdot f,\ x^{q-2}\cdot f\ldots x^0\cdot f$ with respect to
 $x^{m-1}\cdot\psi,\ x^{m-2}\cdot\psi\ldots x^0\cdot\psi,\ x^{q-1},\ x^{q-2}\ldots x^0$,
 and one obtains them by regarding the functions $x^\nu\cdot f$ as
@@ -8537,7 +8537,7 @@ x^\nu\cdot f = \psi\cdot g_\nu(x) + h_\nu(x),
 \]
 where $g_\nu(x)$ is of degree $m+\nu-q$ and $h_\nu(x)$ of degree $q-1$.
 In particular, the $q^2$ elements cut out by the last $q$ columns
-are the differential quotients of the $q$ remainders $h_\nu(x)$ with
+are the derivatives of the $q$ remainders $h_\nu(x)$ with
 respect to $x^{q-1},\ x^{q-2}\ldots x^0$.
 
 If, therefore, one resolves the determinant obtained into its two
@@ -8633,7 +8633,7 @@ y_6 &= \psi\left(x^2\frac{a_0}{c_0}+x\frac{(a_1c_0)}{c_0{}^2}+\frac{c_0{}^2a_2-(
 &= \psi\,(x^2e_{11}+xe_{12}+e_{13})+e_{14}.
 \end{aligned}
 \]
-The partial differential quotients of these six
+The partial derivatives of these six
 quantities\footnote{Translator's note: In \ensuremath{y_6} read \ensuremath{a_3} for \ensuremath{a^3}. The symbols in parentheses are those of no.~149: \ensuremath{(a_1c_0)=a_1c_0-a_0c_1} and \ensuremath{(c_0a_1)=c_0a_1-c_1a_0}.} with respect to
 $x^4\psi,\ x^3\psi,\ x^2\varphi,\ x^1\psi,\ x^0\psi,\ x^0$ therefore yield the determinant:\footnote{Translator's
 note: The third quantity should be \ensuremath{x^2\psi}, not
@@ -9161,7 +9161,7 @@ method, as is already clear from the fact that both (I) and (II) are
 systems of homogeneous linear equations which as such admit only one
 solution.
 
-164. \textit{The differential quotients of the resultant.} In no.~131
+164. \textit{The derivatives of the resultant.} In no.~131
 we had obtained the following expression for the resultant $R_{f,\varphi}$:
 \[
 R_{f,\varphi} = \overline{A}\GDeg{n-1}{x}\,f\GDeg{m}{x} + \overline{B}\GDeg{m-1}{x}\,\varphi\GDeg{n}{x}.
@@ -9195,7 +9195,7 @@ these two relations give the proportion
 \[
 \frac{\partial R_{f,\varphi}}{\partial a_\nu} : \frac{\partial R_{f,\varphi}}{\partial a_\mu} = \alpha^{n-\nu} : \alpha^{n-\mu}.
 \]
-One thus sees that the partial differential quotients of the resultant
+One thus sees that the partial derivatives of the resultant
 with respect to the coefficients of $f$ or $\varphi$ are proportional
 in succession to the various powers of the common root $\alpha$. From
 this property one can derive, among other things, a series of partial
@@ -9768,13 +9768,13 @@ By two properties of the resultant (see no.~146) we have
 \[
 R_{f_1,f} = R_{f_1,\,x_1f_1+x_2f_2} = \varrho\cdot R_{f_1,f_2} = \Delta_f,
 \]
-i.e. the discriminant is also the resultant of the two first differential quotients with respect to $x_1$ and $x_2$, up to a constant $\varrho$, here
+i.e. the discriminant is also the resultant of the two first derivatives with respect to $x_1$ and $x_2$, up to a constant $\varrho$, here
 $= 1$.
 
 From the definition of the discriminant as a resultant it follows, on the one hand,
 that it is a homogeneous integral function of the coefficients $a_0\,a_1\ldots a_m$,
 of degree $2(m-1)$; for $\Delta_f = R_{f_1,f_2}$, and $f_1$ and $f_2$ are both
-of degree $(m-1)$ in $x$ (see no.~131).\footnote{Translator's note: In the degree and weight statements of no.~173, \ensuremath{m} should read \ensuremath{n} throughout. The coefficient list ends at \ensuremath{a_n}; the two differential quotients have degree \ensuremath{n-1}, giving coefficient degree \ensuremath{2(n-1)} for their resultant. The weight in the continuation is \ensuremath{n(n-1)}, the product of the degrees of \ensuremath{f} and \ensuremath{f_1}.} If, on the other hand, we regard
+of degree $(m-1)$ in $x$ (see no.~131).\footnote{Translator's note: In the degree and weight statements of no.~173, \ensuremath{m} should read \ensuremath{n} throughout. The coefficient list ends at \ensuremath{a_n}; the two derivatives have degree \ensuremath{n-1}, giving coefficient degree \ensuremath{2(n-1)} for their resultant. The weight in the continuation is \ensuremath{n(n-1)}, the product of the degrees of \ensuremath{f} and \ensuremath{f_1}.} If, on the other hand, we regard
 the discriminant as the resultant of $f$ and $f_1$, it follows that
 %CONT>>
 % ===== pdf idx 200, printed 186.0 =====
@@ -9838,11 +9838,11 @@ expressed by the determinant:
 R_{f_1,f_2} = \begin{vmatrix}
 1, & \dfrac{n-1}{n}a_1, & \dfrac{n-2}{n}a_2 & \ldots & \dfrac{a_{n-1}}{n} & 0 & 0 & \ldots & 0\\[2ex]
 0 & 1, & \dfrac{n-1}{n}a_1 & \hdotsfor{2} & \dfrac{a_{n-1}}{n}, & 0 & \ldots & 0\\[2ex]
-\hdotsfor{9}\\[1ex]
+\hdotsfor{9}\\[9pt]
 0 & 0 & \hdotsfor{2} & 1, & \dfrac{n-1}{n}a_1, & \dfrac{n-2}{n}a_2 & \ldots & \dfrac{a_{n-1}}{n}\\[2ex]
 \dfrac{a_1}{n} & \dfrac{2a_2}{n} & \dfrac{3a_3}{n} & \ldots & a_n & 0 & 0 & \ldots & 0\\[2ex]
 0 & \dfrac{a_1}{n} & \dfrac{2a_2}{n} & \ldots & \dfrac{(n-1)}{n}a_{n-1}, & a_n & 0 & \ldots & 0\\[2ex]
-\hdotsfor{9}\\[1ex]
+\hdotsfor{9}\\[9pt]
 0 & 0 & \hdotsfor{2} & \dfrac{a_1}{n} & \dfrac{2a_2}{n} & \ldots & \dfrac{(n-1)}{n}a_{n-1}, & a_n
 \end{vmatrix}
 }
@@ -10087,7 +10087,7 @@ R_{f_1,f} = R_{f_1,f_2}
 \]
 always holds.
 
-Thus if $f$ has a double root, it is the common factor of the two differential quotients $f_1$ and $f_2$ of $f$.
+Thus if $f$ has a double root, it is the common factor of the two derivatives $f_1$ and $f_2$ of $f$.
 If, therefore, $\alpha$ is the double root, \gesperrt{Cayley}'s expression\footnote{Translator's note: Since \ensuremath{f_1} and \ensuremath{f_2} are of degree \ensuremath{n-1}, \ensuremath{n} is to be replaced by \ensuremath{n-1} in the expansion that follows and in the equations \ensuremath{p_i=0}. In the example of no.~183, where \ensuremath{n=3}, there are accordingly two of them.}
 \[
 \frac{1}{y-x} \{f_1(x)f_2(y) - f_1(y)f_2(x)\} = \sum_{i=1}^{i=n} p_i y^{n-i}
@@ -10122,7 +10122,7 @@ of the $c_{ik}$, taken with alternating signs. Here again the calculation
 gives a unique result, and consequently only a double root, and no higher
 power of a linear factor, can be determined by this method.
 
-180. \textit{The first partial differential quotients of the discriminant.}
+180. \textit{The first partial derivatives of the discriminant.}
 The discriminant $\Delta_f = R_{f,f_1}$ can also be represented (by no.~131)
 in the form:
 \weq{I}{\Delta_f = R_{f,f_1} = A(x)f + B(x)f_1.}
@@ -10145,7 +10145,7 @@ hence
 \[
 \frac{\partial \Delta_f}{\partial a_\nu} : \frac{\partial \Delta_f}{\partial a_\mu} = \alpha^{n-\nu} : \alpha^{n-\mu}.
 \]
-The partial differential quotients of $\Delta_f$ with respect to the
+The partial derivatives of $\Delta_f$ with respect to the
 coefficients $a_1$ to $a_n$ are therefore proportional to the first through the $n^{\mathrm{th}}$ powers of the double factor of $f$.\footnote{Translator's note: By the proportion just obtained, they are proportional to \ensuremath{\alpha^{n-1}, \alpha^{n-2}, \ldots, \alpha^0}.}
 One can again use the results just obtained to set up characteristic
 differential equations for the discriminant. These characteristic
@@ -10250,7 +10250,7 @@ if they are imaginary, $\Delta_f$ is positive; if $\alpha_1 = \alpha_2$, then
 \]
 
 To calculate the double root of $f$, since it is a simple root of the
-first differential quotients, one has either the equation
+first derivatives, one has either the equation
 \begin{gather*}
 2x + a_1 = 0,\\
 \tag*{or} a_1 x + 2a_2 = 0.
@@ -10288,8 +10288,7 @@ is positive, and therefore the discriminant $\Delta_f$ is negative.
 
 If two roots are imaginary, the product of the squared differences of the
 roots is negative, and hence $\Delta_f$ is positive. If $f(x)=0$ has a
-double root, then $\Delta_f=0$, and one can calculate it from the differential
-quotient
+double root, then $\Delta_f=0$, and one can calculate it from the derivative
 \[
 f_2 = 2px+3q=0.
 \]

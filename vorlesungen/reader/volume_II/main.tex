@@ -1,0 +1,46 @@
+% Paul Gordan, Vorlesungen über Invariantentheorie II. Compile main.tex with pdfLaTeX until the references settle.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=19.5mm,right=19.5mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[ngerman,english]{babel}
+\babelhyphenation{Floris Alderliefste}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{newunicodechar}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{url}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage,lastpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\newunicodechar{§}{\S{}}
+\newunicodechar{“}{``}
+\newunicodechar{”}{''}
+\input{style}
+\begin{document}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\begingroup\renewcommand{\Here}{de}\renewcommand{\Other}{en}\renewcommand{\HereName}{German}\renewcommand{\OtherName}{English}
+\bookmark[dest=\BookName de-title,level=0]{AI-transcribed German text}
+\selectlanguage{ngerman}\setcounter{footnote}{0}\setcounter{GorPart}{0}\input{german}
+\clearpage\endgroup
+\begingroup\renewcommand{\Here}{en}\renewcommand{\Other}{de}\renewcommand{\HereName}{English}\renewcommand{\OtherName}{German}
+\bookmark[dest=\BookName en-title,level=0]{English AI translation}
+\selectlanguage{english}\setcounter{footnote}{0}\setcounter{GorPart}{0}\input{english}
+\clearpage\endgroup
+\pagestyle{guide}
+\input{appendix}
+\end{document}

@@ -27,7 +27,7 @@ before, text after, the case, and the reason. Numbers of rows:
 | spelling and letters | 51 | 1 |
 | page mark, paragraph, heading | 28 | 45 |
 | misreading, omission, shortening, addition, repetition, missing text | 5 | 26 |
-| term of the glossary | 0 | 5 |
+| term of the glossary (from 22 December also "derivative", 23 pages) | 0 | 28 |
 | figure | 2 | 3 |
 
 Two things were done throughout by script and then checked, without a row for each place: the paragraphs follow the print again (727 places in
@@ -36,4 +36,33 @@ at the left, exponents after the index where the print has them there).
 
 ## Volume II, *Binäre Formen* (1887)
 
-Not yet proofread in this way. See the [main README](../../README.md) for the checks it has had.
+| | |
+| --- | --- |
+| Read by | Claude Opus 5.6 (Anthropic) at effort max |
+| Date | 22 December 2026 |
+| German | the front matter (pp. III–XII), pp. 1–360 and the publisher's pages: read whole against the original, the scan [PPN588632678](https://gdz.sub.uni-goettingen.de/id/PPN588632678) of the Göttinger Digitalisierungszentrum. Readers of this copy corrected some formulas in ink; doubtful places were therefore also read in the second copy, [drpaulgordansvo01gordgoog](https://archive.org/details/drpaulgordansvo01gordgoog), which holds both volumes. The text was compared by script with a machine reading (OCR) of every page, and every difference was looked at. |
+| English | the same pages: read whole against the original, that is, the corrected German text |
+| Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. Only translated words and ordinal numbers inside formulas remain. |
+| Still in doubt | nothing |
+
+The misprints of the print are kept in the text. The bilingual reader lists 451 of them with the reading that the context requires. Each translator's
+note was checked in this reading. Notes that had "corrected" an error of the transcription, and not one of the print, were removed.
+
+[CHANGES_VOLUME_II.tsv](CHANGES_VOLUME_II.tsv) has one row for each change, or for each group of changes of one kind, as for volume I. Numbers of rows:
+
+| Case | German | English |
+| --- | --- | --- |
+| setting (a formula, table or list set as in the print) | 268 | 279 |
+| emphasis (italic, bold, letter-spaced) | 55 | 202 |
+| reading (words of the German text, and their translation) | 111 | 98 |
+| formula (a wrong or missing sign, index, exponent, row or column) | 59 | 59 |
+| translator's or author's note | 1 | 79 |
+| spelling and letters | 32 | 30 |
+| page mark, paragraph, heading, title | 15 | 30 |
+| misreading, omission, addition, paraphrase, untranslated words | 7 | 29 |
+| term of the glossary | 0 | 9 |
+
+On pp. 341–360 the transcription had V where the print has ∇; this was corrected throughout. The paragraphs follow the print again, and formulas are written
+in one way in the whole volume, as in volume I. These steps were done by script and then checked, without a row for each place.
+
+Volume I uses the same word as volume II for *Differentialquotient* since this version: "derivative" (40 places).

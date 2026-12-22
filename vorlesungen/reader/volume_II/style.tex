@@ -1,0 +1,126 @@
+% Reader navigation and the marks of the text, common to both languages.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Paul Gordan, Lectures on Invariant Theory, edited by Georg Kerschensteiner. Volume II: Binary Forms (1887). AI-transcribed German text and English AI translation},
+pdfsubject={Vorlesungen über Invariantentheorie, Zweiter Band: Binäre Formen. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Paul Gordan, edited by Georg Kerschensteiner},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\newcommand{\BookName}{Gordan-Invariantentheorie-II-bi-}
+\renewcommand*{\HyperDestNameFilter}[1]{\BookName#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\makeatother
+\interfootnotelinepenalty=1800
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\BookName#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\hyphenpenalty=10000\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newcommand{\THead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}\makebox[.099\linewidth][l]{}TITLE\hfill\makebox[.109\linewidth][r]{GERMAN}\makebox[.109\linewidth][r]{ENGLISH}}\par\vskip 6pt\Rule}
+\newcommand{\TRow}[5]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=.099\linewidth\raggedright\leavevmode\sffamily\color{Ochre}\bfseries\strut #2\par\vskip 1pt{\normalfont\sffamily\footnotesize\leavevmode\color{Ink}\strut #3\par}}%
+\parbox[t]{.678\linewidth}{\raggedright\Go{de-#1}{\strut\foreignlanguage{ngerman}{#4}}\par\vskip 1pt\Go{en-#1}{\itshape\strut#5}}%
+\hfill\makebox[.109\linewidth][r]{\sffamily\bfseries\Go{de-#1}{\PageFor{de-#1}}}\makebox[.109\linewidth][r]{\sffamily\bfseries\Go{en-#1}{\PageFor{en-#1}}}}\par\vfil\Rule}
+\newcommand{\ARow}[3]{\par\vfil\noindent\hbox to\linewidth{\makebox[.099\linewidth][l]{}\Go{#1}{#2}\hfil{\sffamily\bfseries\Go{#1}{\PageFor{#1}}}}\par\vfil\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{First Part}\quad\Go{list-2}{Second Part}\quad\Go{list-3}{Third Part}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% ----- running heads: the article and the printed page at the top of the page
+\newmarks\PlaceMarks
+\newmarks\FolioMarks
+\newcommand{\OtherName}{English}
+\newcommand{\HereName}{German}
+\newcommand{\Here}{de}
+\newcommand{\Other}{en}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \edef\TopFolio{\firstmarks\FolioMarks}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Gordan, Invariant Theory II}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\firstmarks\PlaceMarks%
+ \hfil\Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad
+ \Go{\Other-f-\TopFolio}{\OtherName\enspace\(\rightarrow\)}}\kern4pt\Rule}\endgroup}
+\makeatletter
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\footnotesize\Go{cover}{\bfseries Gordan, Invariant Theory II}\quad\textcolor{Ink}{Editorial appendix}\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% ----- printed page numbers in the margin, each linked to the same page in the other language
+\newcommand{\PlacePrint}[4]{\csgappto{GorSide@#3}{\put(192mm,\dimexpr#4sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2}{#2}}}}}
+\AddToHook{shipout/foreground}{\csname GorSide@\number\c@page\endcsname}
+\newcommand{\WriteFolio}[1]{\AtKey{\Here-f-#1}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\newcommand{\Folio}[1]{\leavevmode\marks\FolioMarks{#1}\WriteFolio{#1}\ignorespaces}
+\newcommand{\FolioM}[1]{\ifmeasuring@\else\marks\FolioMarks{#1}\hbox to 0pt{\WriteFolio{#1}\hss}\fi}
+\newcommand{\PendingFolio}{}
+\newcommand{\NextFolio}[1]{\gdef\PendingFolio{\Folio{#1}}}
+\newcommand{\TakeFolio}{\PendingFolio\gdef\PendingFolio{}}
+\makeatother
+\newcommand{\Example}[1]{\AtKey{\Here-example-#1}}
+% ----- parts, sections and articles; numbers lead to the same place in the other language
+\newcounter{GorPart}
+\newcommand{\GTheil}[2]{\par\addvspace{30pt plus 4pt}\Needspace{14\baselineskip}\stepcounter{GorPart}%
+ {\centering\TakeFolio\Drop{\Here-part-\arabic{GorPart}}{1}{#1 #2}\Go{\Other-part-\arabic{GorPart}}{\large\gesperrt{#1}}\par\nobreak\vskip 6pt{\large\bfseries #2\par}}\nobreak\vskip 8pt\relax}
+\newcommand{\GSec}[3][]{\par\addvspace{22pt plus 4pt}\Needspace{7\baselineskip}\marks\PlaceMarks{\S\,#2}%
+ {\centering\TakeFolio\Drop{\Here-s-#2}{2}{§ #2. \SecMarkText}\Go{\Other-s-#2}{\S\,#2.}\enspace\textbf{#3}\par\ifstrempty{#1}{}{\nobreak\vskip 2pt #1\par}}\nobreak\vskip 9pt\relax}
+\newcommand{\SecMarkText}{}\newcommand{\SecMark}[1]{\gdef\SecMarkText{#1}}
+\newcommand{\Art}[3]{\par\Needspace*{3\baselineskip}\marks\PlaceMarks{no.\,#2}\leavevmode\TakeFolio\Drop{\Here-#1}{3}{#3}\Go{\Other-#1}{#2.}\enspace\ignorespaces}
+\newcommand{\XR}[1]{\Go{\Here-#1}{#1}}
+% ----- front matter
+\newcommand{\FrontTitle}[1]{\thispagestyle{reading}\marks\PlaceMarks{Title page}\Folio{I}\AtKey{\Here-title}\begin{center}#1\end{center}\clearpage}
+\newcommand{\FrontDedication}[1]{\marks\PlaceMarks{Dedication}\begin{center}\Folio{III}\AtKey{\Here-dedication}#1\end{center}\vskip 40pt plus 10pt}
+\newcommand{\FrontHeading}[3]{\par\addvspace{24pt}\Needspace{8\baselineskip}\marks\PlaceMarks{\csname Name@\Here @#1\endcsname}%
+ {\centering\Folio{#2}\Drop{\Here-#1}{1}{\csname Name@\Here @#1\endcsname}\Go{\Other-#1}{\large\gesperrt{#3}}\par\nobreak\vskip 5pt\rule{2.5em}{0.4pt}\par}\nobreak\vskip 8pt\relax}
+\makeatletter\expandafter\def\csname Name@de@preface\endcsname{Vorwort}\expandafter\def\csname Name@en@preface\endcsname{Preface}%
+\expandafter\def\csname Name@de@contents\endcsname{Inhaltsverzeichniss}\expandafter\def\csname Name@en@contents\endcsname{Contents of the volume}\makeatother
+\newcommand{\InhKopf}[2]{\par\noindent{\scriptsize #1\hfill #2}\par}
+\newcommand{\InhTheil}[2]{\par\addvspace{12pt}\Needspace{6\baselineskip}{\centering\TakeFolio{\large\gesperrt{#1}}\par\nobreak\vskip 4pt{\bfseries #2\par}}\nobreak\vskip 3pt}
+\newcommand{\InhPar}[3][]{\par\addvspace{8pt}\Needspace{3\baselineskip}{\centering\TakeFolio\Go{\Here-s-#2}{\S\,#2.}\ \gesperrt{#3}\par\ifstrempty{#1}{}{\nobreak #1\par}}\nobreak\vskip 2pt}
+\newcommand{\Inh}[4]{{\leftskip=4.6em\rightskip=2.6em\parfillskip=-2.6em\parindent=0pt\leavevmode\TakeFolio\llap{\makebox[4.1em][r]{\Go{\Here-#1}{#2.}}\hspace{0.5em}}#3\nobreak\dotfill\nobreak\makebox[2.6em][r]{\Go{\Here-#1}{#4}}\par}}
+\newcommand{\InhSub}[2]{{\leftskip=4.6em\rightskip=2.6em\parfillskip=-2.6em\parindent=0pt\leavevmode\TakeFolio #1\nobreak\dotfill\nobreak\makebox[2.6em][r]{\Go{\Here-142b}{#2}}\par}}
+\newcommand{\InhEnd}{\par\addvspace{16pt}}
+% ----- marks of the text
+% notes are marked 1), 2), ... so that the mark cannot be read as a power
+\renewcommand{\thefootnote}{\arabic{footnote})}
+\setlist[enumerate]{topsep=2pt,itemsep=0pt,parsep=0pt,partopsep=0pt}
+\setlength\extrarowheight{1.5pt}
+% the two rows of indices of a minor begin at the same place
+\newcommand{\GInd}[2]{\begin{subarray}{l}#1\\#2\end{subarray}}
+\newcommand{\gesperrt}[1]{\textls[130]{#1}}
+\newcommand{\weq}[2]{\begin{equation}\tag{#1}#2\end{equation}}
+\newcommand{\GTag}[2]{\begin{equation}\tag*{#1}#2\end{equation}}
+\newcommand{\GNote}[1]{\begingroup\renewcommand{\thefootnote}{*)}\footnote{#1}\addtocounter{footnote}{-1}\endgroup}
+% the same mark in a displayed formula, with its note after the formula
+\newcommand{\GMark}{\hbox{\textsuperscript{\normalfont *)}}}\newcommand{\GNoteText}[1]{\begingroup\renewcommand{\thefootnote}{*)}\footnotetext{#1}\endgroup}
+\newcommand{\GDots}{\mskip\medmuskip\xleaders\hbox to 0.8em{\hss.\hss}\hskip 3.2em plus 1fill\mskip\medmuskip}
+\newcommand{\GDeg}[2]{\overset{#1}{(#2)}}
+\newcommand{\GOrnament}{\par\begin{center}\begin{tikzpicture}\draw[line width=0.4pt](-1.6,0)--(1.6,0);\fill(-0.11,0)--(0,0.075)--(0.11,0)--(0,-0.075)--cycle;\foreach\x in{-0.2,0.2}{\fill(\x-0.08,0)--(\x,0.05)--(\x+0.08,0)--(\x,-0.05)--cycle;}\end{tikzpicture}\end{center}}
+% ----- letters of the print: slanted Greek capitals, open rho
+\let\Gamma\varGamma \let\Delta\varDelta \let\Theta\varTheta \let\Lambda\varLambda \let\Xi\varXi \let\Pi\varPi
+\let\Sigma\varSigma \let\Upsilon\varUpsilon \let\Phi\varPhi \let\Psi\varPsi \let\Omega\varOmega \let\rho\varrho
+\DeclareTextSymbol{\textlongs}{TS1}{115}\DeclareTextSymbolDefault{\textlongs}{TS1}
+\DeclareUnicodeCharacter{017F}{\textlongs}
+\setcounter{MaxMatrixCols}{30}
+% a little air between the bars of a determinant and its elements, as in the print
+\makeatletter\renewenvironment{vmatrix}{\left|\mkern4mu\env@matrix}{\endmatrix\mkern4mu\right|}\makeatother
+% a run of dots keeps the width of at least five dots, also where every row has dots in these columns
+\makeatletter\def\hdots@for#1#2{\multicolumn{#2}c{\m@th\dotsspace@1.5mu\mkern-#1\dotsspace@
+ \xleaders\hbox{$\m@th\mkern#1\dotsspace@.\mkern#1\dotsspace@$}\hskip 2.1em plus 1fill\mkern-#1\dotsspace@}}\makeatother
+\allowdisplaybreaks[1]
+% a formula in the line may break after a comma, as after a relation
+\AtBeginDocument{\mathchardef\GorMathComma=\mathcode`\,\relax\mathcode`\,="8000\relax}
+{\catcode`\,=\active\gdef,{\GorMathComma\penalty\relpenalty}}
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{5em}
+\setlength\lineskiplimit{1.5pt}\setlength\lineskip{3pt}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}

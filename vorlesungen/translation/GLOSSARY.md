@@ -3,6 +3,9 @@
 Use the established English terms of classical invariant theory (Grace and Young, *The Algebra of Invariants*, 1903),
 consistently across the whole volume.
 
+This is the working list of the translation of November 2026. The glossaries in the appendices of the two German–English readers (December 2026) give the terms
+actually used, each with an example in both texts and a reference to a work in English.
+
 | German | English |
 | --- | --- |
 | binäre Form, Form n^ten Grades | binary form, form of order n (order = degree in the variables) |
@@ -37,6 +40,8 @@ consistently across the whole volume.
 | Typus | type |
 | Modul (einer Transformation) | modulus |
 | lineare Transformation; Substitution | linear transformation; substitution |
+| Differentialquotient; partieller Differentialquotient | derivative; partial derivative |
+| Schwesterformen | associated forms |
 | Coefficient; Zahlencoefficient | coefficient; numerical coefficient |
 | Increment | increment |
 | identisch Null; verschwindet identisch | identically zero; vanishes identically |
