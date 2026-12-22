@@ -3,6 +3,8 @@
 Editions of five works by Paul Gordan, one of them written with Alfred Clebsch: the text in its original language,
 typeset in LaTeX from scans of the prints, and English translations.
 
+On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02560) · [*Vorlesungen über Invariantentheorie* I](https://hexagonmath.org/2612.05823) · [II](https://hexagonmath.org/2612.05824).
+
 | Work | Original | English | Status |
 | --- | --- | --- | --- |
 | *De linea geodetica*, dissertation (Berlin, 1862) | [Latin PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Latin.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_Latin.tex) | [PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_English.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_English.tex) | complete; both languages read whole against the print in December 2026. [Reader of the three short works](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
