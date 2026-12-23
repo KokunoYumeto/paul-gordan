@@ -8,6 +8,7 @@
 | English | the same pages: read whole against the original, that is, the corrected German text |
 | Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. What remains are translated words, ordinal numbers, and letters that a sentence repeats in only one of the languages. |
 | Still in doubt | nothing |
+| Second check | 23 December 2026: the formulas of twenty pages were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; a full stop was missing (p. 102). |
 
 The misprints of the print are kept in the text, also those that the authors correct in their own list (p. VIII). The
 [German–English reader](../pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) lists 195 of them with the reading that the context requires, and

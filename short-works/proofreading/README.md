@@ -12,6 +12,7 @@
 | Original and English | compared by script (formulas, notes, length), page by page; every difference was looked at. What remains are translated words, ordinal numbers, punctuation, and three typographical slips of the Latin print that the English does not repeat (pp. 28 and 35). |
 | Words | the original texts were compared by script with a machine reading (OCR) of the scans of the text pages; it showed no error in them |
 | Still in doubt | nothing |
+| Second check | 23 December 2026: the formulas of all 52 pages of the *Formensystem* were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; one misprint of the print, which the text had corrected without saying so, was put back (p. 41, “redueibel”). |
 
 The Latin text of 1862 and its translation were corrected; [CHANGES.tsv](CHANGES.tsv) has one row for each change: language, printed page, text
 before, text after, the case, and a remark. Most of them concern the setting of a formula, which now follows the print.
@@ -29,7 +30,7 @@ misprints of the prints without saying so and had misread other places. For thes
 edition are the twelve theses that Gordan defended on 29 July 1863, a separate small print bound into two of the digitized copies.
 
 The misprints of the prints are kept in the texts. The [reader](../pdf/Gordan_Three_Short_Works_Reader.pdf) lists them with the reading that the context
-requires: 75 for 1862, 44 for 1863 and 108 for 1875. Translator's notes in the English (44, 29 and 60) explain most of them.
+requires: 75 for 1862, 44 for 1863 and 109 for 1875. Translator's notes in the English (44, 29 and 60) explain most of them.
 
 Tested by calculation:
 

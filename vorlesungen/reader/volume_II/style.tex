@@ -100,6 +100,7 @@ pdfauthor={Paul Gordan, edited by Georg Kerschensteiner},pdfdisplaydoctitle=true
 \newcommand{\GMark}{\hbox{\textsuperscript{\normalfont *)}}}\newcommand{\GNoteText}[1]{\begingroup\renewcommand{\thefootnote}{*)}\footnotetext{#1}\endgroup}
 \newcommand{\GDots}{\mskip\medmuskip\xleaders\hbox to 0.8em{\hss.\hss}\hskip 3.2em plus 1fill\mskip\medmuskip}
 \newcommand{\GDeg}[2]{\overset{#1}{(#2)}}
+\AtBeginDocument{\frenchspacing}
 \newcommand{\GOrnament}{\par\begin{center}\begin{tikzpicture}\draw[line width=0.4pt](-1.6,0)--(1.6,0);\fill(-0.11,0)--(0,0.075)--(0.11,0)--(0,-0.075)--cycle;\foreach\x in{-0.2,0.2}{\fill(\x-0.08,0)--(\x,0.05)--(\x+0.08,0)--(\x,-0.05)--cycle;}\end{tikzpicture}\end{center}}
 % ----- letters of the print: slanted Greek capitals, open rho
 \let\Gamma\varGamma \let\Delta\varDelta \let\Theta\varTheta \let\Lambda\varLambda \let\Xi\varXi \let\Pi\varPi

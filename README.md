@@ -27,7 +27,7 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
   language and in English, with the dedication, life and theses of 1862 and the twelve theses of 1863.
   - They were read whole in December 2026: the originals against scans of the prints, and the English against the originals. No place is left in doubt. The Latin text
     and its translation were corrected; the two German texts were set anew from the scans and translated again. See the [proofreading record](short-works/proofreading).
-  - Misprints of the prints are kept in the texts. The appendix of the reader lists them, 75 for 1862, 44 for 1863 and 108 for 1875, with the reading that the context
+  - Misprints of the prints are kept in the texts. The appendix of the reader lists them, 75 for 1862, 44 for 1863 and 109 for 1875, with the reading that the context
     requires. The footnotes of the English that begin "Translator's note" (44, 29 and 60) explain most of them.
   - The formulas of the two languages were compared one by one by a script, and the words of the originals with a machine reading of the scans.
   - The numerical example of 1862, the transformation formulas of 1863 and most of the relations between transvectants of 1875 were tested by calculation. The translator's
@@ -47,10 +47,12 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
   and the publisher's pages.
   - Both volumes were read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English
     against the German. No place is left in doubt. The changes are listed in the [proofreading record](vorlesungen/proofreading).
-  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 246 for volume I and 451 for
+  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 247 for volume I and 451 for
     volume II, with the reading that the context requires.
   - The formulas of the two languages were compared one by one by a script. They are the same; only words and ordinal numbers inside
     formulas differ.
+  - On 23 December 2026 the formulas of 112 pages, twenty from each of the three large volumes and the whole *Formensystem*, were compared with a second machine
+    reading of the scans. All 1,198 differences were decided on the scan, and no formula was wrong.
   - The footnotes of the English that begin "Translator's note" (209 in volume I, 433 in volume II) say how to read a misprint or a slip of
     the print. Each of them was checked in December 2026.
   - Formulas are set at normal size, and wide ones are broken at a sign. The figure on p. 6 of volume I and the closing ornaments are

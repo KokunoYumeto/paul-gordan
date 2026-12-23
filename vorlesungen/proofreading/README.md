@@ -10,8 +10,9 @@
 | English | the same pages: read whole against the original, that is, the corrected German text |
 | Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. Only translated words and ordinal numbers inside formulas remain. |
 | Still in doubt | nothing. The 38 places that the first transcription had marked as uncertain are resolved. |
+| Second check | 23 December 2026: the formulas of twenty pages were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; one misprint of the print, which the text had corrected without saying so, was put back (p. 82, formula (B)). |
 
-The misprints of the print are kept in the text. The bilingual reader lists 246 of them with the reading that the context requires, and the
+The misprints of the print are kept in the text. The bilingual reader lists 247 of them with the reading that the context requires, and the
 English text explains most of them in translator's notes. Each translator's note was checked in this reading.
 
 [CHANGES_VOLUME_I.tsv](CHANGES_VOLUME_I.tsv) has one row for each change, or for each group of changes of one kind: language, printed page, text
@@ -44,6 +45,7 @@ at the left, exponents after the index where the print has them there).
 | English | the same pages: read whole against the original, that is, the corrected German text |
 | Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. Only translated words and ordinal numbers inside formulas remain. |
 | Still in doubt | nothing |
+| Second check | 23 December 2026: the formulas of twenty pages were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; a full stop was missing (p. 120, formula (A)). |
 
 The misprints of the print are kept in the text. The bilingual reader lists 451 of them with the reading that the context requires. Each translator's
 note was checked in this reading. Notes that had "corrected" an error of the transcription, and not one of the print, were removed.

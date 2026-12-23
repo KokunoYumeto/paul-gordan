@@ -1478,3 +1478,5 @@ I	English	191	differential quotient(s) (1 times)	derivative(s)	term	the same ter
 I	English	192	differential quotient(s) (2 times)	derivative(s)	term	the same term as in volume II
 I	English	194	differential quotient(s) (1 times)	derivative(s)	term	the same term as in volume II
 I	English	195	differential quotient(s) (1 times)	derivative(s)	term	the same term as in volume II
+I	German	82	(B), second row, last element $a_{\nu i_2}$	$a_{\nu i_3}$	formula	the print has i_3, a misprint; the text had corrected it without saying so; second check of 23 December 2026
+I	English	82	(B), second row, last element $a_{\nu i_2}$	$a_{\nu i_3}$, with the correction in the translator's note	formula	as in the German; second check of 23 December 2026
