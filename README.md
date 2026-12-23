@@ -3,7 +3,7 @@
 Editions of five works by Paul Gordan, one of them written with Alfred Clebsch: the text in its original language,
 typeset in LaTeX from scans of the prints, and English translations.
 
-On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02560) · [*Vorlesungen über Invariantentheorie* I](https://hexagonmath.org/2612.05823) · [II](https://hexagonmath.org/2612.05824).
+On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02560) · [*Vorlesungen über Invariantentheorie* I](https://hexagonmath.org/2612.05823) · [II](https://hexagonmath.org/2612.05824) · [the three short works of 1862, 1863 and 1875](https://hexagonmath.org/2612.06022).
 
 | Work | Original | English | Status |
 | --- | --- | --- | --- |
