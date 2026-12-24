@@ -7,16 +7,17 @@
 | Read by | Claude Opus 5.6 (Anthropic) at effort max |
 | Date | 21 and 22 December 2026 |
 | German | the front matter (pp. V–XI), pp. 1–201 and the publisher's pages at the end: read whole against the original, the scan [PPN588632619](https://gdz.sub.uni-goettingen.de/id/PPN588632619) of the Göttinger Digitalisierungszentrum. Readers of this copy corrected some formulas in ink. It was therefore compared by script with a second copy, [drpaulgordansvo01gordgoog](https://archive.org/details/drpaulgordansvo01gordgoog) at the Internet Archive, and every difference was looked at. In nine formulas the first transcription had taken the ink as print (pp. 13, 14, 51, 101, 109, 114, 116, 177); they give the reading of the print again. |
-| English | the same pages: read whole against the original, that is, the corrected German text |
+| English, first translation | the same pages: read whole against the original, that is, the corrected German text |
+| English of 24 December 2026 | the running text was translated anew and read whole against the German by four readers, Claude Opus 5.6 at effort high (27 of 28 planted mistakes found, 97 places reported); Claude Opus 5.6 at effort max decided on each place. See [english_2026-12-24](../translation/english_2026-12-24). |
 | Both languages | compared by script (formulas, notes, length), page by page; every difference was looked at. Only translated words and ordinal numbers inside formulas remain. |
 | Still in doubt | nothing. The 38 places that the first transcription had marked as uncertain are resolved. |
 | Second check | 23 December 2026: the formulas of twenty pages were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; one misprint of the print, which the text had corrected without saying so, was put back (p. 82, formula (B)). |
 
-The misprints of the print are kept in the text. The bilingual reader lists 247 of them with the reading that the context requires, and the
+The misprints of the print are kept in the text. The bilingual reader lists 263 of them with the reading that the context requires, and the
 English text explains most of them in translator's notes. Each translator's note was checked in this reading.
 
 [CHANGES_VOLUME_I.tsv](CHANGES_VOLUME_I.tsv) has one row for each change, or for each group of changes of one kind: language, printed page, text
-before, text after, the case, and the reason. Numbers of rows:
+before, text after, the case, and the reason. The rows on the English concern the first translation, up to 23 December. Numbers of rows:
 
 | Case | German | English |
 | --- | --- | --- |
