@@ -18,6 +18,6 @@ The new text is in [../../tex](../../tex) and [../../pdf](../../pdf), and in the
 - **Reading:** four readers (Claude Opus 5.6 at effort high) compared all of the new English with the German, sentence by sentence. Twenty-eight mistakes had been put into their copies on purpose, and they found 27. They reported 97 places; Claude Opus 5.6 at
   effort max looked at each of them and corrected the text where they were right.
 - **Formulas:** compared with the German by script. They are the same, apart from words and ordinal numbers inside them and the comma or full stop that the English sentence needs at the end of a formula.
-- **Misprints of the print:** 16 more were found in this reading and looked up in the scan; the list in the reader has 263 rows. The translator's notes are the old ones, with 11 new ones (222 in all).
+- **Misprints of the print:** 16 more were found in this reading and looked up in the scan, and one in the comparison of all formulas with the scan that followed; the list in the reader has 264 rows. The translator's notes are the old ones, with 11 new ones (222 in all).
 
 All of this is dedicated to the public domain under [CC0 1.0](../../../LICENSE).

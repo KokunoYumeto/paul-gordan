@@ -6772,10 +6772,7 @@ e^{\Sigma q_h\omega_h+\frac12\Sigma q_hq_ka_{hk}},
 
 Aus dem ersten Umstande folgt, dass diese Function in eine stets convergirende Reihe nach den positiven und negativen Potenzen der $p$ Grössen $e^{\omega_h}$ entwickelt werden kann, dass man also setzen darf:
 \[
-\begin{aligned}
-&\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h+\Sigma r_hq_ka_{hk}}\\
-&\qquad=e^{\Sigma q_h\omega_h+\frac12\Sigma q_hq_ka_{hk}}\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h}.
-\end{aligned}
+e^{-\frac12\Sigma\varkappa_h\omega_h}\cdot V=\Sigma A_{r_1r_2\ldots r_p}e^{r_1\omega_1+r_2\omega_2\ldots+r_p\omega_p},
 \]
 wo die Summe rechts über alle Werthe der $r$ von $-\infty$ bis $+\infty$ ausgedehnt werden muss.
 
@@ -7602,12 +7599,9 @@ w_h+m_h^{(i)}=\int_{\alpha^{(1)}}^{y^{(i,1)}}du_h+
 \int_{\mu}^{\xi}du_h
 }
 definirt sind. Wenn man dann die Curve $\varphi=0$ durch sämmtliche Puncte $y$, die Curve $\psi=0$ durch sämmtliche Puncte $x$ legt, und zwar so, dass letztere in jedem der Puncte $x$ $\varrho$ Schnittpuncte mit $f=0$ gemein hat ($\varrho$ punctig berührt), die übrigen Schnittpuncte von $\varphi=0$, $f=0$ aber mit den übrigen von $\psi=0$, $f=0$ zusammenfallen, und dass endlich beide Curven durch die Doppel- und Rückkehrpuncte gehen, so ist
-\weq{5}{
-\begin{gathered}
-m_h^{(i)}=\int_{c^{(1)}}^{b^{(i,1)}}du_h+\int_{c^{(2)}}^{b^{(i,2)}}du_h\ldots+\int_{c^{(p)}}^{b^{(i,p)}}du_h.\\
-(i=1,2\ldots\varrho,\ h=1,2\ldots p).
-\end{gathered}
-}
+\[
+\frac{\left(\dfrac{\varphi}{\psi}\right)_{\xi}}{\left(\dfrac{\varphi}{\psi}\right)_{\eta}}
+\]
 die gesuchte algebraische Function.
 
 Inzwischen kann man in dem vorliegenden Falle die Puncte $y$ immer auf constante Puncte und auf die Puncte $x$ zurückführen. Bezeichnen wir nämlich durch $c^{(1)},c^{(2)}\ldots c^{(p)}$ beliebige auf $f=0$ gelegene Puncte, und bestimmen wir dann $\varrho p$ Puncte $b^{(i,k)}$ so, dass
@@ -9216,7 +9210,7 @@ und sodann constante untere Grenzen $\zeta,\gamma$ einführt, erhält man genau 
 &U^{(q)}(x^{(1)},x^{(2)},\ldots;\xi)=\sum_{i=1}^{i=p+q}\int_{\zeta}^{\xi}d\Pi_{x^{(i)}\alpha^{(i)}}+\sum_{i=1}^{i=p+q}\int_{\gamma^{(i)}}^{x^{(i)}}d\Pi_{\zeta\alpha^{(i)}}\\
 &\quad-\tfrac12\overset{i\gtrless k}{\Sigma\,\Sigma}\int_{\gamma^{(k)}}^{x^{(k)}}d\Pi_{x^{(i)}\alpha^{(i)}}-\tfrac12\overset{i\gtrless k}{\Sigma\,\Sigma}\int_{\gamma^{(i)}}^{x^{(i)}}d\Pi_{\gamma^{(k)}\alpha^{(k)}}+\tfrac12\,T_{\xi\zeta}^{(q)}(\alpha^{(1)},\alpha^{(2)}\ldots\alpha^{(p+q)})\\
 &\quad+\tfrac12\sum_{i=1}^{i=p+q}T_{x^{(i)}\gamma^{(i)}}^{(q)}(\alpha^{1i},\alpha^{2i}\ldots\alpha^{i-1,i},\alpha^{(i)},\alpha^{i+1,i}\ldots\alpha^{p+q,i})\\
-&+\log\frac{\varphi(x^{(1)},x^{(2)}\ldots x^{(p+q)})\,\varphi(\gamma^{(1)},\alpha^{(2)}\ldots\alpha^{(p+q)})\,\varphi(\alpha^{(1)},\gamma^{(2)}\ldots\alpha^{(p+q)})\ldots\varphi(\alpha^{(1)},\alpha^{(2)}\ldots\gamma^{(p+q)})}
+&-\log\frac{\varphi(x^{(1)},x^{(2)}\ldots x^{(p+q)})\,\varphi(\gamma^{(1)},\alpha^{(2)}\ldots\alpha^{(p+q)})\,\varphi(\alpha^{(1)},\gamma^{(2)}\ldots\alpha^{(p+q)})\ldots\varphi(\alpha^{(1)},\alpha^{(2)}\ldots\gamma^{(p+q)})}
 {\varphi(\gamma^{(1)},\gamma^{(2)}\ldots\gamma^{(p+q)})\,\varphi(x^{(1)},\alpha^{(2)}\ldots\alpha^{(p+q)})\,\varphi(\alpha^{(1)},x^{(2)}\ldots\alpha^{(p+q)})\ldots\varphi(\alpha^{(1)},\alpha^{(2)}\ldots x^{(p+q)})}.
 \end{aligned}
 \]

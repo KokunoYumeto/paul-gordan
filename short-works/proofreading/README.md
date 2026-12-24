@@ -14,6 +14,7 @@
 | Words | the original texts were compared by script with a machine reading (OCR) of the scans of the text pages; it showed no error in them |
 | Still in doubt | nothing |
 | Second check | 23 December 2026: the formulas of all 52 pages of the *Formensystem* were compared with a machine reading of the scan by another program. Claude Opus 5.6 at effort medium decided every difference on the scan. No formula was wrong; one misprint of the print, which the text had corrected without saying so, was put back (p. 41, “redueibel”). |
+| Third check | 24 December 2026: all formulas of the three works were compared with machine readings of the scans. Claude Opus 5.6 at effort max looked up in the scan every sign and every larger gap in which the two differ, apart from known confusions of the machine such as Θ and O. Differences in a single letter or index were not looked up one by one in this check. No formula was wrong. |
 
 The Latin text of 1862 and its translation were corrected; [CHANGES.tsv](CHANGES.tsv) has one row for each change: language, printed page, text
 before, text after, the case, and a remark. Most of them concern the setting of a formula, which now follows the print. The rows on the English

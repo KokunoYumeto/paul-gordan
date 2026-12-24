@@ -9,7 +9,7 @@ On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02
 | --- | --- | --- | --- |
 | *De linea geodetica*, dissertation (Berlin, 1862) | [Latin PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Latin.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_Latin.tex) | [PDF](de-linea-geodetica/pdf/Gordan_De_linea_geodetica_English.pdf) · [LaTeX](de-linea-geodetica/tex/Gordan_De_linea_geodetica_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](short-works/translation/english_2026-12-24/Gordan_Three_Short_Works_Before_and_After.pdf)). [Reader of the three short works](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
 | *Ueber die Transformation der Θ Funktionen*, with his twelve theses (Giessen, 1863) | [German PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_German.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_German.tex) | [PDF](thetafunctionen/pdf/Gordan_Thetafunctionen_English.pdf) · [LaTeX](thetafunctionen/tex/Gordan_Thetafunctionen_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](short-works/translation/english_2026-12-24/Gordan_Three_Short_Works_Before_and_After.pdf)). [The same reader](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
-| A. Clebsch and P. Gordan, *Theorie der Abelschen Functionen* (Leipzig: Teubner, 1866) | [German PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_German.tex) | [PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](abelsche-functionen/reader)) |
+| A. Clebsch and P. Gordan, *Theorie der Abelschen Functionen* (Leipzig: Teubner, 1866) | [German PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_German.tex) | [PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](abelsche-functionen/translation/english_2026-12-24/Clebsch_Gordan_Before_and_After.pdf)). [German–English reader](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](abelsche-functionen/reader)) |
 | *Über das Formensystem binaerer Formen* (Leipzig: Teubner, 1875) | [German PDF](formensystem/pdf/Gordan_Formensystem_German.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_German.tex) | [PDF](formensystem/pdf/Gordan_Formensystem_English.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](short-works/translation/english_2026-12-24/Gordan_Three_Short_Works_Before_and_After.pdf)). [The same reader](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
 | *Vorlesungen über Invariantentheorie*, ed. G. Kerschensteiner, vol. I, *Determinanten* (1885) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](vorlesungen/translation/english_2026-12-24/Gordan_Band_I_Before_and_After.pdf)). [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_I)) |
 | *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_II)) |
@@ -40,22 +40,25 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
     earlier versions and are kept only for existing links.
 - ***Theorie der Abelschen Functionen*.** Complete in German and English, with title page, preface, the authors' list of misprints and table of contents.
   - The book was read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English against the German.
-    No place is left in doubt. The changes are listed in the [proofreading record](abelsche-functionen/proofreading).
-  - Misprints of the print are kept in the text, also those that the authors correct on p. VIII. The appendix of the German–English reader lists 195, with the
-    reading that the context requires, and the 145 footnotes of the English that begin "Translator's note" explain most of them.
-  - The formulas of the two languages were compared one by one by a script. Two results of the Twelfth Part were also tested numerically; the notes at §§ 91 and
-    92 give their corrected forms.
+    No place is left in doubt. On 24 December the running text was translated anew and compared with the German by seven readers:
+    [how, and the first translation](abelsche-functionen/translation/english_2026-12-24). The changes are listed in the [proofreading record](abelsche-functionen/proofreading).
+  - Misprints of the print are kept in the text, also those that the authors correct on p. VIII. The appendix of the German–English reader lists 243, with the
+    reading that the context requires, and the 186 footnotes of the English that begin "Translator's note" explain most of them.
+  - The formulas of the two languages were compared one by one by a script, and those of the German with machine readings of both digitized copies. This second
+    comparison, of 24 December, showed three formulas that the transcription had wrong (pp. 194, 219 and 273); they are repaired in both languages.
+  - Two results of the Twelfth Part were tested numerically; the notes at §§ 91 and 92 give their corrected forms.
   - This text replaces the earlier one, which had been checked in installments and spot-checked on two pages (128 and 238) on 27 October 2026.
 - ***Vorlesungen über Invariantentheorie*.** Both volumes are complete in German and English, with title page, preface, table of contents
   and the publisher's pages.
   - Both volumes were read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English
     against the German. No place is left in doubt. The changes are listed in the [proofreading record](vorlesungen/proofreading).
-  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 263 for volume I and 451 for
+  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 264 for volume I and 451 for
     volume II, with the reading that the context requires.
   - The formulas of the two languages were compared one by one by a script. They are the same; only words and ordinal numbers inside
     formulas differ.
   - On 23 December 2026 the formulas of 112 pages, twenty from each of the three large volumes and the whole *Formensystem*, were compared with a second machine
-    reading of the scans. All 1,198 differences were decided on the scan, and no formula was wrong.
+    reading of the scans. All 1,198 differences were decided on the scan, and no formula was wrong on these pages. On 24 December the formulas of both volumes of the *Vorlesungen* and of the three short works were
+    compared as a whole with machine readings of the scans, in every sign and every larger gap; no formula was wrong.
   - The footnotes of the English that begin "Translator's note" (222 in volume I, 433 in volume II) say how to read a misprint or a slip of
     the print. Each of them was checked in December 2026.
   - Formulas are set at normal size, and wide ones are broken at a sign. The figure on p. 6 of volume I and the closing ornaments are
@@ -85,10 +88,10 @@ languages, compared their formulas by script, compiled the glossaries, the guide
 made the German–English readers. On 22 December 2026 it did the same for the *Theorie der Abelschen Functionen* and for the three short works; for the works of 1863 and 1875
 it also made the German text and the translation anew.
 
-On 24 December 2026 GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text of volume I of the *Vorlesungen* and of the three short works anew ($1.40 and $0.87 over the
-Batch API). Four readers for volume I and two for the short works, Claude Opus 5.6 (Anthropic) at effort high, compared it with the originals sentence by sentence, and Claude Opus 5.6 at effort max entered the
-corrections. The instructions, the first translations and comparisons of both are in [vorlesungen/translation/english_2026-12-24](vorlesungen/translation/english_2026-12-24) and
-[short-works/translation/english_2026-12-24](short-works/translation/english_2026-12-24).
+On 24 December 2026 GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text of volume I of the *Vorlesungen*, of the *Theorie der Abelschen Functionen* and of the three short
+works anew ($1.40, $2.71 and $0.87 over the Batch API). Four, seven and two readers, Claude Opus 5.6 (Anthropic) at effort high, compared it with the originals sentence by sentence, and Claude Opus 5.6 at
+effort max entered the corrections. The instructions, the first translations and comparisons of both are in [vorlesungen/translation/english_2026-12-24](vorlesungen/translation/english_2026-12-24),
+[abelsche-functionen/translation/english_2026-12-24](abelsche-functionen/translation/english_2026-12-24) and [short-works/translation/english_2026-12-24](short-works/translation/english_2026-12-24).
 
 ## Sources
 

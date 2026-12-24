@@ -904,6 +904,8 @@ English	99	expressed by all the $[A_i]$'s can	expressed by \gesperrt{all} the $[
 both	100	I. 1) $a_1+a_2+a_3-a_7-a_8$;  I. 4) $-a_3+a_5-a_9$;  $A_7=-a_1+a_3-a_4-a_5$	$a_1+a_2+a_5-a_7-a_8$;  $-a_3+a_6-a_9$;  $-a_1+a_3-a_4-a_8$	formula	read against the scan; all formulas of the example computed from its table
 German	100	oder liegen auf den Umgängen	oder sie liegen auf den Umgängen	spelling	read against the scan; all formulas of the example computed from its table
 both	101	the numbers V. and VI. missing	V., VI.	misreading	read against the scan; all formulas of the example computed from its table
+German	102	line $(a_{11})$ without full stop	full stop at the end of the line	punctuation	second check of 23 December 2026
+English	102	line $(a_{11})$ without full stop	full stop at the end of the line	punctuation	second check of 23 December 2026
 German	103	je zweier verschiedener Integrale	je zweier verschiedenen Integrale	spelling	read against the scan
 German	103	\sum c_{ik}(a_i)(b_k)=0,	\Sigma c_{ik}(a_i)(b_k)=0,	formula	read against the scan
 English	103	\sum c_{ik}(a_i)(b_k)=0,	\Sigma c_{ik}(a_i)(b_k)=0,	formula	read against the scan
@@ -1949,6 +1951,7 @@ German	194	\[ e^{-\frac12\Sigma\varkappa_h\omega_h}\cdot V=\Sigma A_{r_1r_2\ldot
 English	194	\[ e^{-\frac12\Sigma\varkappa_h\omega_h}\cdot V=\Sigma A_{r_1r_2\ldots r_p}e^{r_1\omega_1+r_2\omega_2\ldots+r_p\omega_p}, \]	\[ \begin{aligned} &\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h+\Sigma r_hq_ka_{hk}}\\ &\qquad=e^{\Sigma q_h\omega_h+\frac12\Sigma q_hq_ka_{hk}}\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h}. \end{aligned} \]	setting	read against the scan
 German	194	&\qquad=e^{\frac12\Sigma q_hq_ka_{hk}}\Sigma A_{r_1r_2\ldots}	&\qquad=e^{\frac12\Sigma q_hq_ka_{hk}}\cdot\Sigma A_{r_1r_2\ldots}	formula	read against the scan
 English	194	&\qquad=e^{\frac12\Sigma q_hq_ka_{hk}}\Sigma A_{r_1r_2\ldots}	&\qquad=e^{\frac12\Sigma q_hq_ka_{hk}}\cdot\Sigma A_{r_1r_2\ldots}	formula	read against the scan
+both	194	\[ \begin{aligned} &\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h+\Sigma r_hq_ka_{hk}}\\ &\qquad=e^{\Sigma q_h\omega_h+\frac12\Sigma q_hq_ka_{hk}}\Sigma A_{r_1r_2\ldots r_p}e^{\Sigma r_h\omega_h}. \end{aligned} \] (the formula of the next paragraph, set twice)	\[ e^{-\frac12\Sigma\varkappa_h\omega_h}\cdot V=\Sigma A_{r_1r_2\ldots r_p}e^{r_1\omega_1+r_2\omega_2\ldots+r_p\omega_p}, \]	formula	comparison of all formulas with machine readings of two copies, 24 December 2026
 English	195	If one now compares the coefficients	If, therefore, one compares the coefficients	wording	read against the scan
 German	195	Durch die obigen Periodicitätsbedingungen	Durch die obigen Periodicitätsbedingungen	setting	read against the scan
 English	195	Thus the preceding periodicity conditions	Thus the preceding periodicity conditions	setting	read against the scan
@@ -2158,6 +2161,7 @@ English	219	Meanwhile, in the present case	However, in the present case	wording	
 German	219	\[ \frac{\left(\dfrac{\varphi}{\psi}\right)_{\xi}} {\left(\dfrac{\varphi}{\psi}\right)_{\eta}} \]	\weq{5}{ \begin{gathered} m_h^{(i)}=\int_{c^{(1)}}^{b^{(i,1)}}du_h+\int_{c^{(2)}}^{b^{(i,2)}}du_h\ldots+\int_{c^{(p)}}^{b^{(i,p)}}du_h.\\ (i=1,2\ldots\varrho,\ h=1,2\ldots p). \end{gathered} }	setting	read against the scan
 English	219	\[ \frac{\left(\dfrac{\varphi}{\psi}\right)_{\xi}} {\left(\dfrac{\varphi}{\psi}\right)_{\eta}} \]	\weq{5}{ \begin{gathered} m_h^{(i)}=\int_{c^{(1)}}^{b^{(i,1)}}du_h+\int_{c^{(2)}}^{b^{(i,2)}}du_h\ldots+\int_{c^{(p)}}^{b^{(i,p)}}du_h.\\ (i=1,2\ldots\varrho,\ h=1,2\ldots p). \end{gathered} }	setting	read against the scan
 English	219	if one draws a curve which touches at each of the points $c$ with multiplicity $\varrho$, and which	if one draws a curve which has $\varrho$-point contact at each of the points $c$, and which	wording	read against the scan
+both	219	formula (5), $m_h^{(i)}=\int_{c^{(1)}}^{b^{(i,1)}}du_h+\int_{c^{(2)}}^{b^{(i,2)}}du_h\ldots+\int_{c^{(p)}}^{b^{(i,p)}}du_h$, set a second time	\[ \frac{\left(\dfrac{\varphi}{\psi}\right)_{\xi}}{\left(\dfrac{\varphi}{\psi}\right)_{\eta}} \]	formula	comparison of all formulas with machine readings of two copies, 24 December 2026
 German	220	\medskip \noindent I. \emph{Der Ausdruck}	I.\enspace \gesperrt{Der Ausdruck}	emphasis	read against the scan
 English	220	\medskip \noindent I. \emph{The expression}	I.\enspace \gesperrt{The expression}	emphasis	read against the scan
 German	220	m_h^{(1)}+m_h^{(2)}+\ldots+m_h^{(\varrho)}=0\qquad(h=1,2\ldots p),	m_h^{(1)}+m_h^{(2)}\ldots+m_h^{(\varrho)}=0\qquad(h=1,2\ldots p),	formula	read against the scan
@@ -2765,6 +2769,7 @@ English	273	II. Let a ray rotate	II.\enspace Let a ray rotate	setting	read again
 English	273	Let a ray rotate about a point of the curve $f=0$, and in each position of it let a curve of order $n-2$ be laid through $n-2$ of its other intersection points, through the $\delta+r$ exceptional points of $f=0$, and through $p+q$ fixed points of $f=0$. It then cuts the curve in another $p+q$ points	letter-spaced	setting	read against the scan
 English	273	The second theorem again replaces a partial	The second theorem again takes the place of a partial	wording	read against the scan
 English	273	order $n-3$	order $(n-3)$	term	read against the scan
+both	273	+\log\frac{\varphi(x^{(1)},x^{(2)}\ldots x^{(p+q)})	-\log\frac{\varphi(x^{(1)},x^{(2)}\ldots x^{(p+q)})	formula	comparison of all formulas with machine readings of two copies, 24 December 2026
 German	274	\[ \frac12 T_{x^{(1)}\gamma^{(1)}}^{(q)}(\alpha^{(1)},\alpha^{21},\alpha^{31}\ldots\alpha^{p+q,1}) \]	\[ \tfrac12\,T_{x^{(1)}\gamma^{(1)}}^{(q)}(\alpha^{(1)},\alpha^{21},\alpha^{31}\ldots\alpha^{p+q,1}) \]	setting	read against the scan
 English	274	\[ \frac12 T_{x^{(1)}\gamma^{(1)}}^{(q)}(\alpha^{(1)},\alpha^{21},\alpha^{31}\ldots\alpha^{p+q,1}) \]	\[ \tfrac12\,T_{x^{(1)}\gamma^{(1)}}^{(q)}(\alpha^{(1)},\alpha^{21},\alpha^{31}\ldots\alpha^{p+q,1}) \]	setting	read against the scan
 German	274	\[ \begin{array}{ll} 1)&\text{wenn }\xi\text{ mit einem der Puncte }x\text{ zusammenfällt;}\\ 2)&\text{wenn die Puncte }x\text{ auf einer Curve }(n-3)^{\mathrm{ter}}\text{ Ordnung liegen,}\\ &\text{welche durch die }\delta+r\text{ übrigen Ausnahmspuncte geht,} \end{array} \]	1) wenn $\xi$ mit einem der Puncte $x$ zusammenfällt; 2) wenn die Puncte $x$ auf einer Curve $(n-3)^{\mathrm{ter}}$ Ordnung liegen, welche durch die $\delta+r$ übrigen Ausnahmspuncte geht,	setting	read against the scan
@@ -3518,5 +3523,3 @@ English	332	which we called the associated normal integrals. Let $I_1,I_2\ldots 
 English	332	\end{aligned} } Then	\end{aligned} } then	wording	read against the scan
 English	333	From the considerations of the tenth section we were able	Now, from the considerations of the tenth section, we were able	wording	read against the scan
 English	333	with the aid of the methods developed in this work.	with the aid of the methods to be developed in this work.	wording	read against the scan
-German	102	line $(a_{11})$ without full stop	full stop at the end of the line	punctuation	second check of 23 December 2026
-English	102	line $(a_{11})$ without full stop	full stop at the end of the line	punctuation	second check of 23 December 2026
