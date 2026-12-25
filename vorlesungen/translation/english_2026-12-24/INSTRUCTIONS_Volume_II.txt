@@ -1,0 +1,289 @@
+(The brief and full instructions with glossary given to Gemini 4 Neon (Google DeepMind) at medium effort across the 25 stretches of the running text, translated from the German alone without the earlier English.)
+
+# Paul Gordan, Vorlesungen über Invariantentheorie II (1887) — German -> English (German ONLY, Tightened 24 Dec Prompt)
+
+1. Read `INSTRUCTIONS.txt` (given in full below) whole. These are the 24 December 2026 instructions (including THE VOICE and the updated glossary with the 10 settled words), and they hold word for word.
+2. Read every original German file named in your task whole before translating a word. A line break inside a paragraph means nothing; each paragraph starts with `[Pxxxx]`.
+3. Write your translation directly with `write_file` (never via shell/bash/python) into the exact output path(s) named in your task (one output file per input file):
+   - Exact wrapper in each output file: `=====BEGIN=====`, every paragraph and footnote (`[Pxxxx]`, `[Pxxxx.N1]`) on its own single line in exact order, `=====END=====`, then `=====NOTES=====` ... `=====END NOTES=====`.
+   - **Strict formula parity:** Copy every inline math span `$ ... $` and `\( ... \)` character for character, exact same count — never split an equation like `$2g=n$` into `$2g$ is $n$` and never add new `$ ... $` spans not in the original. Convert German ordinal suffixes inside math (`\varrho^{\mathrm{ten}}`, `(n-1)^{\mathrm{ten}}`, `n^{\mathrm{ter}}`, etc.) to `\varrho^{\mathrm{th}}`, `(n-1)^{\mathrm{th}}`, `n^{\mathrm{th}}`.
+   - **Strict display punctuation:** Whenever the English sentence needs a comma, semicolon, colon, or period directly after a displayed formula (including when the German display ends in `.,;:`), write that mark right after `{{D#}}` (e.g., `{{D1}},` or `{{D2}}.`) — never leave `{{D#}}` bare where the English sentence needs punctuation.
+   - Preserve every `\Pg{...}`, `\Br{}`, `{{D#}}`, `{{N#}}`, `\GNoteText{...}`, `\emph{...}`, `\textit{...}`, `\textbf{...}`, `\textsc{...}`, `\item`, `\begin{quote}...\end{quote}`, `\begin{enumerate}...\end{enumerate}`, `\begin{itemize}...\end{itemize}`, and quotation marks `„...“` verbatim.
+4. **Mandatory second pass (read aloud without the German):** Read your entire English output from start to finish without looking at the German, as a mathematician opening the book for pleasure. Keep 100% of the author's meaning, quantifiers, and nuance without letting German word order or particle-by-particle fidelity stiffen the English cadence. Express German discourse particles (`doch, ja, freilich, nämlich, natürlich, übrigens, wohl, allerdings, eben, zwar, in der That, ferner, auch, etwa`) through natural English rhythm, word order, and idiomatic connectors rather than clunky insertions. Recast any sentence that still reads like a German calque into natural modern mathematical English while preserving every bit of information. Apply all fixes with `edit_file`.
+
+Known pitfalls in this book to avoid:
+- **Mathematical quantifiers & causal particles:**
+  - Watch `"je zwei"` when two objects carry the *same* index (e.g. `Je zwei Systeme (A^{(k)}) und (B^{(k)})`): that means `"each pair of systems"`, NOT `"any two systems"`. Reserve `"any two"` for genuinely independent pairs.
+  - Never turn explanatory/reminding `die ja ...` into causal `"since ..."` when it states a known property rather than proving the main clause (write `"which of course ..."`).
+  - Keep `"inclusive"` when the German writes `incl.` / `einschliesslich` (`"from the third term onward, inclusive"` or `"starting from and including the third term"`).
+- **Germanisms & stiff academic phrasing:**
+  - Avoid `"the totality of"` for `Gesammtheit` where `"all ... together"` or `"the whole collection of"` reads naturally; avoid `"the respective"` for `jeweilig` (write `"the corresponding"` or `"that goes with it"`); avoid `"Retrospect"` for `Rückblick` (write `"Looking back"`).
+  - Avoid `"the question lies close at hand"` (`liegt nahe`), `"we see ourselves led to"`, `"served to instruct us about"`, `"the first questions we ask ourselves are the questions about"`, `"a general method does not exist"`, `"with this the concept is laid down within its widest limits"`, `"represented by"` where English says `"expressed in terms of"` or `"written as"`, `"accomplish the solution of"`, `"procure"`, `"springs from the fact"`.
+  - Avoid `"has in $x$ the degree"` (write `"has degree ... in $x$"`), `"the proof goes just like that"`, `"let us suppose them chosen"`, `"that one included"`, `"taken into the system"`, `"after the model"` / `"after the pattern"` (write `"on the model"` / `"on the pattern"`).
+  - Avoid `"represented typically"` for `typisch darstellen` (false friend; write `"given a typical representation"` or `"written in typical form"`).
+  - Never write `"convolute"`/`"convoluting"` (always `"convolve"`/`"convolving"`); never write `"transvect ... over"` (always `"transvect ... with"`).
+  - Keep Gordan's distinction between `Grad` (`degree`) and `Ordnung` (`order`, e.g. `"form of the fourth order"` for `Form vierter Ordnung`, not `"quartic form"` unless the German says `biquadratische Form`).
+
+STRICT ISOLATION: Translate from the German input alone; do not consult the earlier English translation.
+When finished, reply in one line: which output file(s), how many paragraphs (including footnotes) in each, and how many places you edited on the read-through.
+
+======== INSTRUCTIONS.txt ========
+
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. The book is the second volume, Binary Forms (Leipzig, Teubner, 1887), of Paul Gordan's Vorlesungen über Invariantentheorie. Georg Kerschensteiner, a young schoolteacher in Nuremberg, wrote it from Gordan's lectures, in a free version of his own; Gordan's ideas and Kerschensteiner's voice are both in it. It develops the symbolic method for binary forms (convolution, polarization, transvection), proves Gordan's theorem that the system of covariants and invariants of a binary form is finite, and works out the forms of degree two to six and what they give for the solution of equations.
+The readers are mathematicians who do not read German. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. A displayed formula stands inside the paragraph as {{D3: \[ ... \]}}: you read it, because the sentence runs through it, and in your answer you write only its mark {{D3}}, at the place where it belongs in the English sentence. Words inside a display are in English already. Words in \text{...} or \hbox{...} inside a formula of the running text are translated there; n^{\text{ten}} is n^{\text{th}}.
+Paragraphs that hold hardly anything but formulas are left out; they have their English. A line in round brackets shows you that English, or the head of a paper: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.
+Marks inside a paragraph: \Pg{235} is the beginning of page 235 of the print, \Br{} the end of a paragraph of the print, {{N1}} the call of a footnote. Each stays exactly once, at the place in the English sentence that corresponds. The text of a footnote follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+[P02.N1] the translation of the footnote, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. What he himself writes in a third language (a motto in Greek, a line of Latin, a French quotation in a German book) stays in that language, letter for letter; give its meaning in the notes, kind quote.
+2. Mathematics in the text ($ ... $ or \( ... \)) is copied character for character, never altered, corrected or modernized, and never turned into words; words never become formulas. Each formula and each mark {{D3}} appears as often as in the original. Its place follows the English sentence. When the English needs a comma, semicolon, colon or period directly after a display, write it after the mark.
+3. Commands. \emph{...} and \textit{...} are what the author stresses, \textbf{...} is bold; they and other commands (\item, \textup{...}, \textsc{...}, \hyperlink{...}{...}, \textsuperscript{8)}) stay around the corresponding English words. Quotation marks are „...“ in the text; write them so. The section sign stays: § 5 is § 5, §§ 4 und 5 is §§ 4 and 5. The ending of an ordinal number after a formula, $n$-te or $(n-1)$ter, is $n$th, $(n-1)$th. A tie (~) before a formula stays where English also joins the word to it.
+4. The author's voice is the heart of the work: see THE VOICE below. "Ich" is "I", "wir" is "we", "man" is whatever he would say today: "one", "you", "we" or a passive. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Euclid, Chebyshev, Gauss, Weierstrass, Möbius); inside titles and quotations they stay as printed. Numbers with a decimal comma get a decimal point. In English a person's theorem is named in the English way: "der Fermatsche Satz" is "Fermat's theorem". "Herr" before a mathematician is "Mr.". Titles of books and papers cited by the author stay in their own language. "S." before a page number is "p.", "Bd." is "vol.", "vgl." is "cf.", "d. h." is "that is" or "i.e.", "z. B." is "for example" or "e.g.".
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "höchstens" at most, "mindestens" at least, "stets und nur dann, wenn" if and only if (always and only when), "nur" only, "je zwei" any two, "beliebig" arbitrary, "ein einziger" a single, "im allgemeinen" in general. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of German and the academic manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: doch, ja, freilich, nämlich, natürlich, übrigens, wohl, allerdings, eben, zwar. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every formula and every mark is there, that negations and conditions are right, and that every sentence that runs through a display reads as correct English from beginning to end.
+
+GLOSSARY
+Absatz -> paragraph
+deltairen -> to deltate   (the author's own word, which he explains in no. 57)
+gleichberechtigt (von Symbolen) -> of equal standing   ("symbols of equal standing")
+$n$-gliedrig -> $n$-rowed
+absolute Invariante -> absolute invariant
+Absolutglied -> constant term
+adjungirte Determinante -> adjoint determinant
+alternirende Function -> alternating function
+Anfangsglied -> leading term
+Anmerkung -> remark   (as a heading "Remark.")
+Apolarität -> apolarity
+Aronhold'scher Process -> Aronhold's process
+associirte Form -> associated form
+asyzygetisch -> asyzygetic
+Aufgabe -> problem
+Auflösung (eines Systemes) -> solution
+Axencoordinaten -> axis coordinates
+Beispiel -> example   (as a heading "Example.")
+benachbartes Glied -> adjacent term
+Beweis -> proof   (as a heading "Proof.")
+Beziehung -> relation
+binäre Form -> binary form
+biquadratische Form -> quartic form
+Bézout'sche Determinante -> Bézout's determinant
+Büschel von Formen -> pencil of forms
+Cayley'sche Methode -> Cayley's method
+Coefficient -> coefficient
+cogrediente Veränderliche -> cogredient variables
+Colonne -> column
+Combinante -> combinant
+Complexion -> complexion
+conjugirt complex -> complex conjugate
+conjugirte quadratische Formen -> conjugate quadratic forms
+Contragredienz -> contragredience
+coordinirte Frage -> question of equal rank
+correspondirende Determinante -> corresponding determinant
+correspondirende Matrices -> corresponding matrices
+Covariante -> covariant
+cubische Form -> cubic form
+cubische Resolvente -> cubic resolvent
+cyclische Vertauschung -> cyclic interchange
+Cyclus -> cycle
+Derangement -> derangement   (the word of the original, his name for a pair of numbers in the wrong order (today: inversion))
+Determinante -> determinant
+Diagonalglied -> diagonal term
+Differentialquotient -> derivative
+Differenzenproduct -> product of differences
+diophantische Gleichung -> Diophantine equation
+Discriminante -> discriminant
+Doppelindex -> double index
+Doppelindices -> double indices
+Doppelverhältniss -> cross-ratio
+Doppelwurzel -> double root
+einfache Vertauschung -> simple interchange
+Element -> element
+Elementarcovariante -> elementary covariant
+Elimination -> elimination
+elliptisches Integral -> elliptic integral
+Endlichkeit des Formensystems -> finiteness of the system of forms
+Entwicklung -> expansion of a determinant; otherwise development, by the sense
+Entwicklung nach Unterdeterminanten -> expansion by subdeterminants
+erste Abgeleitete -> first derivative
+Evectante -> evectant
+Factor erster Art, zweiter Art -> factor of the first kind, of the second kind
+Faltung -> convolution
+Folgerung, Zusatz -> corollary   (in running text also "consequence")
+Form geraden Charakters -> form of even character
+Formensystem -> system of forms
+Functionaldeterminante -> Jacobian
+Fundamentalcombinante -> fundamental combinant
+Fundamentalinvariante -> fundamental invariant
+Fundamentalsatz der Algebra -> fundamental theorem of algebra
+ganze Function -> integral function   (a polynomial; "ganze rationale Function" is "rational integral function")
+gebrochene Function -> fractional function
+gemeinschaftliche Lösung -> common solution
+gemeinschaftliche Wurzel -> common root
+gemeinschaftlicher Theiler, Factor -> common divisor, common factor
+gerade (adverb) -> precisely, just, exactly   (never "even")
+gerade, ungerade Anzahl -> even, odd number
+gerade, ungerade Permutation -> even, odd permutation
+geränderte Determinante -> bordered determinant
+Gewicht -> weight
+Gleichungssystem, System von Gleichungen -> system of equations
+Glied -> term
+Glied einer Polare -> term of a polar
+Glied einer Ueberschiebung -> term of a transvectant
+Grad -> degree
+Grad (einer Function) -> degree   ("vom $n^{ten}$ Grade" of degree $n$)
+Grundform -> ground form
+Grösse -> quantity
+grösster gemeinsamer Factor -> greatest common factor
+grösster gemeinschaftlicher Theiler -> greatest common divisor
+gut geordnet -> well ordered   (of a permutation: in the natural order)
+harmonisch -> harmonic
+Hauptdiagonale -> principal diagonal
+Hauptklasse -> principal class
+Hesse'sche Covariante -> Hessian covariant
+Hilfssatz -> lemma
+hinreichend, nothwendig -> sufficient, necessary
+homogen -> homogeneous
+homogene lineare Gleichungen -> homogeneous linear equations
+Horizontalreihe, Verticalreihe -> row, column
+identisch, identische Relation, Identität -> identical, identical relation, identity   ("verschwindet identisch" vanishes identically)
+identische Lösung -> trivial solution   (the solution in which all unknowns are zero)
+Identitätssatz -> identity theorem
+Ikosaederform -> icosahedral form
+In- und Covarianten -> invariants and covariants
+Invariante -> invariant
+Invariante, schiefe -> skew invariant
+Involution -> involution
+Irrationalität des Octaeders -> octahedral irrationality
+isobar -> isobaric
+isobare Function -> isobaric function
+kanonische Form -> canonical form
+Kettenbruch -> continued fraction
+Klammerfactor -> bracket factor
+Laplace'scher Satz -> Laplace's theorem
+linear unabhängig -> linearly independent
+lineare Transformation -> linear transformation
+linearer Factor -> linear factor
+Matrix -> matrix
+mehrfache Wurzel -> multiple root
+Minor -> minor
+Minor erster, zweiter Ordnung -> first-order, second-order minor   (plural minors)
+Modul -> modulus   (of a substitution: its sign, $\varepsilon_S$)
+Modul der Transformation -> modulus of the transformation
+Modul eines relativ vollständigen Systemes -> modulus of a relatively complete system
+Modulargleichung -> modular equation
+Multiplication von Determinanten -> multiplication of determinants
+Multiplicatorgleichung -> multiplier equation
+Newton'sche Identitäten -> Newton's identities
+Normalform -> normal form
+normirt -> normalized
+Näherungswerth -> convergent   (of a continued fraction)
+Nr. -> no.   ("no. 57")
+Octaederform -> octahedral form
+Omegaprocess -> Omega process
+Ordnung -> order
+Ordnung (einer Determinante, eines Minors) -> order   ("$n$ter Ordnung" of order $n$)
+Paragraph -> section
+Partialdeterminante -> partial determinant
+partielle Differentialgleichung -> partial differential equation
+partieller Differentialquotient -> partial derivative
+Permutation -> permutation
+Polare -> polar
+Polare, gemischte -> mixed polar
+Polarenbildung, Polarenprocess -> polarization
+Polynomialcoefficient -> multinomial coefficient
+Potenzsumme -> power sum
+Primform -> prime form
+Product, symbolisches -> symbolic product
+Productsatz -> product theorem
+Proportionalitätsfactor -> factor of proportionality
+quadratische Form -> quadratic form
+quadratischer, cubischer Factor (von der Vielfachheit) -> double factor, triple factor   (a factor that occurs twice, three times)
+Reciprocitätssatz -> law of reciprocity
+Reducent -> reducent
+reducibel -> reducible
+Reihe -> row or column   ("Reihe" is a row or a column of a determinant ("Horizontalreihe" row, "Verticalreihe" column); elsewhere series or sequence, by the sense)
+Reihe von Veränderlichen -> set of variables
+Reihenentwicklung -> series expansion
+Relation -> relation
+relativ vollständiges System -> relatively complete system
+Resolvente -> resolvent
+Rest -> remainder
+Resultante -> resultant
+Satz, Lehrsatz -> theorem
+schiefsymmetrisch -> skew-symmetric
+Schwesterform -> associated form
+simultane Covariante -> simultaneous covariant
+simultanes System -> simultaneous system
+Strahlencoordinaten -> ray coordinates
+Substitution -> substitution
+Symbolik, symbolische Darstellung -> symbolic representation
+symbolische Methode; Symbolik -> symbolic method; symbolism
+Symbolreihe -> set of symbols
+symmetrische Determinante -> symmetric determinant
+symmetrische Function -> symmetric function
+ternäre Form -> ternary form
+Tetraederform -> tetrahedral form
+Transposition -> transposition
+typische Darstellung -> typical representation
+Ueberschiebung -> transvectant
+Ueberschiebung von $f$ über $g$ -> transvectant of $f$ with $g$   (the verb: to transvect $f$ with $g$; never "over")
+Ueberschiebung von Systemen -> transvection of systems
+Umkehrung der Reihe -> inversion of the series
+unabhängige Veränderliche -> independent variable
+unabhängige, abhängige Variable; Veränderliche -> independent, dependent variable; variable
+Unbekannte -> unknown
+unsymbolisch -> non-symbolic
+Unterdeterminante (Minor) -> subdeterminant (minor)
+Unterdeterminante erster, zweiter, $k$ter Ordnung -> first-order, second-order, $k$th-order subdeterminant
+Verfahren -> procedure
+verschwindet identisch -> vanishes identically
+Vertauschung -> interchange   ("einfache Vertauschung" simple interchange; "vertauschen" to interchange)
+vollständiger Cubus -> perfect cube
+vollständiges Quadrat -> perfect square
+vollständiges System, volles System -> complete system
+Vorzeichen, Zeichen -> sign
+Werth -> value
+Wurzel -> root
+Zeiger, Index -> suffix, index   (plural suffixes, indices)
+Zeile -> row
+zerfallendes Glied -> decomposable term
+zuordnen -> assign
+Zusammensetzung, Product zweier Substitutionen -> composition, product of two substitutions

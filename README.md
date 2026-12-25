@@ -12,13 +12,13 @@ On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02
 | A. Clebsch and P. Gordan, *Theorie der Abelschen Functionen* (Leipzig: Teubner, 1866) | [German PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_German.tex) | [PDF](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) · [LaTeX](abelsche-functionen/tex/Clebsch_Gordan_Abelsche_Functionen_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](abelsche-functionen/translation/english_2026-12-24/Clebsch_Gordan_Before_and_After.pdf)). [German–English reader](abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](abelsche-functionen/reader)) |
 | *Über das Formensystem binaerer Formen* (Leipzig: Teubner, 1875) | [German PDF](formensystem/pdf/Gordan_Formensystem_German.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_German.tex) | [PDF](formensystem/pdf/Gordan_Formensystem_English.pdf) · [LaTeX](formensystem/tex/Gordan_Formensystem_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](short-works/translation/english_2026-12-24/Gordan_Three_Short_Works_Before_and_After.pdf)). [The same reader](short-works/pdf/Gordan_Three_Short_Works_Reader.pdf) with glossaries, notation and list of misprints ([LaTeX](short-works/reader)) |
 | *Vorlesungen über Invariantentheorie*, ed. G. Kerschensteiner, vol. I, *Determinanten* (1885) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_I_English.tex) | complete; both languages read whole against the print in December 2026; new English since 24 December ([before and after](vorlesungen/translation/english_2026-12-24/Gordan_Band_I_Before_and_After.pdf)). [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_I)) |
-| *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_English.tex) | complete; both languages read whole against the print in December 2026. [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_II)) |
+| *Vorlesungen über Invariantentheorie*, vol. II, *Binäre Formen* (1887) | [German PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_German.tex) | [PDF](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) · [LaTeX](vorlesungen/tex/Gordan_Vorlesungen_Band_II_English.tex) | complete; both languages read whole against the print in December 2026; new English since 25 December ([before and after](vorlesungen/translation/english_2026-12-24/Gordan_Band_II_Before_and_After.pdf)). [German–English reader](vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf) with glossary, notation and list of misprints ([LaTeX](vorlesungen/reader/volume_II)) |
 
 Each PDF has its LaTeX source beside it in the table.
 
 The English of the *Vorlesungen* was completed in November 2026; how it was made, and the records of that run, are in
 [vorlesungen/translation/english_2026-11](vorlesungen/translation/english_2026-11). The running text of volume I was translated anew on
-24 December 2026: [how, and the first translation](vorlesungen/translation/english_2026-12-24). The earlier files
+24 December 2026, and that of volume II on 25 December 2026: [how, and the first translations](vorlesungen/translation/english_2026-12-24). The earlier files
 `Gordan_Vorlesungen_Band_I_pp001-028_English` and `_German` (the first 28 pages of the scan: the front matter and printed
 pages 1–14) stay in place for existing links; the complete volumes contain them.
 
@@ -51,15 +51,15 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
 - ***Vorlesungen über Invariantentheorie*.** Both volumes are complete in German and English, with title page, preface, table of contents
   and the publisher's pages.
   - Both volumes were read whole in December 2026: the German against the scan, doubtful places also with a second copy, and the English
-    against the German. No place is left in doubt. The changes are listed in the [proofreading record](vorlesungen/proofreading).
-  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 264 for volume I and 451 for
+    against the German. No place is left in doubt. The running text of volume I was translated anew on 24 December 2026 and compared with the German by four readers, and that of volume II was translated anew on 25 December 2026 and compared with the German by six readers: [how, and the first translations](vorlesungen/translation/english_2026-12-24). The changes are listed in the [proofreading record](vorlesungen/proofreading).
+  - Misprints of the print are kept in the text. The appendices of the two German–English readers list them, 264 for volume I and 503 for
     volume II, with the reading that the context requires.
   - The formulas of the two languages were compared one by one by a script. They are the same; only words and ordinal numbers inside
-    formulas differ.
+    formulas and the closing punctuation required by the English sentence differ.
   - On 23 December 2026 the formulas of 112 pages, twenty from each of the three large volumes and the whole *Formensystem*, were compared with a second machine
     reading of the scans. All 1,198 differences were decided on the scan, and no formula was wrong on these pages. On 24 December the formulas of both volumes of the *Vorlesungen* and of the three short works were
     compared as a whole with machine readings of the scans, in every sign and every larger gap; no formula was wrong.
-  - The footnotes of the English that begin "Translator's note" (222 in volume I, 433 in volume II) say how to read a misprint or a slip of
+  - The footnotes of the English that begin "Translator's note" (222 in volume I, 475 in volume II) say how to read a misprint or a slip of
     the print. Each of them was checked in December 2026.
   - Formulas are set at normal size, and wide ones are broken at a sign. The figure on p. 6 of volume I and the closing ornaments are
     redrawn; the printer's device of the title pages is not reproduced.
@@ -69,6 +69,8 @@ pages 1–14) stay in place for existing links; the complete volumes contain the
 
 ## How it was made
 
+Generated under the coordination of Floris Alderliefste.
+
 The complete German transcriptions of both volumes of the *Vorlesungen* were made by Claude (Anthropic) in August
 2026: Claude Sonnet 5 agents at effort max (the user's default then) in Claude Code workflows, one printed page per agent. The second transcription of volume
 II, pages 1–192, used for the collation, and the first draft of its front matter were made with OpenAI models in ChatGPT (August 2026, at reasoning effort ultra); the disagreements and the front matter were checked against the scan by Claude Opus 5.5 (Anthropic) agents at effort max on
@@ -77,7 +79,7 @@ front matter and printed pages 1–14), were transcribed from scans, and transla
 and Codex, before 24 October 2026, at reasoning effort ultra). The spot check and corrections of 27 October 2026
 were made by Claude Opus 5.5 (Anthropic) at effort max.
 
-The rest of the English of the *Vorlesungen* (volume I from printed page 15, and all of volume II) was AI-translated by
+The rest of the first English of the *Vorlesungen* (volume I from printed page 15, and all of volume II) was AI-translated by
 GPT-6.2 Sol (OpenAI) at reasoning effort max (OpenAI Batch API) on 26 November 2026, from the German LaTeX, in 58 parts
 of about ten printed pages, with a glossary after Grace and Young, *The Algebra of Invariants* (1903), and the
 earlier English as a style model. The checks, the joins between the parts and the assembly of the two volumes were
@@ -90,7 +92,9 @@ it also made the German text and the translation anew.
 
 On 24 December 2026 GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text of volume I of the *Vorlesungen*, of the *Theorie der Abelschen Functionen* and of the three short
 works anew ($1.40, $2.71 and $0.87 over the Batch API). Four, seven and two readers, Claude Opus 5.6 (Anthropic) at effort high, compared it with the originals sentence by sentence, and Claude Opus 5.6 at
-effort max entered the corrections. The instructions, the first translations and comparisons of both are in [vorlesungen/translation/english_2026-12-24](vorlesungen/translation/english_2026-12-24),
+effort max entered the corrections.
+
+On 25 December 2026 Gemini 4 Neon (Google DeepMind) at medium effort translated the running text of volume II of the *Vorlesungen* (1,273 prose paragraphs, 63,944 German words, preface included) anew from the German alone. Six readers on Gemini 4 Carbon (Google DeepMind) at high effort compared the entire new English sentence by sentence with the German (catching 39 of 42 planted mistakes), and Gemini 4 Carbon at high effort entered the corrections and six additional scan-verified misprints of 1887 (joining 46 additional misprints and 31 calculation-checked notes prepared by Claude Opus 5.6 at effort max on 24 December, for 503 listed misprints and 475 translator's notes in all). Headings, the table of contents and two passages around tables (pp. 212 and 322) are by Claude Opus 5.6 (Anthropic) at effort max. The instructions, the first translations and comparisons of both are in [vorlesungen/translation/english_2026-12-24](vorlesungen/translation/english_2026-12-24),
 [abelsche-functionen/translation/english_2026-12-24](abelsche-functionen/translation/english_2026-12-24) and [short-works/translation/english_2026-12-24](short-works/translation/english_2026-12-24).
 
 ## Sources
