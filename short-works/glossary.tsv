@@ -1,0 +1,93 @@
+number	original	English	page of the print	works in English, remarks
+1	aequator	equator	1	Clarke, p. 103
+2	Azimut	azimuth	3	Clarke, p. 125
+3	brevissima (linea)	shortest (line)	11	Bolza, p. 10 (relative minimum)
+4	dignitas	power	10	Chrystal, p. 148 (power series)
+5	excentricitas	eccentricity	2	Clarke, p. 103
+6	extensio	extension (arc length)	3	Clarke, p. 125 (length of a curve)
+7	functio \(\Theta\)	\(\Theta\)-function	24	Cayley, arts. 200–202, pp. 149–150
+8	functio elliptica	elliptic function	23	Cayley, arts. 18–27, pp. 8–13
+9	integrale ellipticum	elliptic integral	23	Cayley, arts. 1–11, pp. 1–5
+10	latitudo	latitude	1	Clarke, p. 103
+11	latitudo reducta	reduced latitude	2	Clarke, p. 103
+12	linea geodetica	geodesic line; geodesic	4	Clarke, ch. VI, pp. 124–125
+13	longitudo	longitude	1	Clarke, p. 125
+14	membrum	term	36	Chrystal, p. 114 (terms of a series)
+15	meridianus	meridian	1	Clarke, p. 103
+16	methodus infinite parvorum	method of infinitesimals	[42]	Chrystal, § 24, p. 92 (infinitely small terms)
+17	normalis	normal	1	Clarke, p. 103
+18	omnium brevissima	shortest of all	11	Bolza, p. 10 (absolute minimum)
+19	parallelus	parallel	1	Clarke, p. 132 (parallel of latitude)
+20	per se variabilis	independent variable	23	Bolza, p. 1
+21	periodus	period	8	Cayley, arts. 26, 27, p. 12
+22	praecipiter convergens	rapidly convergent	26	Chrystal, p. 115
+23	quadratum integrum	complete square	12	Bolza, p. 78
+24	quantitas minima	infinitely small quantity; very small quantity	16	Chrystal, § 24, p. 92
+25	quotiens differentialium	derivative	13	Forsyth, p. 14
+26	series inversa	inverted series	9	Chrystal, ch. XXX, § 18, p. 373 (reversion of series)
+27	sphaerois	spheroid	1	Clarke, p. 103 (ellipsoid of revolution)
+28	terminus	terminus	15	Bolza, § 15, p. 60 (conjugate point)
+29	theorema binomicum	binomial theorem	8	Chrystal, ch. XXVII, § 1, p. 186
+30	uniter aptus	single-valued	9	Forsyth, p. 15 (uniform)
+31	variatio	variation	12	Bolza, p. 14
+32	\(\Theta\) Funktion	\(\Theta\)-function	1863, p. 3	Cayley, arts. 383–387, pp. 291–297
+33	adjungiren	adjoin	1875, p. 15	Grace and Young, § 144, p. 169
+34	Aggregat symbolischer Producte	aggregate of symbolic products	1875, p. 3	Grace and Young, § 17, p. 14
+35	Argument	argument	1863, p. 3	Cayley, arts. 32–34, p. 14
+36	biquadratische Form	quartic form	1875, p. 34	Grace and Young, § 89, p. 91
+37	Combinante	combinant	1875, p. 48	Grace and Young, § 250, p. 314
+38	Connex	connex	1875, p. 49	Klein, § 9, at the end
+39	Covariante	covariant	1875, p. 4	Grace and Young, § 11, p. 8
+40	Differentialquotient	derivative	1875, p. 47	Grace and Young, § 15, p. 13 (differential coefficient)
+41	diophantische Gleichung	Diophantine equation	1875, p. 49	Grace and Young, § 96, p. 102
+42	Doppel-Reihe	double series	1863, p. 5	Chrystal, ch. XXVI, § 31, p. 171
+43	Ebenen-Coordinaten	plane coordinates	1875, p. 49	Bôcher, § 34, p. 107
+44	Elementar-Covariante	elementary covariant	1875, p. 7	Grace and Young, § 52, p. 53 (the transvectants in Gordan’s series)
+45	Endlichkeit des Formensystems	finiteness of the system of forms	1875, p. 1	Grace and Young, § 108, p. 118 (Gordan’s theorem)
+46	Faltung	convolution	1875, p. 3	Grace and Young, § 42, p. 40
+47	Formensystem	system of forms	1875, p. 1	Grace and Young, § 83, p. 85 (complete systems)
+48	Functionaldeterminante	Jacobian	1875, p. 21	Grace and Young, § 77, p. 77
+49	ganze Function	integral function	1875, p. 16	Bôcher, ch. I, art. 1, p. 1
+50	ganzzahlig	integral, integer	1863, p. 5	Mathews, art. 1, p. 1 (whole numbers, integers)
+51	Gauß’sche Reihe	Gaussian series (quadratic Gauss sum)	1863, p. 14	Mathews, art. 184, p. 201 (Gauss’s sums)
+52	Geometrie der Lage	geometry of position	1863, p. [22]	Reye, Introduction, p. 1
+53	Glied einer Ueberschiebung	term of a transvectant	1875, p. 5	Grace and Young, § 49, p. 47
+54	Grad	degree (in the variables)	1875, p. 3	Grace and Young, § 12, p. 9 (order)
+55	Grundform	ground form	1875, p. 1	Grace and Young, § 58, p. 61
+56	Hesse’sche Form	Hessian form	1875, p. 45	Grace and Young, § 3, p. 3; § 20, p. 16
+57	identische Covariante	identical covariant	1875, p. 46	Grace and Young, p. 255 (identical invariant form)
+58	Invariante	invariant	1875, p. 3	Grace and Young, § 9, p. 7
+59	irreducibel	irreducible	1875, p. 42	Grace and Young, § 83, p. 85
+60	Kettenbruch	continued fraction	1863, p. 9	Chrystal, ch. XXXII, § 1, p. 423
+61	Klammerfactor	bracket factor	1875, p. 3	Grace and Young, § 17, p. 14 (factors of the type \((\alpha\beta)\))
+62	linearer Complex	linear complex	1875, p. 46	Grace and Young, p. 242
+63	Linien-Coordinaten	line coordinates	1875, p. 47	Grace and Young, p. 254
+64	Modul	absolute value	1863, p. 7	Harkness and Morley, § 2, p. 2
+65	Modulus	modulus	1863, p. 3	Harkness and Morley, § 224, p. 343 (moduli of a theta-function)
+66	Multiplum	multiple	1863, p. 14	Mathews, p. 2
+67	neuere Geometrie	newer geometry	1863, p. [22]	Reye, p. 9 (modern geometry)
+68	niedere Ueberschiebung	lower transvectant	1875, p. 10	Grace and Young, § 48, p. 46 (transvectants of lower index)
+69	Normalform	normal form	1875, p. 47	Elliott, art. 195, p. 260 (canonical form)
+70	Ordnung	order (in the coefficients)	1875, p. 3	Grace and Young, § 12, p. 9 (degree)
+71	partielle Differentialgleichung	partial differential equation	1863, p. [21]	Cayley, ch. IX, p. 226
+72	Polare	polar	1875, p. 5	Grace and Young, § 15, p. 12
+73	Polarenprocess	process of polarization	1875, p. 4	Grace and Young, § 43, p. 41 (polars)
+74	Punkt-Coordinaten	point coordinates	1875, p. 46	Grace and Young, p. 254
+75	reducibel	reducible	1875, p. 21	Grace and Young, § 98, p. 107
+76	reducirender Factor	reducing factor	1875, p. 22	Grace and Young, § 97, p. 103 (reducibility)
+77	reeller Theil	real part	1863, p. 3	Harkness and Morley, p. 342
+78	Reihe von Variabeln	set of variables	1875, p. 4	Grace and Young, § 38, p. 36
+79	Reihenentwickelung	series expansion	1875, p. 2	Grace and Young, § 52, p. 53 (Gordan’s series)
+80	simultane Bildung	simultaneous formation	1875, p. 5	Grace and Young, § 41, p. 40
+81	Stufe	grade	1875, p. 3	Grace and Young, § 61, p. 62
+82	symbolische Darstellung	symbolic representation	1875, p. 2	Grace and Young, § 13, p. 9
+83	symbolisches Product	symbolic product	1875, p. 3	Grace and Young, § 18, p. 14
+84	synektische Funktion	synectic function	1863, p. 3	Forsyth, p. 15
+85	ternäre Form	ternary form	1875, p. 46	Grace and Young, § 199, p. 246
+86	Ueberschiebung	transvectant; transvection	1875, p. 5	Grace and Young, § 48, p. 46
+87	Unterdeterminante	subdeterminant	1875, p. 46	Scott, § 1, p. 28 (minor)
+88	Variationsrechnung	calculus of variations	1863, p. [21]	Bolza, ch. I, p. 1
+89	volles System	full system	1875, p. 15	Grace and Young, § 83, p. 85 (complete system)
+90	vollständiges System	complete system	1875, p. 15	Grace and Young, § 101, p. 109
+91	Zahlentheorie	theory of numbers	1863, p. [21]	Mathews, p. 1
+92	zerfallendes Glied	decomposable term	1875, p. 18	Grace and Young, § 98, p. 107 (reducible term)

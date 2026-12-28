@@ -1,0 +1,76 @@
+number	original	English	page of the print	works in English, remarks
+1	Absolutglied	constant term	117	Burnside and Panton, Introduction, p. 2 (absolute term)
+2	adjungirte Determinante	adjoint determinant	88	Bôcher, § 11, p. 30
+3	alternirende Function	alternating function	121	Scott, ch. XII, art. 1, p. 149
+4	Axencoordinaten	axis coordinates	100	Bôcher, § 35, pp. 110–111 (line-coordinates in space)
+5	Bézout’sche Determinante	Bézout’s determinant	158	Scott, ch. XI, arts. 15–16, pp. 141–142
+6	binäre Form	binary form	V	Grace and Young, ch. I, art. 4, p. 3
+7	Cayley’sche Methode	Cayley’s method	158	Salmon, art. 87, p. 83
+8	Colonne	column	18	Burnside and Panton, art. 107, p. 232
+9	Complexion	complexion	1	Scott, ch. II, art. 2, p. 9 (arrangement)
+10	conjugirt complex	complex conjugate	172	Dickson, ch. II, p. 22
+11	correspondirende Determinante	corresponding determinant	55	Bôcher, § 7, Definition 5, p. 23 (algebraic complement)
+12	correspondirende Matrices	corresponding matrices	94	Bôcher, § 18, pp. 49–50 (equations and a fundamental system of their solutions)
+13	cyclische Vertauschung	cyclic interchange	28	Scott, ch. II, arts. 5–7, pp. 11–12 (cyclical permutation)
+14	Cyclus	cycle	5	Netto, ch. II, p. 19
+15	Derangement	derangement (inversion)	1	Scott, ch. II, art. 1, p. 8 (inversion)
+16	Determinante	determinant	17	Scott, ch. II, art. 8, p. 13
+17	Diagonalglied	diagonal term	23	Scott, ch. II, art. 8, p. 13 (leading term)
+18	Differenzenproduct	product of differences	4	Scott, ch. II, art. 4, p. 11
+19	diophantische Gleichung	Diophantine equation	196	Chrystal, ch. XXXII, § 10, p. 473
+20	Discriminante	discriminant	185	Burnside and Panton, art. 147, p. 331
+21	Doppelindex	double index	15	Scott, ch. II, art. 8, p. 13 (double suffixes)
+22	Doppelwurzel	double root	191	Dickson, ch. I, § 7, p. 8
+23	einfache Vertauschung	simple interchange	5	Scott, ch. II, arts. 2 and 5, pp. 9, 12
+24	Element	element	19	Scott, ch. II, art. 8, p. 13
+25	Elimination	elimination	108	Burnside and Panton, art. 140, p. 318
+26	Entwicklung nach Unterdeterminanten	expansion by subdeterminants	35	Dickson, ch. XI, § 4, p. 130
+27	erste Abgeleitete	first derivative	190	Burnside and Panton, art. 6, p. 8 (derived function)
+28	Formensystem	system of forms	V	Grace and Young, ch. VI, art. 95, p. 101 (complete system)
+29	Functionaldeterminante	Jacobian (functional determinant)	120	Salmon, art. 88, p. 84
+30	Fundamentalsatz der Algebra	fundamental theorem of algebra	166	Dickson, ch. V, p. 47
+31	ganze Function	integral function	102	Burnside and Panton, Introduction, p. 1
+32	gemeinschaftliche Wurzel	common root	175	Burnside and Panton, art. 148, p. 333
+33	geränderte Determinante	bordered determinant	72	Bôcher, § 10, p. 28
+34	Gewicht	weight	148	Salmon, art. 56, p. 58
+35	Glied	term	18	Scott, ch. II, art. 8, p. 13
+36	grösster gemeinsamer Factor	greatest common factor	131	Bôcher, § 66, p. 188 (greatest common divisor)
+37	gut geordnet	well ordered	1	Scott, ch. II, art. 1, p. 8 (natural order)
+38	Hauptdiagonale	principal diagonal	31	Scott, ch. II, art. 8, p. 13
+39	Hauptklasse	principal class	5	Scott, ch. II, art. 1, p. 8 (the two classes of permutations)
+40	homogene lineare Gleichungen	homogeneous linear equations	101	Bôcher, § 17, p. 47
+41	identische Lösung	trivial solution	101	Bôcher, § 17, Theorem 3, p. 47
+42	Invariante	invariant	153	Grace and Young, ch. I, art. 9, p. 7
+43	isobare Function	isobaric function	148	Bôcher, § 79, p. 222
+44	Kettenbruch	continued fraction	133	Chrystal, ch. XXXII, § 1, p. 423
+45	Laplace’scher Satz	Laplace’s theorem	74	Scott, ch. IV, art. 5, pp. 30–32
+46	linear unabhängig	linearly independent	114	Bôcher, § 12, Definition 2, p. 35
+47	linearer Factor	linear factor	167	Dickson, ch. VI, § 1, p. 55
+48	Matrix	matrix	18	Bôcher, § 7, Definition 1, p. 20
+49	Modul	modulus (sign of a substitution)	15	Scott, ch. II, art. 4, p. 11 (sign of an arrangement)
+50	Multiplication von Determinanten	multiplication of determinants	73	Bôcher, § 9, p. 26
+51	Näherungswerth	convergent	133	Chrystal, ch. XXXII, § 6, p. 431
+52	Newton’sche Identitäten	Newton’s identities	178	Dickson, ch. VII, § 5, p. 70 (Newton’s formulæ)
+53	\(n\)-gliedrig	\(n\)-rowed	19	Bôcher, § 7, p. 22 (\(r\)-rowed determinant)
+54	Partialdeterminante	partial determinant	48	Scott, ch. IV, art. 1, p. 28 (minor)
+55	partieller Differentialquotient	partial derivative	120	Burnside and Panton, art. 147, p. 331 (differential coefficient)
+56	Permutation	permutation	1	Scott, ch. II, art. 1, p. 8
+57	Potenzsumme	power sum	178	Dickson, ch. VII, § 5, p. 69
+58	Proportionalitätsfactor	factor of proportionality	99	Bôcher, § 12, p. 34 (proportional sets of constants)
+59	Reihe	row or column	26	Burnside and Panton, art. 107, p. 232 (line)
+60	Rest	remainder	131	Bôcher, § 66, pp. 188–189
+61	Resultante	resultant	102	Burnside and Panton, art. 140, p. 318
+62	schiefsymmetrisch	skew-symmetric	78	Scott, ch. VIII, art. 4, p. 90
+63	Strahlencoordinaten	ray coordinates	100	Bôcher, § 35, pp. 110–111 (line-coordinates in space)
+64	Substitution	substitution	3	Netto, ch. I, § 13, p. 12
+65	symbolische Methode; Symbolik	symbolism	V	Grace and Young, ch. I, p. 1 (symbolical notation)
+66	symmetrische Determinante	symmetric determinant	78	Scott, ch. VIII, art. 1, p. 88
+67	symmetrische Function	symmetric function	176	Dickson, ch. VII, § 1, p. 63
+68	ternäre Form	ternary form	VI	Grace and Young, ch. I, art. 4, p. 3
+69	Transposition	transposition	23	Bôcher, § 7, Definition 2 and note, p. 21
+70	unabhängige Veränderliche	independent variable	120	Dickson, ch. VII, § 1, p. 63
+71	Unterdeterminante (Minor)	subdeterminant (minor)	31	Dickson, ch. XI, § 3, p. 129
+72	verschwindet identisch	vanishes identically	38	Bôcher, § 1, p. 3
+73	Vertauschung	interchange	10	Scott, ch. II, art. 3, p. 10
+74	Wurzel	root	176	Burnside and Panton, Introduction, p. 2
+75	Zeile	row	18	Burnside and Panton, art. 107, p. 232

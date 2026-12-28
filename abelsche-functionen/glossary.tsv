@@ -1,0 +1,78 @@
+number	original	English	page of the print	works in English, remarks
+1	\(\Theta\)function	\(\Theta\)-function	198	Baker, ch. X, p. 246
+2	\(\Theta\)quotient	\(\Theta\)-quotient	248	Baker, p. 310 (quotient of theta functions)
+3	\(\varrho\) punctige Berührung	\(\varrho\)-point contact	219	Salmon, p. 33
+4	Abel’sche Function	Abelian function	139	Harkness and Morley, p. 280
+5	Abel’sches Theorem	Abel’s theorem	44	Baker, ch. VIII, p. 207
+6	algebraische Curve	algebraic curve	1	Salmon, p. 112
+7	algebraische Function	algebraic function	124	Harkness and Morley, ch. IV, p. 127
+8	allgemeine Theilung	general division	231	Cayley, ch. X, p. 251 (division of the complete functions)
+9	alternirende Function	alternating function	202	Dickson, p. 18
+10	Argument	argument	114	Baker, p. 17
+11	Ausnahmspunct	exceptional point	15	Baker, p. 114 (double point or cusp)
+12	Berührungscurve	contact curve	164	Baker, p. 381
+13	Berührungspunct	point of contact	11	Salmon, p. 32
+14	Büschel	pencil	67	Bôcher, p. 163
+15	Constante, willkürliche	arbitrary constant	107	Salmon, p. 17
+16	Curve \(n^{\mathrm{ter}}\) Ordnung	curve of order \(n\)	1	Baker, p. 143
+17	Cyclus	cycle	83	Forsyth, p. 360 (cycle of loops)
+18	Differentialquotient	derivative	123	Forsyth, p. 14
+19	Doppelpunct	double point	11	Salmon, p. 24
+20	Doppeltangente	bitangent	53	Baker, p. 381
+21	Doppelverhältniss	cross-ratio	73	Bôcher, p. 103
+22	Dreieckscoordinaten	triangular coordinates	1	Salmon, p. 2 (trilinear coordinates)
+23	eindeutige Transformation	one-to-one transformation	53	Baker, p. 11 (birational transformation)
+24	Fundamentalpunct	fundamental point	83	Forsyth, p. 360 (fundamental loop)
+25	ganze Function	integral function	9	Harkness and Morley, p. 9
+26	gebrochene Linie	broken line	85	Harkness and Morley, p. 155 (broken path)
+27	gerade Function	even function	263	Baker, p. 251
+28	Grundpunct	base point	67	Baker, p. 152 (fixed point)
+29	halber Periodicitätsmodul	half periodicity modulus	154	Baker, p. 251 (half period)
+30	homogene Function	homogeneous function	2	Bôcher, p. 4
+31	Hülfssatz	auxiliary theorem	60	Forsyth, p. 21 (lemma)
+32	Integral dritter Gattung	integral of the third kind	19	Forsyth, p. 400
+33	Integral erster Gattung	integral of the first kind	17	Forsyth, p. 394
+34	Integral zweiter Gattung	integral of the second kind	27	Forsyth, p. 396
+35	Integralsumme	sum of integrals	36	Baker, p. 210 (statement of Abel’s theorem)
+36	Integrationsweg	path of integration	89	Forsyth, p. 18
+37	Jacobi’sches Umkehrproblem	Jacobi’s inversion problem	136	Baker, ch. IX, p. 235
+38	kanonische Determinante	canonical determinant	301	Baker, p. 539 (linear transformation)
+39	Kegelschnitt	conic	79	Salmon, p. 12
+40	monodrome Function	monodromic function	187	Forsyth, p. 15
+41	Monodromie	monodromy	181	Klein, p. 181
+42	Multiplication	multiplication	230	Baker, p. 527
+43	Normalcurve	normal curve	63	Baker, p. 91 (canonical equation)
+44	Normalintegral	normal integral	20	Baker, p. 15
+45	Parameter	parameter	112	Baker, p. 17
+46	Periode	period	94	Forsyth, p. 198
+47	Periodensystem	period system	236	Baker, p. 571 (system of periods)
+48	Periodicitätsmodul	periodicity modulus	89	Forsyth, p. 377 (modulus of periodicity)
+49	Polare	polar	10	Salmon, p. 50
+50	primitive Wurzel	primitive root	246	Dickson, p. 32
+51	Primzahl	prime number	241	Dickson, p. 22
+52	Punctsystem	system of points	170	Baker, p. 134 (set of places)
+53	rationale Function	rational function	5	Harkness and Morley, p. 9
+54	reciproke Curve	reciprocal curve	53	Salmon, p. 54
+55	Reihenentwicklung	series expansion	193	Harkness and Morley, p. 93
+56	Resultante	resultant	36	Bôcher, p. 95
+57	Rückkehrpunct	cusp	10	Salmon, p. 25
+58	Schleife	loop	82	Forsyth, p. 153
+59	Schnittpunct	intersection point	34	Salmon, p. 20 (point of intersection)
+60	specielle Theilung	special division	235	Cayley, ch. X, p. 251 (division of the complete functions)
+61	symmetrische Function	symmetric function	37	Dickson, p. 5
+62	synektische Function	synectic function	182	Forsyth, p. 15
+63	Tangente	tangent	11	Salmon, p. 24
+64	Transcendente	transcendent	138	Forsyth, p. 455 (Abelian transcendents)
+65	überschlagene Determinante	skew-symmetric determinant	97	Scott, p. 90 (skew symmetrical)
+66	Umgang	circuit	82	Forsyth, p. 327
+67	Umkehrung	converse	216	Baker, p. 222
+68	Unstetigkeitspunct	point of discontinuity	19	Forsyth, p. 16 (infinity)
+69	Unterdeterminante	subdeterminant	22	Scott, p. 28 (minor)
+70	Verschwinden der \(\Theta\)function	vanishing of the \(\Theta\)-function	206	Baker, p. 258
+71	Vertauschung von Parameter und Argument	interchange of parameter and argument	117	Baker, p. 17
+72	Verzweigungspunct	branch point	80	Forsyth, p. 15
+73	Wendepunct	point of inflexion	72	Salmon, p. 33
+74	Werthsystem	system of values	182	Harkness and Morley, p. 275
+75	Wurzelgrösse	radical	240	Dickson, p. 31
+76	Zahl \(p\)	number \(p\)	52	Baker, p. 7 (deficiency)
+77	Zweig	branch	274	Forsyth, p. 15

@@ -1,0 +1,91 @@
+number	original	English	page of the print	works in English, remarks
+1	absolute Invariante	absolute invariant	202	Elliott, art. 29, p. 40
+2	Anfangsglied	leading term	358	Grace and Young, § 32, p. 28 (leading coefficient of a covariant)
+3	Apolarität	apolarity	301	Grace and Young, § 177, p. 213
+4	Aronhold’scher Process	Aronhold’s process	60	Grace and Young, § 35, pp. 31–32 (Aronhold operator)
+5	associirte Form	associated form	358	Grace and Young, § 131, p. 148
+6	asyzygetisch	asyzygetic	93	Elliott, art. 133, p. 165
+7	benachbartes Glied	adjacent term	12	Grace and Young, § 46, p. 44
+8	binäre Form	binary form	1	Grace and Young, § 4, p. 3
+9	biquadratische Form	quartic form	182	Grace and Young, § 89, p. 91
+10	Büschel von Formen	pencil of forms	157	Bôcher, art. 57, p. 165
+11	cogrediente Veränderliche	cogredient variables	4	Grace and Young, § 38, p. 36
+12	Combinante	combinant	70	Grace and Young, § 250, p. 314
+13	conjugirte quadratische Formen	conjugate quadratic forms	156	Grace and Young, § 161, p. 192 (harmonic pairs of points)
+14	Contragredienz	contragredience	4	Grace and Young, § 38, p. 36
+15	Covariante	covariant	6	Grace and Young, § 11, p. 8
+16	cubische Form	cubic form	167	Grace and Young, § 88, p. 89
+17	cubische Resolvente	cubic resolvent	189	Burnside and Panton, art. 61, p. 120 (reducing cubic)
+18	Discriminante	discriminant	138	Grace and Young, § 85, p. 86
+19	Doppelverhältniss	cross-ratio	203	Grace and Young, § 157, p. 186
+20	Elementarcovariante	elementary covariant	80	Grace and Young, § 52, p. 53 (the transvectants in Gordan’s series)
+21	elliptisches Integral	elliptic integral	318	Cayley, ch. I, arts. 1–11, pp. 1–5
+22	Endlichkeit des Formensystems	finiteness of the system of forms	231	Grace and Young, § 108, p. 118 (Gordan’s theorem)
+23	Evectante	evectant	127	Salmon, art. 134, p. 122
+24	Factor erster Art, zweiter Art	factor of the first kind, of the second kind	6	Grace and Young, § 20, p. 17 (factors of the types \(\alpha_x\) and \((\alpha\beta)\))
+25	Faltung	convolution	10	Grace and Young, § 42, p. 40
+26	Form geraden Charakters	form of even character	9	Elliott, art. 95, p. 117 (invariants of even weight)
+27	Formensystem	system of forms	173	Grace and Young, § 83, p. 85 (complete systems)
+28	Functionaldeterminante	Jacobian	50	Grace and Young, § 77, p. 77
+29	Fundamentalcombinante	fundamental combinant	72	Grace and Young, § 250, pp. 314–315
+30	Fundamentalinvariante	fundamental invariant	191	Grace and Young, § 83, p. 85 (irreducible invariants)
+31	ganze Function	integral function	8	Bôcher, ch. I, art. 1, p. 1
+32	gebrochene Function	fractional function	355	Grace and Young, § 131, p. 150 (associated forms)
+33	Gewicht	weight	6	Grace and Young, § 31, p. 28
+34	Glied einer Polare	term of a polar	25	Grace and Young, § 45, p. 43
+35	Glied einer Ueberschiebung	term of a transvectant	40	Grace and Young, § 49, p. 47
+36	Grad	degree	9	Grace and Young, § 12, p. 9
+37	Grundform	ground form	129	Grace and Young, § 58, p. 61
+38	harmonisch	harmonic	307	Grace and Young, § 161, p. 192
+39	Hesse’sche Covariante	Hessian covariant	58	Grace and Young, § 3, p. 3; § 20, p. 16
+40	homogen	homogeneous	6	Elliott, art. 22, p. 32
+41	Identitätssatz	identity theorem	13	Grace and Young, § 22, p. 19 (fundamental identities)
+42	Ikosaederform	icosahedral form	212	Klein, part I, ch. II, § 13, p. 60
+43	Invariante	invariant	5	Grace and Young, § 9, p. 7
+44	Invariante, schiefe	skew invariant	9	Elliott, art. 95, p. 117
+45	Involution	involution	307	Grace and Young, § 161, p. 192
+46	Irrationalität des Octaeders	octahedral irrationality	214	Klein, part I, ch. IV, § 16, p. 122 (ikosahedral irrationality)
+47	isobar	isobaric	6	Elliott, art. 26, p. 37
+48	kanonische Form	canonical form	307	Elliott, art. 195, p. 260
+49	Klammerfactor	bracket factor	6	Grace and Young, § 17, p. 14 (factors of the type \((\alpha\beta)\))
+50	lineare Transformation	linear transformation	3	Grace and Young, § 5, p. 4
+51	mehrfache Wurzel	multiple root	209	Burnside and Panton, art. 17, p. 25
+52	Minor	minor	353	Scott, § 1, p. 28
+53	Modul der Transformation	modulus of the transformation	201	Elliott, art. 4, p. 5
+54	Modul eines relativ vollständigen Systemes	modulus of a relatively complete system	227	Grace and Young, § 100, p. 109
+55	Modulargleichung	modular equation	318	Cayley, ch. VIII, arts. 274–281, pp. 195–200
+56	Multiplicatorgleichung	multiplier equation	319	Klein, part II, ch. I, § 3, p. 161
+57	Normalform	normal form	198	Elliott, art. 195, p. 260 (canonical form)
+58	normirt	normalized	103	Grace and Young, § 15, p. 12 (the numerical factor of the polar)
+59	Octaederform	octahedral form	210	Klein, part I, ch. II, § 12, p. 58
+60	Omegaprocess	Omega process	22	Grace and Young, §§ 26–27, pp. 23–24 (operator \(\Omega\))
+61	Ordnung	order	54	Grace and Young, § 4, p. 3; § 12, p. 9
+62	partielle Differentialgleichung	partial differential equation	119	Elliott, art. 90, p. 112 (annihilators)
+63	Polare	polar	17	Grace and Young, § 15, p. 12
+64	Polare, gemischte	mixed polar	32	Grace and Young, § 282, p. 357 (polarizing with several sets of variables)
+65	Polarenbildung, Polarenprocess	polarization	17	Grace and Young, § 43, p. 41 (polars)
+66	Product, symbolisches	symbolic product	6	Grace and Young, § 18, p. 14
+67	Productsatz	product theorem	12	Grace and Young, § 22, pp. 19–20 (squared identity)
+68	quadratische Form	quadratic form	136	Grace and Young, § 85, p. 86
+69	Reciprocitätssatz	law of reciprocity	97	Elliott, art. 131, p. 160
+70	Reducent	reducent	168	Grace and Young, § 97, p. 103 (reducibility)
+71	reducibel	reducible	168	Grace and Young, § 83, p. 85
+72	Reihe von Veränderlichen	set of variables	32	Grace and Young, § 38, p. 36
+73	Reihenentwicklung	series expansion	82	Grace and Young, § 52, p. 53 (Gordan’s series)
+74	relativ vollständiges System	relatively complete system	227	Grace and Young, § 100, p. 109
+75	Resolvente	resolvent	189	Klein, part I, ch. IV, § 3, p. 93
+76	Resultante	resultant	7	Burnside and Panton, art. 140, p. 318
+77	Schwesterform	associated form	357	Grace and Young, § 131, p. 148
+78	simultane Covariante	simultaneous covariant	7	Grace and Young, § 41, p. 40
+79	simultanes System	simultaneous system	138	Grace and Young, ch. VII, § 135, p. 158
+80	Symbolik, symbolische Darstellung	symbolic representation	1	Grace and Young, § 13, p. 9
+81	ternäre Form	ternary form	105	Grace and Young, § 4, p. 3
+82	Tetraederform	tetrahedral form	210	Klein, part I, ch. II, § 11, p. 55
+83	typische Darstellung	typical representation	253	Grace and Young, § 129, p. 145
+84	Ueberschiebung	transvectant	33	Grace and Young, § 48, p. 46
+85	Ueberschiebung von Systemen	transvection of systems	221	Grace and Young, § 98, p. 107
+86	Umkehrung der Reihe	inversion of the series	89	Grace and Young, § 57, p. 59
+87	unsymbolisch	non-symbolic	3	Grace and Young, § 13, pp. 9–10
+88	vollständiges Quadrat	perfect square	196	Elliott, art. 214, p. 283
+89	vollständiges System, volles System	complete system	224	Grace and Young, § 83, p. 85
+90	zerfallendes Glied	decomposable term	322	Grace and Young, § 83, p. 85 (reducible)
