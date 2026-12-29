@@ -3,6 +3,8 @@
 Editions of five works by Paul Gordan, one of them written with Alfred Clebsch: the text in its original language,
 typeset in LaTeX from scans of the prints, and English translations.
 
+**For the phone:** [*Theory of Abelian Functions*](https://kokunoyumeto.github.io/mathematical-classics-epub/#clebsch-gordan) · [*Three Short Works, 1862-1875*](https://kokunoyumeto.github.io/mathematical-classics-epub/#gordan-short) · [*Lectures on Invariant Theory, Volume I: Determinants*](https://kokunoyumeto.github.io/mathematical-classics-epub/#gordan-1) · [*Lectures on Invariant Theory, Volume II: Binary Forms*](https://kokunoyumeto.github.io/mathematical-classics-epub/#gordan-2) (each to read, and to be read aloud) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 On Hexagon: [*Theorie der Abelschen Functionen*](https://hexagonmath.org/2612.02560) · [*Vorlesungen über Invariantentheorie* I](https://hexagonmath.org/2612.05823) · [II](https://hexagonmath.org/2612.05824) · [the three short works of 1862, 1863 and 1875](https://hexagonmath.org/2612.06022).
 
 | Work | Original | English | Status |
