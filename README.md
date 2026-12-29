@@ -85,6 +85,8 @@ of about ten printed pages, with a glossary after Grace and Young, *The Algebra 
 earlier English as a style model. The checks, the joins between the parts and the assembly of the two volumes were
 made by Claude Opus 5.5 (Anthropic) at effort max. The run cost $15.14 in API usage.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: the German and Latin words of all our books side by side ([German](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) · [Latin](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/latin.md)) show where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 those tables are also the common lists from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 15 words (Hülfssatz: lemma; Periodensystem: system of periods; Periodicitätsmodul: modulus of periodicity, and others).
+
 On 21 and 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read both volumes of the *Vorlesungen* whole, corrected both
 languages, compared their formulas by script, compiled the glossaries, the guides to the notation and the lists of misprints, and
 made the German–English readers. On 22 December 2026 it did the same for the *Theorie der Abelschen Functionen* and for the three short works; for the works of 1863 and 1875
