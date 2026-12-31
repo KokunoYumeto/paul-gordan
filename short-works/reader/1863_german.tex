@@ -28,7 +28,7 @@ ist für alle (reellen und imaginären) endlichen Werthe der Variabeln $b$ conve
 Die wichtigsten Eigenschaften der \Example{32}$\Theta$\,Funktionen bestehen in folgenden Relationen, deren Beweis wir hier übergehen können.
 
 Bedeutet $n$ irgend eine ganze Zahl, dann ist:
-\begin{gather*}
+\begin{gather*}\FmKey{fm-1863-german-0}\FmKey{fm-1863-german-13}\FmKey{fm-1863-german-19}\FmKey{fm-1863-german-1}\FmKey{fm-1863-german-4}
 \Theta(a,b+n\pi)=\Theta(a,b) \tag*{\textbf{1.}}\\
 e^{\tfrac{-b^2}{a}}\,\Theta(a,b)=e^{\tfrac{-(\phantom{b}+nia)^2}{a}}\,\Theta(a,b+nia) \tag*{\textbf{2.}}\\
 \Theta(a,b)=e^{an^2-2bin}\,\Theta(a,b+nia) \tag*{\textbf{3.}}\\
@@ -39,7 +39,7 @@ e^{\tfrac{-b^2}{a}}\,\Theta(a,b)=e^{\tfrac{-(\phantom{b}+nia)^2}{a}}\,\Theta(a,b
 
 \SecMark{§ 3}\GSec{3}{}
 
-Durch die Gleichungen 1) und 3) wird eine $\Theta$\,Funktion vollständig definirt. Das heißt:
+Durch die Gleichungen \Go{fm-1863-german-0}{1}) und \Go{fm-1863-german-1}{3}) wird eine $\Theta$\,Funktion vollständig definirt. Das heißt:
 
 Genügt die \Example{84}synektische Funktion $f(b)$ den Relationen:
 \[
@@ -141,12 +141,12 @@ Wir wollen nun die Reihe, in welche wir $f(b)$ entwickelt haben, in eine \Exampl
 Damit nun $\alpha$ alle \Example{50}ganzzahligen Werthe von $-\infty$ bis $+\infty$ annehme, müssen wir bei der Summation für $\gamma$ alle Zahlen von $-\infty$ bis $+\infty$ setzen, während wir gleichzeitig über die Werthe $0$ bis $n-1$ von $\delta$ summiren.
 
 Es ergeben sich somit die beiden Formeln:
-\begin{gather*}
+\begin{gather*}\FmKey{fm-1863-german-2}\FmKey{fm-1863-german-3}
 f(b)=\GSum{0}{n-1}{\delta}e^{2ib\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{x_{\gamma n+\delta}+2ib\gamma n} \tag{2}\\
 x_{\gamma n+\delta}=x_{(\gamma+1)n+\delta}+c-2a\delta-2an(\gamma+1) \tag{3}
 \end{gather*}
 
-Lassen wir in Formel (3) $\gamma$ alle Werthe von $0$ bis $\gamma-1$ annehmen, dann erhalten wir folgendes System Gleichungen:
+Lassen wir in Formel (\Go{fm-1863-german-2}{3}) $\gamma$ alle Werthe von $0$ bis $\gamma-1$ annehmen, dann erhalten wir folgendes System Gleichungen:
 \[
 \begin{array}{@{}r@{\;}c@{\;}l@{\;}l@{}}
 x_{n+\delta}&=&x_\delta&-c+2a\delta+2an\\[2pt]
@@ -161,7 +161,7 @@ und wenn wir alle diese Formeln addiren:
 x_{\gamma n+\delta}=x_\delta-\gamma c+2\gamma a\delta+an(\gamma+1)\gamma
 \]
 
-Tragen wir diesen Werth in unsere Doppel-Reihe (2) ein, erhalten wir endlich:
+Tragen wir diesen Werth in unsere Doppel-Reihe (\Go{fm-1863-german-3}{2}) ein, erhalten wir endlich:
 \[
 \begin{aligned}
 f(b)&=\GSum{0}{n-1}{\delta}e^{2ib\delta+x_\delta}\,\GSum{-\infty}{\infty}{\gamma}e^{an\gamma^2+an\gamma-\gamma c+2\gamma a\delta+2ibn\gamma}\\
@@ -171,7 +171,7 @@ f(b)&=\GSum{0}{n-1}{\delta}e^{2ib\delta+x_\delta}\,\GSum{-\infty}{\infty}{\gamma
 
 \NextFolio{6}\SecMark{§ 5}\GSec{5}{}
 
-Aus den Formeln 1.\ und 3.\ läßt sich leicht folgern, daß die Funktion:
+Aus den Formeln \Go{fm-1863-german-0}{1}.\ und \Go{fm-1863-german-1}{3}.\ läßt sich leicht folgern, daß die Funktion:
 \[
 f(b)=e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)
 \]
@@ -188,16 +188,16 @@ Nach dem im \SR{3}{3} bewiesenen Satz ist also:
 f(b)=C\,\Theta(a,b)
 \]
 und mithin identisch:
-\weq{1}{\Theta(a,b)=C\,e^{\tfrac{b^2}{a}}\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)}
+\weq{1}{\FmKey{fm-1863-german-5}\Theta(a,b)=C\,e^{\tfrac{b^2}{a}}\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)}
 in welcher Formel $C$ von $b$ unabhängig, also eine noch zu bestimmende Funktion von dem Modulus $a$ bedeutet.
 
 \SecMark{§ 6}\GSec{6}{}
 
-Die Bestimmung von $C$ läßt sich auf folgende Weise bewerkstelligen.~--- Substituirt man in der Formel 6.
+Die Bestimmung von $C$ läßt sich auf folgende Weise bewerkstelligen.~--- Substituirt man in der Formel \Go{fm-1863-german-4}{6}.
 \[
 \frac{\partial_2\Theta(a,b)}{\partial b^2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
 \]
-für $\Theta(a,b)$ seinen Werth aus Gleichung (1), dann erhält man:
+für $\Theta(a,b)$ seinen Werth aus Gleichung (\Go{fm-1863-german-5}{1}), dann erhält man:
 \[
 \begin{aligned}
 &C\,e^{\tfrac{b^2}{a}}\left\{\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)\left(\frac{2}{a}+\frac{4b^2}{a^2}\right)+2\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)}\cdot\frac{i\pi}{a}\cdot\frac{2b}{a}-\frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}\cdot\frac{4\pi^2}{a^2}\right\}\\
@@ -206,7 +206,7 @@ für $\Theta(a,b)$ seinen Werth aus Gleichung (1), dann erhält man:
 \end{aligned}
 \]
 
-Da nun nach Formel 6:
+Da nun nach Formel \Go{fm-1863-german-4}{6}:
 \[
 \frac{\partial_2\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{ib\pi}{a}\right)^2}+4\,\frac{\partial\Theta\left(\dfrac{\pi^2}{a},\dfrac{ib\pi}{a}\right)}{\partial\left(\dfrac{\pi^2}{a}\right)}=0
 \]
@@ -216,7 +216,7 @@ so wird:
 \]
 sein, wo $c$ nun sowohl von $b$ als auch von $a$ unabhängig ist.
 
-Trägt man für $C$ seinen so eben gefundenen Werth in Gleichung (1) ein, dann ergiebt sich:
+Trägt man für $C$ seinen so eben gefundenen Werth in Gleichung (\Go{fm-1863-german-5}{1}) ein, dann ergiebt sich:
 \[
 \FolioM{7}\Theta(a,b)=\sqrt{\frac{c}{a}}\;e^{\tfrac{-b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)
 \]
@@ -232,7 +232,7 @@ also:
 c=-\pi
 \]
 und:
-\GTag{\textbf{7.}}{\Theta(a,b)=\sqrt{\frac{-\pi}{a}}\;e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{bi\pi}{a}\right)}
+\GTag{\textbf{7.}}{\FmKey{fm-1863-german-6}\Theta(a,b)=\sqrt{\frac{-\pi}{a}}\;e^{\tfrac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{bi\pi}{a}\right)}
 
 \SecMark{§ 7}\GSec{7}{}
 
@@ -248,7 +248,7 @@ Dieß ist aber nicht möglich, da der reelle Theil von $a$ stets wesentlich nega
 
 \SecMark{§ 8}\GSec{8}{}
 
-Mittelst der Formel 7.\ kann man erkennen, in welcher Weise sich die Funktion $\Theta(a,b)$ der Unendlichkeit nähert, wenn der \Example{64}Modul von $a$ immer mehr und mehr abnimmt.
+Mittelst der Formel \Go{fm-1863-german-6}{7}.\ kann man erkennen, in welcher Weise sich die Funktion $\Theta(a,b)$ der Unendlichkeit nähert, wenn der \Example{64}Modul von $a$ immer mehr und mehr abnimmt.
 
 Für kleiner werdendes $a$ nähert sich nämlich der Werth der Funktion:
 \[
@@ -260,13 +260,13 @@ $\Theta(a,0)$ wird daher unendlich wie $\sqrt{\dfrac{-\pi}{a}}$.
 
 \SecMark{§ 9}\GSec{9}{}
 
-Die Formel 7.\ ist in der Theorie der $\Theta$\,Funktionen von großer Wichtigkeit. \gesperrt{Jacobi} hat sie, wie \gesperrt{Rosenhein} in seiner Abhandlung: \textit{sur les fonctions de deux variables et à quatre périodes} angiebt, auf eine etwas andere Weise erwiesen; wir haben hier aber diese Art des Beweises vorgezogen, weil wir die dabei angewandte Methode noch in anderer Weise verwerthen wollen.
+Die Formel \Go{fm-1863-german-6}{7}.\ ist in der Theorie der $\Theta$\,Funktionen von großer Wichtigkeit. \gesperrt{Jacobi} hat sie, wie \gesperrt{Rosenhein} in seiner Abhandlung: \textit{sur les fonctions de deux variables et à quatre périodes} angiebt, auf eine etwas andere Weise erwiesen; wir haben hier aber diese Art des Beweises vorgezogen, weil wir die dabei angewandte Methode noch in anderer Weise verwerthen wollen.
 
-\Folio{8}Es ist bei gegenwärtiger Untersuchung nämlich unsere Absicht, indem wir von Formel 7.\ ausgehen, zu der allgemeinsten Formel zu gelangen, durch welche eine $\Theta$\,Funktion in eine andere mit einer Exponential-Funktion multiplicirte $\Theta$\,Funktion transformirt werden kann.
+\Folio{8}Es ist bei gegenwärtiger Untersuchung nämlich unsere Absicht, indem wir von Formel \Go{fm-1863-german-6}{7}.\ ausgehen, zu der allgemeinsten Formel zu gelangen, durch welche eine $\Theta$\,Funktion in eine andere mit einer Exponential-Funktion multiplicirte $\Theta$\,Funktion transformirt werden kann.
 
 \SecMark{§ 10}\GSec{10}{}
 
-Setzt man in Formel 7.\ statt $a$~$a+2\lambda i\pi$ und bezeichnet man die Ausdrücke:
+Setzt man in Formel \Go{fm-1863-german-6}{7}.\ statt $a$~$a+2\lambda i\pi$ und bezeichnet man die Ausdrücke:
 \[
 \frac{\pi^2}{a+2\lambda i\pi}\quad\text{und}\quad\frac{ib\pi}{a+2\lambda i\pi}
 \]
@@ -301,11 +301,11 @@ b_n=b\,\GProd{0}{n-1}{m}\left(\frac{i\pi}{a_m+2\lambda_mi\pi}\right)=b\,\varphi(
 \end{gather*}
 
 \Folio{9}Setzen wir in dieser Formel die Ausdrücke:
-\GTag{\textbf{8}\,a.:}{\sqrt{i^n\,\frac{b_n}{b}}=\chi(a)\qquad\frac{1}{b^2}\,\GSum{0}{n-1}{m}\frac{b_m^2}{a_m+2\lambda_mi\pi}=\psi(a)\qquad i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}=A}
+\GTag{\textbf{8}\,a.:}{\FmKey{fm-1863-german-7}\sqrt{i^n\,\frac{b_n}{b}}=\chi(a)\qquad\frac{1}{b^2}\,\GSum{0}{n-1}{m}\frac{b_m^2}{a_m+2\lambda_mi\pi}=\psi(a)\qquad i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}=A}
 dann nimmt endlich unsere Gleichung die Form an:
 \GTag{\textbf{8}\,b.}{\Theta(a,b)=\chi(a)\,e^{b^2\psi(a)}\,\Theta\left(A,b\varphi(a)\right)}
 und es besteht zwischen den Größen $\varphi(a)$ und $\psi(a)$ die Relation:
-\GTag{\textbf{9.}}{\chi^8(a)=\varphi^4(a)}
+\GTag{\textbf{9.}}{\FmKey{fm-1863-german-9}\chi^8(a)=\varphi^4(a)}
 
 \SecMark{§ 11}\GSec{11}{}
 
@@ -319,7 +319,7 @@ Genügen umgekehrt irgend vier Zahlen $\alpha\;\beta\;\gamma\;\delta$ diesen bei
 \[
 A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
 \]
-in einen Kettenbruch von obiger Form entwickeln; es findet dann stets eine Identität wie die Gleichung 8.\ statt.
+in einen Kettenbruch von obiger Form entwickeln; es findet dann stets eine Identität wie die Gleichung \Go{fm-1863-german-7}{8}.\ statt.
 
 Es ist uns mithin gestattet, für die Folge anzunehmen, daß die Zahlen $\alpha\;\beta\;\gamma\;\delta$ gegeben seien; es handelt sich jetzt darum, für diesen Fall die Funktionen $\varphi(a)$, $\psi(a)$ und $\chi(a)$ zu bestimmen.
 
@@ -327,11 +327,11 @@ Es ist uns mithin gestattet, für die Folge anzunehmen, daß die Zahlen $\alpha\
 
 Um diesen Zweck zu erreichen, wollen wir ein ähnliches Verfahren anwenden, wie dasjenige, vermittelst dessen die Constante $C$ im \SR{5}{5}.\ ermittelt worden ist.
 
-Wir gehen wieder von der Formel 6.\ aus:
+Wir gehen wieder von der Formel \Go{fm-1863-german-4}{6}.\ aus:
 \[
 \frac{\partial_2\Theta(a,b)}{\partial b_2}+4\,\frac{\partial\Theta(a,b)}{\partial a}=0
 \]
-und substituiren in derselben für $\Theta(a,b)$ seinen Werth aus Gleichung 8.; es ergiebt sich dann die Gleichung:
+und substituiren in derselben für $\Theta(a,b)$ seinen Werth aus Gleichung \Go{fm-1863-german-7}{8}.; es ergiebt sich dann die Gleichung:
 \[
 \begin{aligned}
 &\chi(a)\,e^{b^2\psi(a)}\left\{\Theta\left(A,b\varphi(a)\right)\left(4b^2\psi^2(a)+2\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left(4b\varphi(a)\psi(a)\right)+\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}\cdot\varphi^2(a)\right\}\\
@@ -340,12 +340,12 @@ und substituiren in derselben für $\Theta(a,b)$ seinen Werth aus Gleichung 8.; 
 \end{aligned}
 \]
 
-Nun ist aber nach Formel 6.:
+Nun ist aber nach Formel \Go{fm-1863-german-4}{6}.:
 \[
 \frac{\partial^2\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)^2}+4\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}=0
 \]
 \Folio{10}mithin:
-\weq{1}{\begin{aligned}
+\weq{1}{\FmKey{fm-1863-german-8}\begin{aligned}
 &\Theta\left(A,b\varphi(a)\right)\left\{4b^2\psi^2(a)+2\psi(a)+4b^2\psi'(a)+4\,\frac{\chi'(a)}{\chi(a)}\right\}+4b\,\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\right)}\left\{\varphi(a)\psi(a)+\varphi'(a)\right\}\\
 &\hspace{7em}\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}\left\{4\,\frac{dA}{da}-4\varphi^2(a)\right\}=0
 \end{aligned}}
@@ -363,13 +363,13 @@ Es ist also:
 \psi(a)+2\,\frac{\chi'(a)}{\chi(a)}=0 \tag{2}\\
 \frac{dA}{da}=\varphi^2(a) \tag{3}
 \end{gather*}
-und da, wie man sich leicht überzeugen kann, in Gleichung (1) sowohl der Coëfficient von $b$ als auch der von $b^2$ verschwinden muß:
+und da, wie man sich leicht überzeugen kann, in Gleichung (\Go{fm-1863-german-8}{1}) sowohl der Coëfficient von $b$ als auch der von $b^2$ verschwinden muß:
 \begin{gather*}
 \psi^2(a)+\psi'(a)=0 \tag{4}\\
 \varphi(a)\psi(a)+\varphi'(a)=0 \tag{5}
 \end{gather*}
 
-Nimmt man zu diesen Formeln noch die Formel 8\,a.:
+Nimmt man zu diesen Formeln noch die Formel \Go{fm-1863-german-7}{8}\,a.:
 \[
 A=i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi}
 \]
@@ -381,27 +381,27 @@ hinzu, so lassen sich leicht die Funktionen $\varphi(a)\;\psi(a)\;\chi(a)$ auswe
 \chi(a)&=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}
 \end{aligned}
 \]
-in welcher Formel wir den reellen Theil der Quadratwurzel stets positiv annehmen wollen. Die Größe $c$ ist sowohl von $b$ als auch von $a$ unabhängig, hängt also nur von den Zahlen $\alpha\;\beta\;\gamma\;\delta$ ab; aus Gleichung 9.\ finden wir, daß diese Constante $c$ der Gleichung genügt:
+in welcher Formel wir den reellen Theil der Quadratwurzel stets positiv annehmen wollen. Die Größe $c$ ist sowohl von $b$ als auch von $a$ unabhängig, hängt also nur von den Zahlen $\alpha\;\beta\;\gamma\;\delta$ ab; aus Gleichung \Go{fm-1863-german-9}{9}.\ finden wir, daß diese Constante $c$ der Gleichung genügt:
 \GTag{\textbf{10.}}{c^8=1}
 
-Durch Substitution der Werthe von $\varphi(a)\;\psi(a)$ und $\chi(a)$ in die Gleichung 8\,b.\ erhält man endlich:
-\GTag{\textbf{11.}}{\FolioM{11}\Theta(a,b)=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{bi\pi}{\gamma a+\delta i\pi}\right)}
+Durch Substitution der Werthe von $\varphi(a)\;\psi(a)$ und $\chi(a)$ in die Gleichung \Go{fm-1863-german-7}{8}\,b.\ erhält man endlich:
+\GTag{\textbf{11.}}{\FmKey{fm-1863-german-10}\FolioM{11}\Theta(a,b)=c\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{bi\pi}{\gamma a+\delta i\pi}\right)}
 
 \SecMark{§ 13}\GSec{13}{}
 
 Diese Gleichung nimmt eine etwas übersichtlichere Form an, wenn wir die neuen Veränderlichen $\omega\;\omega_1$ und $b_1$ einführen, welche wir durch die Formeln definiren:
-\GRef{(1)}{\left.\begin{aligned}
+\GRef{(1)}{\FmKey{fm-1863-german-11}\left.\begin{aligned}
 \omega&=\gamma a+\delta i\pi\\
 \omega_1&=\gamma A-\alpha i\pi\\
 b_1&=b\,\sqrt{\frac{\pi}{\omega}}
 \end{aligned}\;\right\}}
 
-Durch Substitution dieser Variabeln in die Formel 11., ergiebt sich die Gleichung:
-\GTag{\textbf{12.}}{\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}\right)=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)}
-und aus den Formeln (1) selbst:
+Durch Substitution dieser Variabeln in die Formel \Go{fm-1863-german-10}{11}., ergiebt sich die Gleichung:
+\GTag{\textbf{12.}}{\FmKey{fm-1863-german-12}\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}\right)=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)}
+und aus den Formeln (\Go{fm-1863-german-11}{1}) selbst:
 \GTag{\textbf{13.}}{\omega\omega_1=\pi^2}
 
-Es giebt eine einfache Probe, durch welche man sich nachträglich von der Richtigkeit der Formel 12.\ überzeugen kann; es läßt sich nämlich leicht übersehen, daß der Ausdruck auf der rechten Seite unverändert bleibt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $\pi$ vermehrt; und den Faktor: $e^{-\tfrac{\omega-\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}}$ annimmt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $i\,\dfrac{\omega-\delta i\pi}{\gamma}$ vermehrt.
+Es giebt eine einfache Probe, durch welche man sich nachträglich von der Richtigkeit der Formel \Go{fm-1863-german-12}{12}.\ überzeugen kann; es läßt sich nämlich leicht übersehen, daß der Ausdruck auf der rechten Seite unverändert bleibt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $\pi$ vermehrt; und den Faktor: $e^{-\tfrac{\omega-\delta i\pi}{\gamma}+2ib\sqrt{\tfrac{\omega}{\pi}}}$ annimmt, wenn man $b\,\sqrt{\dfrac{\omega}{\pi}}$ um $i\,\dfrac{\omega-\delta i\pi}{\gamma}$ vermehrt.
 
 \SecMark{§ 14}\GSec{14}{}
 
@@ -412,7 +412,7 @@ Wir haben oben (\SR{11}{11}) gezeigt, daß die ganzen Zahlen $\alpha\;\beta\;\ga
 \end{gather*}
 
 Diese Bedingungen können dadurch identisch erfüllt werden, daß man die Zahlen $\alpha\;\beta\;\gamma\;\delta$ von $4$ andern Zahlen $\alpha_1\;\beta_1\;\gamma_1\;\delta_1$, welche nur der einen Bedingung:
-\GTag{\textbf{14.}}{\alpha_1\delta_1-\beta_1\gamma_1=1}
+\GTag{\textbf{14.}}{\FmKey{fm-1863-german-16}\alpha_1\delta_1-\beta_1\gamma_1=1}
 genügen, durch die Relationen abhängen läßt:
 \[
 \begin{aligned}
@@ -423,20 +423,20 @@ genügen, durch die Relationen abhängen läßt:
 \end{aligned}
 \]
 
-Substituirt man diese Werthe in die Formel 12., dann ergiebt sich die Gleichung:
+Substituirt man diese Werthe in die Formel \Go{fm-1863-german-12}{12}., dann ergiebt sich die Gleichung:
 \[
 \begin{aligned}
 &\Theta\left(\frac{\omega-\delta_1i\pi-\gamma_1\delta_1(\alpha_1-\beta_1)i\pi}{\gamma_1},b\,\sqrt{\frac{\omega}{\pi}}\right)\\
 &\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma_1\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha_1i\pi-\alpha_1\gamma_1i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}\right)
 \end{aligned}
 \]
-\Folio{12}welche, wenn man die Indices fortläßt, und Formel 5.\ anwendet, in folgende übergeht:
-\GTag{\textbf{15.}}{\begin{aligned}
+\Folio{12}welche, wenn man die Indices fortläßt, und Formel \Go{fm-1863-german-13}{5}.\ anwendet, in folgende übergeht:
+\GTag{\textbf{15.}}{\FmKey{fm-1863-german-14}\begin{aligned}
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta}{2}\,\pi+\frac{\beta\delta\pi}{2}\right)\\
 &\qquad=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma_1},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}\right)
 \end{aligned}}
 oder, wenn man zurück substituirt:
-\begin{gather*}
+\begin{gather*}\FmKey{fm-1863-german-17}
 \frac{\omega-\delta i\pi}{\gamma}=a\qquad\qquad b\,\sqrt{\frac{\omega}{\pi}}=b_1\\
 \begin{aligned}
 &\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
@@ -458,16 +458,16 @@ Im entgegengesetzten Falle ist dieß unmöglich.
 
 \SecMark{§ 16}\GSec{16}{}
 
-Ehe wir zur Auswerthung der Constanten $c$ übergehen, wollen wir die Formel 15.\ in eine etwas allgemeinere Form bringen.
+Ehe wir zur Auswerthung der Constanten $c$ übergehen, wollen wir die Formel \Go{fm-1863-german-14}{15}.\ in eine etwas allgemeinere Form bringen.
 
 Setzt man in derselben statt $b$ das Binom $b+\dfrac{\mu\pi}{\gamma}\,\sqrt{\dfrac{\omega_1}{\pi}}$, dann geht sie in folgende über:
-\GRef{(s. F. 3)}{\begin{aligned}[b]
+\GRef{(s. F. \Go{fm-1863-german-1}{3})}{\begin{aligned}[b]
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
 &=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\tfrac{\gamma}{\pi}\left(b+\tfrac{\mu\pi}{\gamma}\sqrt{\tfrac{\omega_1}{\pi}}\right)^2}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}+\mu i\left(\frac{\omega_1+\alpha i\pi}{\gamma}\right)\right)\\
 &=c\,\sqrt{\frac{-\pi}{\omega}}\;e^{\gamma\tfrac{b^2}{\pi}+2b\mu\sqrt{\tfrac{\omega_1}{\pi}}+\mu^2\tfrac{\omega_1}{\gamma}-\mu^2\left(\tfrac{\omega_1+\alpha i\pi}{\gamma}\right)+2\mu i\left(ib\sqrt{\tfrac{\omega_1}{\pi}}+\tfrac{\alpha\pi}{2}+\tfrac{\mu\alpha\pi}{\gamma}\right)}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right)
 \end{aligned}}
 und es ist mithin:
-\GTag{\textbf{17.}}{\begin{aligned}
+\GTag{\textbf{17.}}{\FmKey{fm-1863-german-15}\begin{aligned}
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
 &\qquad=c\,\sqrt{\frac{-\pi}{\pi}}\;e^{\gamma\tfrac{b^2}{\pi}+\mu^2\tfrac{\alpha i\pi}{\gamma}+\mu\alpha i\pi}\,\Theta\left(\frac{\omega_1+\alpha i\pi}{\gamma},ib\,\sqrt{\frac{\omega_1}{\pi}}+\frac{\alpha\pi}{2}+\frac{\mu\alpha\pi}{\gamma}\right)
 \end{aligned}}
@@ -484,7 +484,7 @@ Wir beginnen unsere Uutersuchung für den Fall, daß:
 \]
 ist. Um nicht noch Unterfälle unterscheiden zu müssen, setzen wir:
 \weq{1}{\alpha=2p+\lambda\gamma}
-dann sind die Zahlen $\alpha$ und $\lambda$ zugleich grade und ungrade und Formel 17.\ geht in folgende über:
+dann sind die Zahlen $\alpha$ und $\lambda$ zugleich grade und ungrade und Formel \Go{fm-1863-german-15}{17}.\ geht in folgende über:
 \[
 \begin{aligned}
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
@@ -492,7 +492,7 @@ dann sind die Zahlen $\alpha$ und $\lambda$ zugleich grade und ungrade und Forme
 \end{aligned}
 \]
 
-Nun ist aber $\mu^2+\mu$ stets grade, mithin $e^{\lambda\mu^2i\pi+\lambda\mu i\pi}=1$; also, wenn man Formel 5.\ anwendet:
+Nun ist aber $\mu^2+\mu$ stets grade, mithin $e^{\lambda\mu^2i\pi+\lambda\mu i\pi}=1$; also, wenn man Formel \Go{fm-1863-german-13}{5}.\ anwendet:
 \[
 \begin{aligned}
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+\frac{\mu\pi}{\gamma}+\frac{\lambda\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
@@ -559,8 +559,8 @@ setzen:
 \]
 
 Nun ist aber, da $\gamma$ ungrade ist:
-\GRef{(s. F. 14)}{\delta(\alpha+\beta+1)\;\text{ stets grade}}
-und nach Formel 7.:
+\GRef{(s. F. \Go{fm-1863-german-16}{14})}{\delta(\alpha+\beta+1)\;\text{ stets grade}}
+und nach Formel \Go{fm-1863-german-6}{7}.:
 \[
 \Theta\left(\frac{-\pi}{\gamma},0\right)=\sqrt{\gamma}\;\Theta(-\gamma\pi,0)
 \]
@@ -569,8 +569,8 @@ mithin:
 \frac{1}{c}=\frac{\varphi(p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi(4p,\gamma)}{\sqrt{\gamma}}=\frac{\varphi\left((2\alpha-2\lambda\gamma),\gamma\right)}{\sqrt{\gamma}}=\frac{\varphi(2\alpha,\gamma)}{\sqrt{\gamma}}
 \]
 
-Tragen wir diesen Werth in Gleichung 16.\ ein, dann erhalten wir für den Fall, daß $\gamma$ ungrade ist, die Gleichung:
-\GTag{\textbf{18.}}{\begin{aligned}
+Tragen wir diesen Werth in Gleichung \Go{fm-1863-german-17}{16}.\ ein, dann erhalten wir für den Fall, daß $\gamma$ ungrade ist, die Gleichung:
+\GTag{\textbf{18.}}{\FmKey{fm-1863-german-18}\begin{aligned}
 &\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
 &\qquad=\frac{\sqrt{\gamma}}{\varphi(2\alpha,g)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;e^{\tfrac{\gamma b^2}{\gamma a+\delta i\pi}}\,\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right)
 \end{aligned}}
@@ -581,7 +581,7 @@ Gehen wir nun zu dem 2.~Falle über und nehmen wir an, daß
 \[
 \gamma\;\text{ grade}
 \]
-\Folio{15}ist. Die Zahlen $\alpha$ und $\delta$ sind dann ungrade, und die Gleichung 17.\ kann in folgende Form gebracht werden:
+\Folio{15}ist. Die Zahlen $\alpha$ und $\delta$ sind dann ungrade, und die Gleichung \Go{fm-1863-german-15}{17}.\ kann in folgende Form gebracht werden:
 \[
 \begin{aligned}
 &\Theta\left(\frac{\omega-\delta i\pi}{\gamma},b\,\sqrt{\frac{\omega}{\pi}}+(\beta+1)\,\frac{\pi}{2}+\frac{\mu\pi}{\gamma}\right)\\
@@ -642,7 +642,7 @@ dann wird:
 \end{gathered}
 \]
 
-Durch Substitution dieses Werthes in Gleichung 16.\ erhalten wir für den Fall, daß $\gamma$ grade ist, die Formel:
+Durch Substitution dieses Werthes in Gleichung \Go{fm-1863-german-17}{16}.\ erhalten wir für den Fall, daß $\gamma$ grade ist, die Formel:
 \GTag{\textbf{19.}}{\begin{aligned}
 &\Theta\left(a,b+\frac{\alpha\delta\pi}{2}+\frac{\beta\delta\pi}{2}\right)\\
 &\qquad=2\,\frac{\sqrt{\gamma}}{\varphi(\alpha,2\gamma)}\;e^{\gamma\tfrac{i\pi}{4}(2\beta+2-\delta)}\,\sqrt{\frac{-\pi}{\gamma a+\delta i\pi}}\;\Theta\left(i\pi\,\frac{\alpha a+\beta i\pi}{\gamma a+\delta i\pi},\frac{ib\pi}{\gamma a+\delta i\pi}+\frac{\alpha\pi}{2}\right)
@@ -662,21 +662,21 @@ für den Fall bestimmen, wo $\gamma$ ungrade ist, da man die anderen \gesperrt{G
 
 \SecMark{§ 20}\GSec{20}{}
 
-Um unseren Zweck zu erreichen, gehen wir von Formel 18.\ aus und setzen in derselben:
+Um unseren Zweck zu erreichen, gehen wir von Formel \Go{fm-1863-german-18}{18}.\ aus und setzen in derselben:
 \[
 \alpha=2\qquad\quad\beta=1\qquad\quad\delta=\frac{\gamma+1}{2}\qquad\quad a=-\pi\qquad\quad b=0
 \]
 es wird dann:
-\GRef{(1)}{\Theta\left(-\pi,\frac{\delta\pi}{2}\right)=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\Theta\left(i\pi\,\frac{2-i\pi}{\gamma-\delta i},0\right)}
+\GRef{(1)}{\FmKey{fm-1863-german-20}\Theta\left(-\pi,\frac{\delta\pi}{2}\right)=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\Theta\left(i\pi\,\frac{2-i\pi}{\gamma-\delta i},0\right)}
 
 Es läßt sich nun in ähnlicher Weise, wie wir es im \SR{10}{10} gethan haben, folgendes System von Gleichungen ableiten:
-\GRef{(s. F. 7.)}{\FolioM{17}\Theta\left(i\pi\,\frac{2-i}{\gamma-\delta i},0\right)=\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)}
-\GRef{(s. F. 5.)}{\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)=\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)}
-\GRef{(s. F. 7.)}{\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)=\sqrt{i(2-i)}\;e^{\delta^2\tfrac{i\pi}{4}(i-2)}\,\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)}
-\GRef{(s. F. 1 und 4.)}{\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)=\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)}
-\GRef{(s. F. 7.)}{\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)=e^{\delta^2\tfrac{\pi}{4}}\,\Theta\left(-\pi,\frac{\delta\pi}{2}\right)}
+\GRef{(s. F. \Go{fm-1863-german-6}{7}.)}{\FolioM{17}\Theta\left(i\pi\,\frac{2-i}{\gamma-\delta i},0\right)=\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)}
+\GRef{(s. F. \Go{fm-1863-german-13}{5}.)}{\Theta\left(-i\pi\,\frac{\gamma-\delta i}{2-i},0\right)=\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)}
+\GRef{(s. F. \Go{fm-1863-german-6}{7}.)}{\Theta\left(\frac{i\pi}{2-i},\frac{\delta\pi}{2}\right)=\sqrt{i(2-i)}\;e^{\delta^2\tfrac{i\pi}{4}(i-2)}\,\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)}
+\GRef{(s. F. \Go{fm-1863-german-0}{1} und \Go{fm-1863-german-19}{4}.)}{\Theta\left(-i\pi(2-i),\frac{\delta\pi}{2}(2-i)\right)=\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)}
+\GRef{(s. F. \Go{fm-1863-german-6}{7}.)}{\Theta\left(-\pi,\frac{i\pi\delta}{2}\right)=e^{\delta^2\tfrac{\pi}{4}}\,\Theta\left(-\pi,\frac{\delta\pi}{2}\right)}
 
-Multiplicirt man alle diese Formeln (incl.\ F. (1)) mit einander, dann erhält man die Gleichung:
+Multiplicirt man alle diese Formeln (incl.\ F. (\Go{fm-1863-german-20}{1})) mit einander, dann erhält man die Gleichung:
 \[
 1=\frac{\sqrt{\gamma}}{\varphi(1,\gamma)}\,\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}\;e^{-\delta^2\tfrac{i\pi}{2}}
 \]
@@ -684,13 +684,13 @@ oder da:
 \[
 -\delta^2=-\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{1}{4}=\frac{\gamma^2}{4}-\frac{\gamma}{2}-\frac{3}{4}\qquad\qquad\operatorname{mod}\,(4)
 \]
-\GRef{20}{\varphi(1,\gamma)=e^{\tfrac{i\pi}{\gamma}(\gamma^2-2\gamma-3)}\,\sqrt{\gamma}\;\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}}
+\GRef{20}{\FmKey{fm-1863-german-21}\varphi(1,\gamma)=e^{\tfrac{i\pi}{\gamma}(\gamma^2-2\gamma-3)}\,\sqrt{\gamma}\;\sqrt{\frac{1}{\gamma-\delta i}}\;\sqrt{i\,\frac{\gamma-\delta i}{2-i}}\;\sqrt{i(2-i)}}
 
 \SecMark{§ 21}\GSec{21}{}
 
 Die Quadratwurzeln, welche in dieser Formel vorkommen, sind alle so zu nehmen, daß ihr reeller Theil positiv ist; die \gesperrt{Gauß}'sche Reihe $\varphi(1,\gamma)$ ist daher eindeutig bestimmt.
 
-Um indeß den Ausdruck auf der rechten Seite der Gleichung 20.\ in eine einfachere Form zu bringen, betrachten wir die Funktionen $f(x)$, welche wir durch die Gleichung:
+Um indeß den Ausdruck auf der rechten Seite der Gleichung \Go{fm-1863-german-21}{20}.\ in eine einfachere Form zu bringen, betrachten wir die Funktionen $f(x)$, welche wir durch die Gleichung:
 \[
 f(x)=\sqrt{\frac{1}{\gamma x-\delta i}}\;\sqrt{i\,\frac{\gamma x-\delta i}{2-i}}
 \]
@@ -710,7 +710,7 @@ Ebenso läßt sich nachweisen, daß:
 
 \NextFolio{18}\SecMark{§ 22}\GSec{22}{}
 
-Trägt man diese Werthe für die Wurzeln in die Formel 20.\ ein, dann wird:
+Trägt man diese Werthe für die Wurzeln in die Formel \Go{fm-1863-german-21}{20}.\ ein, dann wird:
 \[
 \begin{aligned}
 \varphi(1,\gamma)&=\sqrt{\gamma}\;e^{\tfrac{i\pi}{8}(\gamma^2-2\gamma-3)}\,\sqrt{\frac{1}{1-i}}\;\sqrt{i}\;\sqrt{i(1-i)}\\

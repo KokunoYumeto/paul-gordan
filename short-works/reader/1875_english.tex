@@ -135,22 +135,22 @@ Using the notation agreed on above for polars, the series expansion for $F$ is t
 (r,s)^i_{y^{n-i}}=\sum_{k}\frac{\binom{m-i}{k}\binom{n-i}{k}}{\binom{m+n-2i}{k}}\,(rs)^{i+k}\,r_x^{m-i-k}\,s_y^{n-i-k}\,(xy)^k.
 \]
 }\footnote{Translator's note: in the formula of the author's note *) the factor \ensuremath{(-1)^k} is missing under the sign of summation.}
-\weq{I.}{F=r_x^m\,s_y^n=\sum_{i}\frac{\binom{m}{i}\binom{n}{i}}{\binom{m+n-i+1}{i}}\,(r,s)^i_{y^{n-i}}\,(xy)^i.}
+\weq{I.}{\FmKey{fm-1875-english-0}F=r_x^m\,s_y^n=\sum_{i}\frac{\binom{m}{i}\binom{n}{i}}{\binom{m+n-i+1}{i}}\,(r,s)^i_{y^{n-i}}\,(xy)^i.}
 Let us first derive a few other series from this one. If we replace $m$ and $n$ with the numbers $(m-k)$ and $(n-k)$ and multiply by $(rs)^k$, we get
 \weq{I$_{\mathrm a}$}{(rs)^k\,r_x^{m-k}\,s_y^{n-k}=\sum_{i}\frac{\binom{m-k}{i}\binom{n-k}{i}}{\binom{m+n-2k-i+1}{i}}\,(r,s)^{i+k}_{y^{n-i-k}}\cdot(xy)^i.}
 If we differentiate this series $\mu$ times in succession with respect to the $x$ variables and use the $y$ variables for the increments, we get
-\weq{I$_{\mathrm b}$}{(rs)^k\,r_x^{m-k-\mu}\,r_y^\mu\,s_y^{n-k}=\sum_{i}\frac{\binom{m-k-\mu}{i}\binom{n-k}{i}}{\binom{m+n-2k-i+1}{i}}\,\cdot(r,s)^{i+k}_{y^{n+\mu-i-k}}\cdot(xy)^i,}
+\weq{I$_{\mathrm b}$}{\FmKey{fm-1875-english-1}(rs)^k\,r_x^{m-k-\mu}\,r_y^\mu\,s_y^{n-k}=\sum_{i}\frac{\binom{m-k-\mu}{i}\binom{n-k}{i}}{\binom{m+n-2k-i+1}{i}}\,\cdot(r,s)^{i+k}_{y^{n+\mu-i-k}}\cdot(xy)^i,}
 and if we do the reverse, differentiating $\mu$ times with respect to the $y$ variables and using the $x$ variables for the increments, we get
-\weq{I$_{\mathrm c}$}{(rs)^k\,r_x^{m-k}\cdot s_y^{n-k-\mu}\cdot s_x^\mu=\sum_{i}\frac{\binom{m-k}{i}\binom{n-k-\mu}{i}}{\binom{m+n-2k-i+1}{i}}\,\cdot(r,s)^{i+k}_{y^{n-\mu-i-k}}\cdot(xy)^i.}
+\weq{I$_{\mathrm c}$}{\FmKey{fm-1875-english-2}(rs)^k\,r_x^{m-k}\cdot s_y^{n-k-\mu}\cdot s_x^\mu=\sum_{i}\frac{\binom{m-k}{i}\binom{n-k-\mu}{i}}{\binom{m+n-2k-i+1}{i}}\,\cdot(r,s)^{i+k}_{y^{n-\mu-i-k}}\cdot(xy)^i.}
 
 \GRule
 
 From these expansions of a form in two sets of variables we pass straight to expansions of forms with 3 or more
-\Folio{8}sets of variables. For if we multiply both sides of (I) by $t_z^p$, we get the formula
+\Folio{8}sets of variables. For if we multiply both sides of (\Go{fm-1875-english-0}{I}) by $t_z^p$, we get the formula
 \[
 r_x^m\,s_y^n\,t_z^p=\sum_{i}\frac{\binom{m}{i}\binom{n}{i}}{\binom{m+n-i+1}{i}}\,\bigl((r,s)^i\cdot t_z^p\bigr)_{y^{n-i}}\cdot(xy)^i,
 \]
-and we can now take the expression on the left as the symbolic representation of a form with three sets of variables. The expressions $(r,s)^i\cdot t_z^p$ are then forms with two sets of variables; applying expansion (I) to them in turn, we will finally express the ground form with its three sets of variables as a series that proceeds in powers and products of the determinants $(xy)$, $(xz)\ldots$, with coefficients that, apart from numerical factors, are polars of forms containing only $x$. There is of course no need to single out the $x$ variables: we get equally valid expansions if we take the $y$ or the $z$ variables as the original ones.
+and we can now take the expression on the left as the symbolic representation of a form with three sets of variables. The expressions $(r,s)^i\cdot t_z^p$ are then forms with two sets of variables; applying expansion (\Go{fm-1875-english-0}{I}) to them in turn, we will finally express the ground form with its three sets of variables as a series that proceeds in powers and products of the determinants $(xy)$, $(xz)\ldots$, with coefficients that, apart from numerical factors, are polars of forms containing only $x$. There is of course no need to single out the $x$ variables: we get equally valid expansions if we take the $y$ or the $z$ variables as the original ones.
 
 It is clear from this how to carry out the expansion when there are 4, 5 \ldots{} or, in general, $k$ sets of variables
 \[
@@ -243,14 +243,14 @@ If we think of the transvectants as arising in just this way from the forms on w
 
 These expansions, which the preceding discussion shows how to form in general, can in the simplest cases be worked out in a way that is easy to follow. We will do so here, since the resulting formulas are of the greatest importance in what follows.
 
-In formulas (I$_{\mathrm b}$) and (I$_{\mathrm c}$), substitute for the variables $y$ the symbols $r_3$ of a form
+In formulas (\Go{fm-1875-english-1}{I$_{\mathrm b}$}) and (\Go{fm-1875-english-2}{I$_{\mathrm c}$}), substitute for the variables $y$ the symbols $r_3$ of a form
 \[
 r_3=r_{3,x}^{n_3},
 \]
 and multiply by a suitable power of $r_{3,x}$; at the same time, for symmetry, replace $r$ and $s$, $m$ and $n$, by $r_2$, $r_1$, $n_2$, and $n_1$ in that order.
 
 This gives the formulas
-\weq{II$_{\mathrm a}$}{\begin{aligned}
+\weq{II$_{\mathrm a}$}{\FmKey{fm-1875-english-4}\begin{aligned}
 &(r_1r_2)^k\,r_{2,x}^{n_2-k-\mu}\cdot(r_2r_3)^\mu(r_1r_3)^{n_1-k}\,r_{3,x}^{n_3-n_1-\mu+k}\\[1pt]
 &\qquad=\sum_{i}\frac{\binom{n_2-k-\mu}{i}\binom{n_1-k}{i}}{\binom{n_1+n_2-i-2k+1}{i}}\,\bigl((r_1,r_2)^{i+k},r_3\bigr)^{n_1+\mu-i-k},
 \end{aligned}}
@@ -277,7 +277,7 @@ and then multiply by the factors\footnote{Translator's note: the factors must be
 (-1)^{n+\mu}\;\text{ and }\;(-1)^{n-\mu}.
 \]
 If we make these substitutions on the right and equate the result to the original expressions, we get two formulas that can be combined into the following one:
-\weq{III}{\begin{aligned}
+\weq{III}{\FmKey{fm-1875-english-3}\begin{aligned}
 &\sum_{i}\frac{\binom{n_2-\alpha_1-\alpha_3}{i}\binom{\alpha_2}{i}}{\binom{n_1+n_2-2\alpha_3-i+1}{i}}\,\bigl((r_1,r_2)^{\alpha_3+i},r_3\bigr)^{\alpha_1+\alpha_2-i}\\[1pt]
 &\qquad=(-1)^{\alpha_1}\,\sum_{i}\frac{\binom{n_3-\alpha_1-\alpha_2}{i}\binom{\alpha_3}{i}}{\binom{n_1+n_3-2\alpha_2-i+1}{i}}\,\bigl((r_1,r_3)^{\alpha_2+i},r_2\bigr)^{\alpha_1+\alpha_3-i}.
 \end{aligned}}
@@ -297,7 +297,7 @@ If either of the numbers $n_2-\alpha_1-\alpha_3$ or $\alpha_2$ vanishes, the exp
 
 \NextFolio{12}\SecMark{§ 4. Forms of the third order in the coefficients}\GSec{4}{Forms of the third order in the coefficients.}
 
-In studying the forms that arise from a ground form---and for now we will restrict ourselves to such forms---we should take as our general aim to give all the relations among invariant formations of the same order (cf. Cayley, Phil. Transactions vol. 146). To get at such relations, we can use the method outlined in the preceding section. In particular, starting from formula (III), we will get relations among forms of third order in the coefficients\GNote{There are no such relations yet among forms of second order.} if we substitute the ground form $f$ for the forms $r_1$, $r_2$, $r_3$ (writing simply $n$ for $n_1$, $n_2$, $n_3$). But all odd transvectants of $r_1$ over $r_2$ or $r_3$ then vanish identically. So if $\varepsilon_2$ and $\varepsilon_3$ are 0 or 1 according as the corresponding $\alpha_2$ and $\alpha_3$ are even or odd, we can set $i$ $=2k+\varepsilon_2$ in one sum and $=2k+\varepsilon_3$ in the other, and thus get the formula\footnote{Translator's note: in the numerators \ensuremath{\alpha_2} and \ensuremath{\alpha_3} are interchanged; as in (III), the second binomial coefficient must be \ensuremath{\binom{\alpha_2}{2k+\varepsilon_3}} on the left and \ensuremath{\binom{\alpha_3}{2k+\varepsilon_2}} on the right.}
+In studying the forms that arise from a ground form---and for now we will restrict ourselves to such forms---we should take as our general aim to give all the relations among invariant formations of the same order (cf. Cayley, Phil. Transactions vol. 146). To get at such relations, we can use the method outlined in the preceding section. In particular, starting from formula (\Go{fm-1875-english-3}{III}), we will get relations among forms of third order in the coefficients\GNote{There are no such relations yet among forms of second order.} if we substitute the ground form $f$ for the forms $r_1$, $r_2$, $r_3$ (writing simply $n$ for $n_1$, $n_2$, $n_3$). But all odd transvectants of $r_1$ over $r_2$ or $r_3$ then vanish identically. So if $\varepsilon_2$ and $\varepsilon_3$ are 0 or 1 according as the corresponding $\alpha_2$ and $\alpha_3$ are even or odd, we can set $i$ $=2k+\varepsilon_2$ in one sum and $=2k+\varepsilon_3$ in the other, and thus get the formula\footnote{Translator's note: in the numerators \ensuremath{\alpha_2} and \ensuremath{\alpha_3} are interchanged; as in (\Go{fm-1875-english-3}{III}), the second binomial coefficient must be \ensuremath{\binom{\alpha_2}{2k+\varepsilon_3}} on the left and \ensuremath{\binom{\alpha_3}{2k+\varepsilon_2}} on the right.}
 \weq{IV}{\begin{aligned}
 &\sum_{k}\frac{\binom{n-\alpha_1-\alpha_3}{2k+\varepsilon_3}\binom{\alpha_3}{2k+\varepsilon_3}}{\binom{2n-2\alpha_3-2k-\varepsilon_3+1}{2k+\varepsilon_3}}\,\bigl((f,f)^{\alpha_3+2k+\varepsilon_3},f\bigr)^{\alpha_1+\alpha_2-2k-\varepsilon_3}\\[1pt]
 &\qquad=(-1)^{\alpha_1}\cdot\sum_{k}\frac{\binom{n-\alpha_1-\alpha_2}{2k+\varepsilon_2}\binom{\alpha_2}{2k+\varepsilon_2}}{\binom{2n-2\alpha_2-2k-\varepsilon_2+1}{2k+\varepsilon_2}}\,\cdot\bigl((f,f)^{\alpha_2+2k+\varepsilon_2},f\bigr)^{\alpha_1+\alpha_3-2k-\varepsilon_2},
@@ -394,7 +394,7 @@ In the series for the symbolic product
 \[
 (ab)^{2\mu}\,a_x^r\,b_y^r
 \]
-given by formula (I), namely
+given by formula (\Go{fm-1875-english-0}{I}), namely
 \[
 \sum_{i}\frac{\binom{r}{2i}\binom{r}{2i}}{\binom{2r-2i+1}{2i}}\,(f,f)^{2\mu+2i}_{y^{r-2i}}\,(xy)^{2i},
 \]
@@ -942,7 +942,7 @@ f,\;\; \tau,\;\; (\tau\tau')^2,\;\; (f\tau).
 \]
 \textit{They form the $A_1$, the system of $f$.}
 
-Let us derive here a number of relations between these forms and an arbitrary form $\varphi=\varphi_x^m$ that will be useful later. They follow from formula (III) of \SR{3}{3} if we put into it in turn, for the forms $r_1$, $r_2$, $r_3$ and the numbers $\alpha_1$, $\alpha_2$, $\alpha_3$, respectively, the following:\footnote{Translator's note: the column for formula 5 is missing in the table: \ensuremath{f,\tau,\varphi} and \ensuremath{0,\varrho,0}.}
+Let us derive here a number of relations between these forms and an arbitrary form $\varphi=\varphi_x^m$ that will be useful later. They follow from formula (\Go{fm-1875-english-3}{III}) of \SR{3}{3} if we put into it in turn, for the forms $r_1$, $r_2$, $r_3$ and the numbers $\alpha_1$, $\alpha_2$, $\alpha_3$, respectively, the following:\footnote{Translator's note: the column for formula 5 is missing in the table: \ensuremath{f,\tau,\varphi} and \ensuremath{0,\varrho,0}.}
 \[
 \begin{array}{@{}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{}}
 f,\,f,\,f&f,\,\tau,\,f&f,\,\tau,\,\varphi&f,\,\tau,\,\varphi&\tau,\,f,\,\varphi&f,\,f,\,\varphi&f,\,f,\,\tau&(f,\tau)\;f,\,\varphi\\[2pt]
@@ -972,7 +972,7 @@ This gives:\footnote{Translator's note: in 1.\ the sum runs over \ensuremath{i},
 \end{aligned} \tag*{9.}
 \end{gather*}
 and from these we can derive the following formulas:
-\begin{gather*}
+\begin{gather*}\FmKey{fm-1875-english-5}
 (f^2,f)^2=\frac{7}{10}\cdot f\cdot\tau \tag*{1.}\\
 \bigl(f\tau,(f,\tau)\bigr)^3=\frac25\,\tau\,(\tau,\tau)^2 \tag*{2.}\\
 (f\tau,\varphi)^\varrho=\bigl(\tau,(f,\varphi)^3\bigr)^{\varrho-3}-\frac35\,(5-\varrho)\,\bigl((f,\tau),\varphi\bigr)^{\varrho-1}\quad(\varrho>2) \tag*{3.}\\
@@ -1033,7 +1033,7 @@ Now here, to make the reducible forms easier to recognize, it will be useful to 
 (f,K)^4=l
 \]
 as a new principal form of rank $1\tfrac12$. This makes $(ak)^3$ a reducing factor (cf. the general discussion at the end of \SR{8}{8}). To see this, consider the symbolic product $(bc)(ac)^3(ab)^3\,b_x^2\cdot c_x^2$. It
-\Folio{35}changes sign when we interchange $b$ and $c$, and so vanishes identically. But by formula (II) it can be expanded as the series:
+\Folio{35}changes sign when we interchange $b$ and $c$, and so vanishes identically. But by formula (\Go{fm-1875-english-4}{II}) it can be expanded as the series:
 \[
 \sum_{i}\frac{\binom{1}{i}\binom{3}{i}}{\binom{7-i}{i}}\,\bigl((f,f)^{3+i},f\bigr)^{4-i}=\tfrac12\,(K,f)^3.
 \]
@@ -1044,7 +1044,7 @@ Let us look for further reducing factors. \textit{That $(ab)^3$ is one is obviou
 (ab)^2(ak)^2,\quad (ak)^2(kk')^2,\quad (ab)^2(ak)(kk')^2.
 \]
 
-If, further, in formula (III) we replace the forms and the numbers $\begin{array}{@{}l@{}}r_1,\;r_2,\;r_3\\[-1pt]\alpha_1,\,\alpha_2,\,\alpha_3\end{array}$ by
+If, further, in formula (\Go{fm-1875-english-3}{III}) we replace the forms and the numbers $\begin{array}{@{}l@{}}r_1,\;r_2,\;r_3\\[-1pt]\alpha_1,\,\alpha_2,\,\alpha_3\end{array}$ by
 \[
 \begin{array}{@{}c@{\qquad}c@{\qquad}c@{}}
 f,\,f,\,K&f,\,f,\,l&f,\,K,\,l\\[2pt]
@@ -1192,7 +1192,7 @@ Introducing also the notation $p=(K,K)^4$, $\varphi=$ an arbitrary function, I c
 
 \GUnter{\gesperrt{Proof.}}
 
-Substitute into formula (III), for the forms $r_1$, $r_2$, $r_3$ and the quantities $\alpha_1$, $\alpha_2$, $\alpha_3$, respectively, the following in turn:
+Substitute into formula (\Go{fm-1875-english-3}{III}), for the forms $r_1$, $r_2$, $r_3$ and the quantities $\alpha_1$, $\alpha_2$, $\alpha_3$, respectively, the following in turn:
 \[
 \begin{array}{@{}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{\quad\;}c@{}}
 f\,K\!f&f\,K\!f&f\,K\!f&f\,K\!f&K\!f\,K&K\!f\,K&f\,r\,\varphi&f\,r\,f&p\,r\,\varphi&K\,K\,p&K\,\varphi\,\alpha\\[2pt]
@@ -1217,7 +1217,7 @@ This gives the formulas:\footnote{Translator's note: in the fifth formula the ou
 \sum_{i}\frac{\binom{m-\varrho}{i}\binom{1}{i}}{\binom{m+7-2\varrho-i}{i}}\,\bigl((K,\varphi)^{\varrho+i},\alpha\bigr)^{1-i}=\bigl((K,\alpha),\varphi\bigr)^{\varrho},
 \end{gathered}
 \end{gather*}
-which we will combine with the following from \SR{13}{13}:\footnote{Translator's note: in the fourth formula read \ensuremath{\frac35} for \ensuremath{\frac85}, as in formula 4 of \SR{13}{13}; in the fifth both terms on the right must have the sign minus.}
+which we will combine with the following from \SR{13}{13}:\footnote{Translator's note: in the fourth formula read \ensuremath{\frac35} for \ensuremath{\frac85}, as in formula \Go{fm-1875-english-5}{4} of \SR{13}{13}; in the fifth both terms on the right must have the sign minus.}
 \[
 \begin{gathered}
 (r^2,r)^2=\frac{7}{10}\,r\cdot\tau;\quad \bigl(r\cdot\tau,(r,\tau)\bigr)^3=\frac25\,\tau\cdot(\tau,\tau)^2;\\[3pt]
@@ -1229,7 +1229,7 @@ which we will combine with the following from \SR{13}{13}:\footnote{Translator's
 \]
 
 We thus arrive at the following formulas:\footnote{Translator's note: four of these formulas are not right as printed. In 1.\ the coefficient must be \ensuremath{-\frac52}, since the first formula of p.~39 gives \ensuremath{\frac35\,(r,f)=\frac32\,(K,K)^2+Q_3}; in 18.\ it must be \ensuremath{-\frac23}; in 24.\ and 25.\ the last term must have the sign minus, \ensuremath{-\frac{6}{25}}. The conclusions drawn from the formulas are not affected. Calculated out, the reducible form \ensuremath{G} is \ensuremath{\frac{54}{625}\,\tau\cdot(\tau,\tau)^2} in 22.\ and \ensuremath{-\frac{81}{625}\,\bigl((\tau,\tau)^2\bigr)^2} in 23.}
-\begin{gather*}
+\begin{gather*}\FmKey{fm-1875-english-10}\FmKey{fm-1875-english-11}\FmKey{fm-1875-english-6}\FmKey{fm-1875-english-7}\FmKey{fm-1875-english-8}\FmKey{fm-1875-english-9}
 (f,r)=\frac32\,(K,K)^2+Q_3 \tag*{1.}\\
 (f,r)^2=Q_3 \tag*{2.}\\
 (f,r)^3=\frac52\,p+Q_3 \tag*{3.}\\
@@ -1265,7 +1265,7 @@ and all the forms arising from it by convolution can be expanded in series that 
 \[
 U=\bigl(K,(r,\tau)^\varrho\bigr)^r.
 \]
-But these $U$ are all reducible. For when $\varrho=0$, they have decomposable terms for $r\leqq 3$; otherwise they vanish identically or have terms with the reducing factor $(kr)^3$. Moreover, $\bigl(K,(r,\tau)\bigr)$ is a Jacobian of Jacobians; the transvectants $\bigl(K,(r,\tau)\bigr)^2$ and $\bigl(K,(r,\tau)\bigr)^3$ are reducible by formulas 19 and 20; the transvectants $\bigl(k,(r,\tau)^2\bigr)^r$ vanish along with $(r,\tau)^2$.
+But these $U$ are all reducible. For when $\varrho=0$, they have decomposable terms for $r\leqq 3$; otherwise they vanish identically or have terms with the reducing factor $(kr)^3$. Moreover, $\bigl(K,(r,\tau)\bigr)$ is a Jacobian of Jacobians; the transvectants $\bigl(K,(r,\tau)\bigr)^2$ and $\bigl(K,(r,\tau)\bigr)^3$ are reducible by formulas \Go{fm-1875-english-6}{19} and \Go{fm-1875-english-7}{20}; the transvectants $\bigl(k,(r,\tau)^2\bigr)^r$ vanish along with $(r,\tau)^2$.
 
 \Folio{42}Our formulas also show that the forms
 \[
@@ -1290,7 +1290,7 @@ Let us divide the transvectants $(P,Q)^r$ to be examined here, of products $P$ o
 (ak)^3,\quad (ak)^2(kk_1)^2,\quad (rk)^3,\quad (rk)^2(kk_1)^2,\quad (kr)(kr_1)(rr_1)^2.
 \]
 
-The forms of the second class have decomposable terms. Of the forms of the third class, those for which $P$ is $\bigl((f,f)^2,f\bigr)$ or $(r,\tau)$ and\footnote{Translator's note: ``or'' must be meant here: it is enough that one of the two forms is a Jacobian (\SR{8}{8}).} $Q$ is $\bigl((K,K)^2,K\bigr)$ or $(K,p)$ or $\bigl((K,K)^2,p\bigr)$ are Jacobians of Jacobians. Moreover, the transvectants for which $Q$ stands for the form $(K,K)^2$ can be reduced to Jacobians of Jacobians by the formula $\dfrac32\,(K,K)^2=(f,r)+Q_3$.\footnote{Translator's note: this is formula 1 of p.~40; the coefficient must be \ensuremath{-\frac52}, which does not affect the conclusion.} The transvectant $(f,p)$ is reducible; the transvectant $(p,\tau)$ has a term with the reducing factor $(kk_1)^2(kr)(rr_1)^2$. Thus the only transvectants of the third class that remain irreducible are
+The forms of the second class have decomposable terms. Of the forms of the third class, those for which $P$ is $\bigl((f,f)^2,f\bigr)$ or $(r,\tau)$ and\footnote{Translator's note: ``or'' must be meant here: it is enough that one of the two forms is a Jacobian (\SR{8}{8}).} $Q$ is $\bigl((K,K)^2,K\bigr)$ or $(K,p)$ or $\bigl((K,K)^2,p\bigr)$ are Jacobians of Jacobians. Moreover, the transvectants for which $Q$ stands for the form $(K,K)^2$ can be reduced to Jacobians of Jacobians by the formula $\dfrac32\,(K,K)^2=(f,r)+Q_3$.\footnote{Translator's note: this is formula \Go{fm-1875-english-8}{1} of p.~40; the coefficient must be \ensuremath{-\frac52}, which does not affect the conclusion.} The transvectant $(f,p)$ is reducible; the transvectant $(p,\tau)$ has a term with the reducing factor $(kk_1)^2(kr)(rr_1)^2$. Thus the only transvectants of the third class that remain irreducible are
 \[
 (f,K),\;\; \bigl((f,f)^2,K\bigr),\;\; (r,K),\;\; (\tau,K),\;\; (r,p).
 \]
@@ -1306,7 +1306,7 @@ have terms with the reducing factor
 \[
 (ab)^2(ak)^2.
 \]
-The form $\bigl((r,\tau),K\bigr)$\footnote{Translator's note: the second transvectant is meant, \ensuremath{\bigl((r,\tau),K\bigr)^2}; it is reducible by formula 19.} is reducible. Thus the only irreducible ones left are:
+The form $\bigl((r,\tau),K\bigr)$\footnote{Translator's note: the second transvectant is meant, \ensuremath{\bigl((r,\tau),K\bigr)^2}; it is reducible by formula \Go{fm-1875-english-6}{19}.} is reducible. Thus the only irreducible ones left are:
 \[
 (f,K)^2,\;\; (r,K)^2,\;\; (\tau,K)^2.
 \]
@@ -1328,7 +1328,7 @@ of forms $P$ and $B_3$\footnote{Translator's note: that is, of products \ensurem
 \]
 \textit{may now also be left out of it.}
 
-Let us examine the transvectants $(P,\alpha^r)^r$ more closely. Of these the following are reducible: \begin{enumerate} \item Those for which $P$ is one of the forms $f$, $(f,f)^2$, $\bigl((f,f)^2,f\bigr)$, $(f,K)$, $(f,K)^2$, $\bigl((f,f)^2,K\bigr)$; for they have terms with the reducing factor $(a\alpha)$. \item Those for which $P$ is one of the forms $K$, $(K,K)^2$, $(K,\varphi)$,\footnote{Translator's note: read \ensuremath{(K,p)}.} $(K,r)$, $(K,r)^2$, $(K,\tau)$, $(K,\tau)^2$, $\bigl((K,K)^2,K\bigr)$, $\bigl((K,K)^2,p\bigr)$ (cf. formulas 17, 24, 25). \item Those for which $r>1$ and $P$ is one of the forms $p$, $(p,r)$. For they have terms with the reducing factor $(p\alpha)^2$. \item $(r,\alpha^3)^3$. \end{enumerate}
+Let us examine the transvectants $(P,\alpha^r)^r$ more closely. Of these the following are reducible: \begin{enumerate} \item Those for which $P$ is one of the forms $f$, $(f,f)^2$, $\bigl((f,f)^2,f\bigr)$, $(f,K)$, $(f,K)^2$, $\bigl((f,f)^2,K\bigr)$; for they have terms with the reducing factor $(a\alpha)$. \item Those for which $P$ is one of the forms $K$, $(K,K)^2$, $(K,\varphi)$,\footnote{Translator's note: read \ensuremath{(K,p)}.} $(K,r)$, $(K,r)^2$, $(K,\tau)$, $(K,\tau)^2$, $\bigl((K,K)^2,K\bigr)$, $\bigl((K,K)^2,p\bigr)$ (cf. formulas \Go{fm-1875-english-9}{17}, \Go{fm-1875-english-10}{24}, \Go{fm-1875-english-11}{25}). \item Those for which $r>1$ and $P$ is one of the forms $p$, $(p,r)$. For they have terms with the reducing factor $(p\alpha)^2$. \item $(r,\alpha^3)^3$. \end{enumerate}
 
 \textit{The system $A_2$ therefore consists of the following 29 forms:}
 \GTag{$A_2$:}{\begin{aligned}

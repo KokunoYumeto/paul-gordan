@@ -30,6 +30,9 @@
 \newunicodechar{“}{``}
 \newunicodechar{”}{''}
 \input{style}
+\makeatletter
+\newcommand{\FmKey}[1]{\mathopen{\hbox to0pt{\Hy@raisedlink{\hypertarget{#1}{}}\hss}}}
+\makeatother
 \begin{document}
 {\LatinWords\input{latin_words}}
 \input{cover}
